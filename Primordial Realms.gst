@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="5be8-33ad-e3bf-a32e" name="Primordial Realms" revision="13" battleScribeVersion="2.03" authorName="Primordial Realms" authorUrl="https://www.primordial-realms.com/" authorContact="">
-  <comment>Primordial Realms New Recruit V0.1 revision 6 — Ivory Winter Clans and Granite Runeholds, shared Core slot accounting. Rules V1.0. Copyright © 2026 Primordial Realms. All rights reserved. Revision 7: faction-owned Army and Warband force entries; no cross-faction child force inheritance. Revision 8: roster-wide opposing Army exclusion; child Warbands remain faction-owned. Revision 9: Golden River counters and catalogue. Revision 10: Verdant Kin counters and catalogue. Revision 11: Bronze Sea counters and catalogue. Revision 12: Redgrass Tribes counters and catalogue; all six Core Factions. V0.2 Revision 1: two Ivory Winter Clans Warhosts; separate catalogue snapshots and roster-wide army-type exclusions.</comment>
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="5be8-33ad-e3bf-a32e" name="Primordial Realms" revision="14" battleScribeVersion="2.03" authorName="Primordial Realms" authorUrl="https://www.primordial-realms.com/" authorContact="">
+  <comment>Primordial Realms New Recruit V0.1 revision 6 — Ivory Winter Clans and Granite Runeholds, shared Core slot accounting. Rules V1.0. Copyright © 2026 Primordial Realms. All rights reserved. Revision 7: faction-owned Army and Warband force entries; no cross-faction child force inheritance. Revision 8: roster-wide opposing Army exclusion; child Warbands remain faction-owned. Revision 9: Golden River counters and catalogue. Revision 10: Verdant Kin counters and catalogue. Revision 11: Bronze Sea counters and catalogue. Revision 12: Redgrass Tribes counters and catalogue; all six Core Factions. V0.2 Revision 1: two Ivory Winter Clans Warhosts; separate catalogue snapshots and roster-wide army-type exclusions. V0.2 Revision 2: Granite Runeholds Warhosts, Monolith defensive profile and shared recruitment counters.</comment>
   <costTypes>
     <costType id="9a25-be64-e7a1-a4b2" name="pts" defaultCostLimit="500" hidden="false"/>
   </costTypes>
@@ -25,6 +25,14 @@
         <characteristicType id="6655-b515-12f1-8744" name="W"/>
         <characteristicType id="f1f8-9dbe-68fa-3003" name="May join"/>
         <characteristicType id="2ebb-4d43-f0d4-5cac" name="Slots"/>
+      </characteristicTypes>
+    </profileType>
+    <profileType id="6f2e-af89-4e14-444c" name="Runic Monolith">
+      <characteristicTypes>
+        <characteristicType id="ce73-b5d8-79bf-4811" name="D"/>
+        <characteristicType id="b8cc-35cf-57f4-40c3" name="W"/>
+        <characteristicType id="4b27-fe74-4817-4c0e" name="F"/>
+        <characteristicType id="2283-2594-e9e7-45c5" name="Slots"/>
       </characteristicTypes>
     </profileType>
   </profileTypes>
@@ -80,6 +88,11 @@
     <categoryEntry id="cb92-f46c-73c4-439e" name="White Flame recruited Mages (Spirit Shaman or White Flame Shaman)" hidden="true"/>
     <categoryEntry id="5ada-ba9c-2aef-48da" name="White Flame Rune-Bound Guardians" hidden="true"/>
     <categoryEntry id="4b28-e1b9-a742-46dc" name="Great Hunt recruited Beasts (units, not slots)" hidden="true"/>
+    <categoryEntry id="b672-13b8-96d6-401f" name="Five Pillars separate Infantry units (minimum 2 per Warband)" hidden="true"/>
+    <categoryEntry id="244a-dad3-431e-4a14" name="Five Pillars Runic Monoliths (maximum 1 total per Warband)" hidden="true"/>
+    <categoryEntry id="a2db-91c2-78d6-48f1" name="Runehold Warhost Runic Hammerguard units" hidden="true"/>
+    <categoryEntry id="95fd-8a51-73a7-46be" name="Runehold Warhost attached Runesmiths" hidden="true"/>
+    <categoryEntry id="0dc7-76df-200b-4fab" name="Stoneback Mangonel (maximum 1 per Warband)" hidden="true"/>
   </categoryEntries>
   <sharedRules>
     <rule id="4d5e-6706-d362-94a7" name="Infantry" hidden="false">

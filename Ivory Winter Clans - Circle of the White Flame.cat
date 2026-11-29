@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="1b9c-8ff5-cbba-4676" name="Ivory Winter Clans - Circle of the White Flame" revision="13" battleScribeVersion="2.03" gameSystemId="5be8-33ad-e3bf-a32e" gameSystemRevision="13" library="false" authorName="Primordial Realms" authorUrl="https://www.primordial-realms.com/" authorContact="">
-  <comment>Primordial Realms V0.2 Revision 1. Ivory Winter Clans Warhosts V1.0. Independent snapshot of permitted Core selections. Copyright © 2026 Primordial Realms.</comment>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="1b9c-8ff5-cbba-4676" name="Ivory Winter Clans - Circle of the White Flame" revision="15" battleScribeVersion="2.03" gameSystemId="5be8-33ad-e3bf-a32e" gameSystemRevision="14" library="false" authorName="Primordial Realms" authorUrl="https://www.primordial-realms.com/" authorContact="">
+  <comment>Primordial Realms V0.2 Revision 3: explicit Rune-Bound Guardians Mage recruitment validation. Copyright © 2026 Primordial Realms.</comment>
   <forceEntries xmlns:ns0="http://www.battlescribe.net/schema/gameSystemSchema">
     <forceEntry id="b044-522c-1462-46b6" name="Army" hidden="false">
       <constraints>
@@ -54,17 +54,7 @@
             </categoryLink>
             <categoryLink id="2473-e837-8ef3-4688" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" primary="false" hidden="true"/>
             <categoryLink id="88f5-f3c9-3792-4516" name="White Flame recruited Mages (Spirit Shaman or White Flame Shaman)" targetId="cb92-f46c-73c4-439e" primary="false" hidden="true">
-              <constraints>
-                <constraint id="85a3-b8cc-0305-40b3" type="min" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
-              </constraints>
-              <modifiers>
-                <modifier type="increment" field="85a3-b8cc-0305-40b3" value="1">
-                  <repeats>
-                    <repeat field="selections" scope="force" childId="5ada-ba9c-2aef-48da" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </categoryLink>
+              </categoryLink>
             <categoryLink id="1b08-86c6-cb57-44b3" name="White Flame Rune-Bound Guardians" targetId="5ada-ba9c-2aef-48da" primary="false" hidden="true"/>
           </categoryLinks>
           <modifiers>
@@ -101,6 +91,16 @@
             <modifier type="set" field="hidden" value="true">
               <conditions>
                 <condition type="atLeast" value="1" field="forces" scope="roster" childId="f422-67bc-01a1-4b40" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="37ca-63a5-1714-485c" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="1285-4be4-b57f-42b5" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -175,6 +175,26 @@
         <modifier type="set" field="d353-18b9-316e-4916" value="0">
           <conditions>
             <condition type="atLeast" value="1" field="forces" scope="roster" childId="f422-67bc-01a1-4b40" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="37ca-63a5-1714-485c" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="d353-18b9-316e-4916" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="37ca-63a5-1714-485c" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="1285-4be4-b57f-42b5" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="d353-18b9-316e-4916" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="1285-4be4-b57f-42b5" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -1637,6 +1657,58 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry id="c915-d0c0-65c3-4db6" name="Rune-Bound Guardians (requires 1 recruited Mage per unit in same Warband)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier field="error" type="add" value="Rune-Bound Guardians require one Spirit Shaman or White Flame Shaman per Guardians unit in the same Warband.">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="force" childId="c915-d0c0-65c3-4db6" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                    <condition type="lessThan" value="1" field="selections" scope="force" childId="5d76-b5fd-d618-4e07" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="lessThan" value="1" field="selections" scope="force" childId="ad23-fb8a-ca47-4aca" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                  </conditions>
+                </conditionGroup>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition type="atLeast" value="2" field="selections" scope="force" childId="c915-d0c0-65c3-4db6" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                    <condition type="lessThan" value="1" field="selections" scope="force" childId="5d76-b5fd-d618-4e07" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="lessThan" value="2" field="selections" scope="force" childId="ad23-fb8a-ca47-4aca" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                  </conditions>
+                </conditionGroup>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition type="atLeast" value="2" field="selections" scope="force" childId="c915-d0c0-65c3-4db6" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                    <condition type="lessThan" value="2" field="selections" scope="force" childId="5d76-b5fd-d618-4e07" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="lessThan" value="1" field="selections" scope="force" childId="ad23-fb8a-ca47-4aca" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                  </conditions>
+                </conditionGroup>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition type="atLeast" value="3" field="selections" scope="force" childId="c915-d0c0-65c3-4db6" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                    <condition type="lessThan" value="1" field="selections" scope="force" childId="5d76-b5fd-d618-4e07" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="lessThan" value="3" field="selections" scope="force" childId="ad23-fb8a-ca47-4aca" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                  </conditions>
+                </conditionGroup>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition type="atLeast" value="3" field="selections" scope="force" childId="c915-d0c0-65c3-4db6" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                    <condition type="lessThan" value="2" field="selections" scope="force" childId="5d76-b5fd-d618-4e07" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="lessThan" value="2" field="selections" scope="force" childId="ad23-fb8a-ca47-4aca" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                  </conditions>
+                </conditionGroup>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition type="atLeast" value="3" field="selections" scope="force" childId="c915-d0c0-65c3-4db6" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                    <condition type="lessThan" value="3" field="selections" scope="force" childId="5d76-b5fd-d618-4e07" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="lessThan" value="1" field="selections" scope="force" childId="ad23-fb8a-ca47-4aca" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
       <profiles>
         <profile id="40cd-5602-6f8b-4378" name="Rune-Bound Guardians" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
           <characteristics>
