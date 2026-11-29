@@ -1,0 +1,2019 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="3fb6-e61d-369d-d886" name="The Granite Runeholds" revision="8" battleScribeVersion="2.03" gameSystemId="5be8-33ad-e3bf-a32e" gameSystemRevision="8" library="false" authorName="Primordial Realms" authorUrl="https://www.primordial-realms.com/" authorContact="">
+  <comment>Granite Runeholds Core Faction V1.0 — New Recruit data V0.1 revision 6. Copyright © 2026 Primordial Realms. All rights reserved. Revision 7: faction-owned Army and Warband force entries; no cross-faction child force inheritance. Revision 8: roster-wide opposing Army exclusion; child Warbands remain faction-owned.</comment>
+  <forceEntries xmlns:ns0="http://www.battlescribe.net/schema/gameSystemSchema">
+    <forceEntry id="b17b-46e5-1149-5fb9" name="Army" hidden="false">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="00ba-8e5c-1c1b-5848" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="00ba-8e5c-1c1b-5848" type="max" field="forces" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <forceEntries>
+        <forceEntry id="8cd8-b032-fdde-50a0" name="Warband" hidden="false">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <categoryLinks>
+            <categoryLink id="17b5-912d-55c0-5268" name="Core" targetId="5622-57f0-3ce3-ad02" primary="false" hidden="false">
+              <constraints>
+                <constraint id="e980-cbb3-56e3-5cfc" type="min" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+                <constraint id="a4e8-cf0e-a380-5da2" type="max" field="selections" scope="force" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <modifiers>
+                <modifier field="a4e8-cf0e-a380-5da2" type="decrement" value="1">
+                  <repeats>
+                    <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="855a-aa7e-1553-570e" repeats="1" roundUp="false"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+            </categoryLink>
+            <categoryLink id="6b0a-f745-f166-5119" name="Characters" targetId="c6fd-db07-ec5e-e50f" primary="false" hidden="false">
+              <constraints>
+                <constraint id="a9dc-320e-ab21-5033" type="max" field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="01fc-f2fb-1c7e-58f5" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" primary="false" hidden="false">
+              <constraints>
+                <constraint id="9adc-c027-4b54-564c" type="max" field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="cd0a-ffef-f1fc-5afb" name="Trailkeepers (maximum 1 per Warband)" targetId="ce6c-d360-9bed-551a" primary="false" hidden="true">
+              <constraints>
+                <constraint id="7ca3-4936-ec17-5048" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="e9ce-74d1-6431-5153" name="Hearthkeepers (maximum 1 per Warband)" targetId="0da8-2e03-a677-5f2e" primary="false" hidden="true">
+              <constraints>
+                <constraint id="1604-61b5-4f74-59c7" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="85e7-b428-d80d-5a64" name="Ancient Frost Giant (maximum 1 per Warband)" targetId="ded3-9e86-f003-528d" primary="false" hidden="true">
+              <constraints>
+                <constraint id="7778-974d-3d38-5045" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="a814-2afe-aeef-52b8" name="Ritual Drum (maximum 1 per Warband)" targetId="7c4a-8e5e-68a3-504c" primary="false" hidden="true">
+              <constraints>
+                <constraint id="d8c9-3b48-1535-5ef7" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="5309-8fa4-1d77-5261" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" primary="false" hidden="true"/>
+            <categoryLink id="5def-b471-a05d-5ff5" name="Gate Shieldbearers (maximum 1 per Warband)" targetId="eb08-6da9-958f-5db1" primary="false" hidden="true">
+              <constraints>
+                <constraint id="4a75-722d-beb2-5faa" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="0b73-d139-ac96-5291" name="Bronze Ballistae (maximum 1 per Warband)" targetId="8995-8842-126b-5683" primary="false" hidden="true">
+              <constraints>
+                <constraint id="13e5-44a3-1013-50c2" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="9a05-0d48-88d7-5c0d" name="Stonewrights (maximum 1 per Warband)" targetId="5ade-69f2-d0cd-57de" primary="false" hidden="true">
+              <constraints>
+                <constraint id="2d33-ea51-c489-561b" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="06e4-8069-8d1b-5a88" name="Passfinders (maximum 1 per Warband)" targetId="ccdd-4478-5ffb-583c" primary="false" hidden="true">
+              <constraints>
+                <constraint id="2b96-2153-f788-58cc" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="0fdf-7ce2-127b-5d72" name="Giant Falcon (maximum 1 per Warband)" targetId="6981-1813-97cc-5979" primary="false" hidden="true">
+              <constraints>
+                <constraint id="57ee-f4c9-01cf-51fb" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="37f8-eb8b-d443-5a55" name="Stoneback Behemoth (maximum 1 per Warband)" targetId="16b2-bd6f-29bc-5688" primary="false" hidden="true">
+              <constraints>
+                <constraint id="8efe-f3bc-6a6e-55d6" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+          </categoryLinks>
+        </forceEntry>
+      </forceEntries>
+    </forceEntry>
+  </forceEntries>
+  <entryLinks>
+    <entryLink id="e25e-2944-0a5f-568b" name="Hold Militia" hidden="false" collective="false" targetId="828b-12c9-32e5-2666" type="selectionEntry" import="true"/>
+    <entryLink id="41dd-a4a5-f524-55a9" name="Runehold Spearmen" hidden="false" collective="false" targetId="4aba-1738-a35b-87c5" type="selectionEntry" import="true"/>
+    <entryLink id="33bf-eda9-8258-5c2f" name="Flintbow Marksmen" hidden="false" collective="false" targetId="e5e5-c8fd-b9ae-bc08" type="selectionEntry" import="true"/>
+    <entryLink id="b2aa-b6e7-0358-5899" name="Quarry Axemen" hidden="false" collective="false" targetId="7357-4614-1a84-5390" type="selectionEntry" import="true"/>
+    <entryLink id="a423-2b2e-fd0b-57b2" name="Cairn Slingers" hidden="false" collective="false" targetId="d8cf-c405-630f-8f56" type="selectionEntry" import="true"/>
+    <entryLink id="a4eb-305b-965b-5a7b" name="Deepdelvers" hidden="false" collective="false" targetId="f80f-e273-d4d8-1622" type="selectionEntry" import="true"/>
+    <entryLink id="7f6a-7411-f243-5433" name="Granite Stoneguard (one per Hold Militia unit in same Warband)" hidden="false" collective="false" targetId="4bf3-da21-dc09-f24f" type="selectionEntry" import="true"/>
+    <entryLink id="990f-ce0f-d0a0-54a4" name="Runic Hammerguard (one per attached Runesmith in same Warband)" hidden="false" collective="false" targetId="6c5a-b7dd-fa9b-6f98" type="selectionEntry" import="true"/>
+    <entryLink id="a61d-a22e-8908-5cf3" name="Gate Shieldbearers (requires Runehold Spearmen in same Warband; max 1)" hidden="false" collective="false" targetId="d3f8-5818-0a6e-302b" type="selectionEntry" import="true"/>
+    <entryLink id="af41-0e36-0876-5883" name="Bronze Ballistae (max 1 per Warband)" hidden="false" collective="false" targetId="4d0f-cdd4-54b3-6781" type="selectionEntry" import="true"/>
+    <entryLink id="f03a-358e-0bc2-544c" name="Stonewrights (max 1 per Warband)" hidden="false" collective="false" targetId="25bf-d3cf-51ce-db56" type="selectionEntry" import="true"/>
+    <entryLink id="5ca0-7b35-0e9e-5c0d" name="Passfinders (max 1 per Warband)" hidden="false" collective="false" targetId="7c80-a37a-1c58-0d29" type="selectionEntry" import="true"/>
+    <entryLink id="e45e-35bf-47d4-5b79" name="Crag Hounds" hidden="false" collective="false" targetId="831c-a501-0d57-ee43" type="selectionEntry" import="true"/>
+    <entryLink id="f36d-1192-1f60-5166" name="Mountain Goat Herd" hidden="false" collective="false" targetId="5ca7-42b7-6318-5a84" type="selectionEntry" import="true"/>
+    <entryLink id="1e9e-e97b-5d66-5f09" name="Giant Falcon (max 1 per Warband)" hidden="false" collective="false" targetId="3756-b7d4-820a-4618" type="selectionEntry" import="true"/>
+    <entryLink id="ceaa-1a53-ad0d-58d2" name="Stoneback Behemoth (max 1 per Warband)" hidden="false" collective="false" targetId="6503-aae2-66bb-f4ea" type="selectionEntry" import="true"/>
+    <entryLink id="5c5e-e5a5-ba1d-5321" name="Great Mountain Ram" hidden="false" collective="false" targetId="be59-346d-0ec3-29e8" type="selectionEntry" import="true"/>
+    <entryLink id="c3ac-2474-1feb-577c" name="Deep Cave Bear" hidden="false" collective="false" targetId="d6cb-2dc1-8453-fa89" type="selectionEntry" import="true"/>
+  </entryLinks>
+  <sharedSelectionEntries>
+    <selectionEntry id="969d-a430-c610-2e63" name="Hold Thane" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="31fa-2459-62d7-7800" name="Hold Thane" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+1</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+1</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry; no Flyers</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="b9bf-7e3a-cce5-99b6" name="Special Rules — Hold Thane" hidden="false">
+          <description>Host — Iron Resolve. When the host makes a Retreat Roll, treat a final natural 1 (after any permitted re-roll) as a 2 before applying modifiers. Warband — Stand as Stone. Once per Game Round, another friendly Infantry unit from this Warband within 6" may re-roll its Retreat Roll. Accept the new result.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="a205-f432-8d05-26cc" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="69a3-4df3-1cfe-0c7b" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="4be9-6e54-2cfd-9f27" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="0c6d-68ea-01a8-8c1e" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="8f03-afbf-23e6-510a" name="Character attachments" hidden="false" targetId="0ecb-8143-da99-0c6b" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="1595-e998-b516-ba75" name="Characters" targetId="c6fd-db07-ec5e-e50f" primary="false" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="43e3-532e-5bfe-e156" name="Ancestral Shield" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="0878-5f7e-f8e5-9faa" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="2d00-b8f3-5e81-e870" name="Ancestral Shield" hidden="false">
+              <description>Host improves F by 1 against Combat Attacks (best 2+).</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="a499-2fff-7f4d-2794" name="Oath Banner" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="5ac4-3960-28f0-4609" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="e2ef-1154-d4bc-d3c5" name="Oath Banner" hidden="false">
+              <description>Once per game, before another Infantry unit from the host’s Warband within 6" makes a Retreat Roll, grant +1 to that roll (maximum 6 after modifiers).</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="24"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="f8ce-634d-2d53-1a48" name="Runesmith" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="d3f4-c818-dbde-92e4" name="Runesmith" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+0</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+1</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry; no Flyers</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="461f-f17c-5d04-b257" name="Special Rules — Runesmith" hidden="false">
+          <description>Host — Master of Wards. If an enemy spell would directly affect the host, Runic Resistance may force up to two distinct casting dice to be re-rolled instead of one. Warband — Warding Runes. The host and friendly units from its Warband within 6" improve F by 2 against spell damage (e.g. 6+ becomes 4+; best 2+). This effect does not stack with itself or grant otherwise prohibited Fate rolls. The Runesmith cannot cast spells.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="9ef1-6b12-c80e-c776" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="de0e-78be-e117-78aa" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="72c9-e157-8669-6e48" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="2e9f-7628-1b27-e401" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="974a-947d-8df0-5f4c" name="Character attachments" hidden="false" targetId="0ecb-8143-da99-0c6b" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="90c1-9711-4a7f-dff0" name="Characters" targetId="c6fd-db07-ec5e-e50f" primary="false" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="72d4-e0b3-8e8a-7c6f" name="Rune of Severance" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="5"/>
+          </costs>
+          <constraints>
+            <constraint id="dfab-ce00-7c7f-66c2" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="7470-04f3-58df-7e51" name="Rune of Severance" hidden="false">
+              <description>Once per game, when an enemy spell would directly affect another friendly unit in the Runesmith’s Warband within 6" of the host, declare this upgrade at the Runic Resistance step before selecting dice. Runic Resistance may force up to two distinct eligible casting dice to be re-rolled instead of one. The limit remains two dice per attempt.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="d02f-e7db-d578-173a" name="Rune of the Bastion" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="c331-ed98-0d3f-19a7" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="eedf-edfa-07a6-ccd4" name="Rune of the Bastion" hidden="false">
+              <description>Host gains D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="7f83-e260-3da7-f3b0" name="Rune of Endurance" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="0df3-cefe-befd-b645" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="08a5-1876-1a77-f3c9" name="Rune of Endurance" hidden="false">
+              <description>Once per game, after an enemy resolves a Combat or Shooting Attack against the host, recover 1 lost W if the host survives.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="a379-8062-7ee3-4ebc" name="Master of the Watch" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="5dce-d78e-89d1-278d" name="Master of the Watch" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+0</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+1</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+0</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+2</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry with SA greater than 0; no Flyers</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="1b27-aaf2-b107-3401" name="Special Rules — Master of the Watch" hidden="false">
+          <description>Host — Measured Shot. The host gains +3" to its existing SA range. Warband — Watch the Passes. Once per Game Round, when another friendly unit from this Warband within 6" is attacked by an enemy that arrived from Ambush or off-board flight this Player Turn, it may re-roll one Defence die.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="b7a6-c7e2-c36f-ed36" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="42e0-af38-ee7b-7c1c" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="a16d-cef0-dabd-6d3a" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="01f0-20f6-0c85-afbc" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="0351-7228-8a60-571e" name="Character attachments" hidden="false" targetId="0ecb-8143-da99-0c6b" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="42ba-eefa-f4f7-8a15" name="Characters" targetId="c6fd-db07-ec5e-e50f" primary="false" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="f7bd-4c66-04a6-1cc1" name="Bronze Rangefinder" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="2892-d5df-dc54-d09e" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c60e-b3c1-884a-1546" name="Bronze Rangefinder" hidden="false">
+              <description>Host gains SA (⚄ +1) against Monsters.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="bddf-abd3-189a-9e48" name="Signal Horn" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="5363-7a73-b1d7-c096" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="11c4-acd9-426f-5522" name="Signal Horn" hidden="false">
+              <description>Increase the range of Watch the Passes to 9".</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="23"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="b437-f93a-860b-830d" name="Beast Warden" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="f70f-1ebf-d218-feb3" name="Beast Warden" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+1</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+1</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Beasts or Monsters; no Flyers</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="be1c-5df5-ef8c-0c4b" name="Special Rules — Beast Warden" hidden="false">
+          <description>Host — Surefooted Bond. Reduce the movement penalty of each Forest or Water Body by 1" (minimum 0"). Warband — Mountain Herd. Once per Game Round, one other friendly Beasts or Monsters unit from this Warband starting a Standard Move within 6" gains +2" to its movement allowance for that move only. This does not apply to charges, retreats, arrival or bonus moves.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="8752-e271-4d30-55e2" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="3f76-9603-fe65-71e2" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="3315-c3f1-8506-4db0" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="9857-805a-67f2-e84b" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="d9ee-b350-7e03-5fae" name="Character attachments" hidden="false" targetId="0ecb-8143-da99-0c6b" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="747d-e62b-48cc-66a7" name="Characters" targetId="c6fd-db07-ec5e-e50f" primary="false" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="c511-da17-8575-d78b" name="Reinforced Harness" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="6aca-3462-6b55-5eb9" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="4cf8-e65d-14ad-adb4" name="Reinforced Harness" hidden="false">
+              <description>Host gains D +1 ⚄ against Combat Attacks by Infantry.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="87ff-2957-7cc1-61c6" name="Trail Harness" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="8494-aeda-a565-fe78" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="17e7-f886-fb4f-a165" name="Trail Harness" hidden="false">
+              <description>Increase the range of Mountain Herd to 9".</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="22"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="828b-12c9-32e5-2666" name="Hold Militia" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="ddff-001c-5266-0254" name="Hold Militia" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">1 / 6"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="1758-d445-e97f-4e60" name="Special Rules — Hold Militia" hidden="false">
+          <description>Hold the Gate. While within 3" of an objective marker, this unit gains D +1 ⚄ against Combat Attacks by enemies that charged it this Player Turn.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="cccc-3405-939b-3162" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="feb4-0f38-df36-835c" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="e666-64d3-ee69-cc72" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="0ad7-8ff7-3ded-5996" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="abbf-7f86-55ad-57a7" name="Infantry" hidden="false" targetId="4d5e-6706-d362-94a7" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="0495-51b9-df66-3a8d" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="dba0-4759-64e9-7c7f" name="Bronze-rimmed Shields" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="fb32-a6b9-6387-7553" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="79a5-8c7f-4ca5-703f" name="Bronze-rimmed Shields" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="9bb8-38b1-8057-5ac2" name="Carved Hearthstones" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="4a26-b06f-96db-847b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="bf32-84a0-eeb0-b982" name="Carved Hearthstones" hidden="false">
+              <description>Once per game, re-roll one failed Fate roll against a Combat Attack; accept the new result.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="a5a9-ba5f-246f-1ece" name="Gate Standard" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+          <constraints>
+            <constraint id="e39d-cb32-a614-c8b3" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="eb88-8b25-9769-a90b" name="Gate Standard" hidden="false">
+              <description>Once per game, re-roll a Retreat Roll made within 3" of an objective marker.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="e21e-1e51-7e3b-0d41" name="Veteran" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="47d7-3000-6ebb-25f7" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="f97a-b5e3-dc53-c960" name="Veteran" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum 6 after modifiers). Apply Iron Resolve after permitted re-rolls and before this modifier. This does not grant a Retreat Roll where prohibited.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="5e87-73f3-dd2d-52d4" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="33e8-577e-5df4-554c" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="975c-331a-ffe8-5a6f" name="Hold Thane" hidden="false" collective="false" targetId="969d-a430-c610-2e63" type="selectionEntry" import="true"/>
+            <entryLink id="dfc0-a982-c454-57ab" name="Runesmith" hidden="false" collective="false" targetId="f8ce-634d-2d53-1a48" type="selectionEntry" import="true"/>
+            <entryLink id="5211-1c06-d549-594f" name="Master of the Watch" hidden="false" collective="false" targetId="a379-8062-7ee3-4ebc" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="11"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="4aba-1738-a35b-87c5" name="Runehold Spearmen" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="f3dc-af01-4404-f0b4" name="Runehold Spearmen" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="9d2a-e68d-0efd-0267" name="Special Rules — Runehold Spearmen" hidden="false">
+          <description>Long Spear Wall. D (⚄ +1) against Combat Attacks by Beasts or Chariots that charged this unit during that Player Turn.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="9c01-3858-9241-e1a6" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="785a-66a5-cd94-169a" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="6eb4-e4e0-62e2-0f2b" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="6c1c-6315-20b3-7326" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="1318-dee2-4b39-5384" name="Infantry" hidden="false" targetId="4d5e-6706-d362-94a7" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="c9ec-04a2-c592-cff1" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="7026-6069-3881-4911" name="Bronze-rimmed Shields" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="a06e-7639-1b7c-d546" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="3be3-c5c5-0234-2cc0" name="Bronze-rimmed Shields" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="7d56-a17d-ca8a-8c34" name="Longshaft Spears" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+          <constraints>
+            <constraint id="8ce6-1e66-92a0-a5c4" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="a971-243a-0926-48f8" name="Longshaft Spears" hidden="false">
+              <description>CA +1 ⚄ when attacking Chariots in combat.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="79aa-c41c-1d01-fa36" name="Braced Formation" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="1ac7-758b-867e-f9e2" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="f597-16e9-0976-abdf" name="Braced Formation" hidden="false">
+              <description>Once per game, re-roll one Defence die against a Combat Attack by a Monster or Chariot that successfully charged this unit in the same Player Turn.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="9aac-2eb0-6614-6b0c" name="Veteran" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="cca7-96c9-bb56-035b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="9e9e-dfcb-4165-c202" name="Veteran" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum 6 after modifiers). Apply Iron Resolve after permitted re-rolls and before this modifier. This does not grant a Retreat Roll where prohibited.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="d2e1-3958-c0ee-517b" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="e523-f2a2-bf82-5bf6" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="94f7-97c7-dc02-5ec3" name="Hold Thane" hidden="false" collective="false" targetId="969d-a430-c610-2e63" type="selectionEntry" import="true"/>
+            <entryLink id="cd85-7931-75ab-51a2" name="Runesmith" hidden="false" collective="false" targetId="f8ce-634d-2d53-1a48" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e5e5-c8fd-b9ae-bc08" name="Flintbow Marksmen" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="505f-707d-a181-e786" name="Flintbow Marksmen" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">3(2) / 16"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="653b-6f06-7696-d634" name="Special Rules — Flintbow Marksmen" hidden="false">
+          <description>Steady Aim. SA (⚄ +1) if the unit began its Player Turn on the battlefield and remained stationary throughout that turn up to the shot, including during any bonus movement.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="69ef-60ec-1c5f-ba28" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="7465-1fb9-3999-a1bd" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="9505-1adb-33e0-c2b5" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="cecc-89d6-efc1-068c" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="9683-f5cd-9136-589e" name="Infantry" hidden="false" targetId="4d5e-6706-d362-94a7" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="ed95-b628-ef7a-f3f9" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="280f-e42d-bd13-7b8c" name="Bronze-tipped Arrows" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="b3e7-ffe9-56b6-29c5" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="9527-f529-7de1-5ca0" name="Bronze-tipped Arrows" hidden="false">
+              <description>SA +1 ⚄ when shooting.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="7d31-bd37-6656-0067" name="Reinforced Bows" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+          <constraints>
+            <constraint id="a4e1-8637-3806-df9d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="72d8-1da7-cc6f-8006" name="Reinforced Bows" hidden="false">
+              <description>Increase SA range by 3".</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="1fd0-d211-ecb9-add0" name="Range Stakes" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="47b8-bf41-b9ad-9207" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="e2fb-b733-0957-f077" name="Range Stakes" hidden="false">
+              <description>Once per game, when the unit meets the stationary conditions of Steady Aim, re-roll up to two SA dice in one Shooting Attack.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="d399-416f-11f9-f6cc" name="Veteran" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="47bf-a330-e35d-ac92" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="eeb1-f8ba-ad6a-f71a" name="Veteran" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum 6 after modifiers). Apply Iron Resolve after permitted re-rolls and before this modifier. This does not grant a Retreat Roll where prohibited.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="9eb8-826d-5634-5925" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="4630-53d4-aa72-5774" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="524a-c03f-8a68-58db" name="Hold Thane" hidden="false" collective="false" targetId="969d-a430-c610-2e63" type="selectionEntry" import="true"/>
+            <entryLink id="a193-8d55-c251-5d2a" name="Runesmith" hidden="false" collective="false" targetId="f8ce-634d-2d53-1a48" type="selectionEntry" import="true"/>
+            <entryLink id="6949-bd2c-702e-55ba" name="Master of the Watch" hidden="false" collective="false" targetId="a379-8062-7ee3-4ebc" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7357-4614-1a84-5390" name="Quarry Axemen" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="4980-0e9c-ac82-effc" name="Quarry Axemen" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="474a-24bf-9f68-0bae" name="Special Rules — Quarry Axemen" hidden="false">
+          <description>Stone Splitters. CA (⚄ +1) against Monsters. When attacking a Monster, re-roll one CA die; accept the new result.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="b1e7-3b82-d8c0-215f" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="1af7-b2a9-a77b-11fe" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="8726-6229-42a6-8a77" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="3050-a628-4fdb-c52b" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="d449-88f0-00e4-5c15" name="Infantry" hidden="false" targetId="4d5e-6706-d362-94a7" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="d506-58cb-e735-32f3" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="8769-8efc-5b7c-00b4" name="Bronze Hammerheads" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="faee-53a9-5c51-8612" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="bf92-f801-318b-d972" name="Bronze Hammerheads" hidden="false">
+              <description>CA +1 ⚄ when attacking Monsters.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="ea14-c3eb-cb41-cda8" name="Quarry Tools" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="3dbe-0779-9c65-fb46" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c79c-916c-bd37-9752" name="Quarry Tools" hidden="false">
+              <description>Ignore up to 2" of movement penalties from terrain during a Standard Move (not a charge, retreat or bonus move). Impassable Terrain remains prohibited.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="ac46-10f0-17ba-8594" name="Veteran" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="f628-d0a0-7f8a-20d2" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c6a4-f281-424f-6ff1" name="Veteran" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum 6 after modifiers). Apply Iron Resolve after permitted re-rolls and before this modifier. This does not grant a Retreat Roll where prohibited.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="961e-d31a-1298-5a8a" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="4297-3191-1f8d-585f" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="8350-c49e-8ccf-52d5" name="Hold Thane" hidden="false" collective="false" targetId="969d-a430-c610-2e63" type="selectionEntry" import="true"/>
+            <entryLink id="53c1-2d9e-2765-5325" name="Runesmith" hidden="false" collective="false" targetId="f8ce-634d-2d53-1a48" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="13"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d8cf-c405-630f-8f56" name="Cairn Slingers" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="0c64-b6c9-102f-b345" name="Cairn Slingers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">3(1) / 12"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="1cc1-a9eb-f104-16e1" name="Special Rules — Cairn Slingers" hidden="false">
+          <description>High Ground Volley. SA +1 ⚄ while occupying a Hill.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="4d82-053d-f0d3-7507" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="1484-bb75-6fd2-4ffa" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="ba66-db22-4292-2e6e" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="2531-250e-d867-00c1" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="015f-a066-1d16-5270" name="Infantry" hidden="false" targetId="4d5e-6706-d362-94a7" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="25dc-403e-50c8-01c3" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="de4c-5910-e37b-a4a7" name="Hardened Slingstones" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+          <constraints>
+            <constraint id="8feb-1035-3e97-4925" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="4358-82dd-8e7e-78c9" name="Hardened Slingstones" hidden="false">
+              <description>SA (⚄ +1) against Infantry.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="ed3a-a72f-0185-64d3" name="Signal Stones" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="4644-94dd-e974-9460" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="dce8-503a-7990-aaea" name="Signal Stones" hidden="false">
+              <description>Once per Game Round, after this unit makes a Shooting Attack, choose its surviving target. The next Shooting Attack by another friendly unit from this Warband against that target this Player Turn may re-roll one SA die.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="d81f-a24d-fb2b-fdec" name="Veteran" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="a104-cfe1-13fe-18b1" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="9556-8889-7e51-1eeb" name="Veteran" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum 6 after modifiers). Apply Iron Resolve after permitted re-rolls and before this modifier. This does not grant a Retreat Roll where prohibited.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="7887-e777-e37e-587c" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="a07e-6efc-cee8-5d49" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="9ab6-f88f-5c22-5f71" name="Hold Thane" hidden="false" collective="false" targetId="969d-a430-c610-2e63" type="selectionEntry" import="true"/>
+            <entryLink id="db60-a1ce-8202-535a" name="Runesmith" hidden="false" collective="false" targetId="f8ce-634d-2d53-1a48" type="selectionEntry" import="true"/>
+            <entryLink id="90a4-f82e-79dc-5b56" name="Master of the Watch" hidden="false" collective="false" targetId="a379-8062-7ee3-4ebc" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="10"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="f80f-e273-d4d8-1622" name="Deepdelvers" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="2481-62f9-c1f6-3666" name="Deepdelvers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1) / 8"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="71a0-e3d4-0de4-5e10" name="Special Rules — Deepdelvers" hidden="false">
+          <description>Ambushers. Use the Core Rules for Ambushers. Tunnel Scouts. After arriving from Ambush mode, D +1 ⚄ against Shooting Attacks until the start of this unit’s next controlling Player Turn. Arrival replaces movement and does not alter the Core Rules or Battle Pack restrictions.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="efed-1c9b-f605-7fd0" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="657f-4ab0-00df-c2ce" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="bd5c-c786-f1c5-ca7a" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="87a1-0684-c929-0608" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="f0b7-da8e-57fc-5f86" name="Infantry" hidden="false" targetId="4d5e-6706-d362-94a7" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="0c83-f0ca-9da7-080a" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="2a5c-22d7-9113-a06f" name="Barbed Javelins" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+          <constraints>
+            <constraint id="c70d-55e3-a049-1d00" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="7b67-80a8-3686-32b1" name="Barbed Javelins" hidden="false">
+              <description>SA (⚄ +1) against Chariots.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="439a-31ec-af66-a8d9" name="Veteran" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="441b-f89c-3790-f8eb" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="1ab0-e97a-51af-dc86" name="Veteran" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum 6 after modifiers). Apply Iron Resolve after permitted re-rolls and before this modifier. This does not grant a Retreat Roll where prohibited.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="bf65-0195-2f06-5187" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="b291-01ee-f204-5fb8" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="bb36-4ad8-1360-5e40" name="Hold Thane" hidden="false" collective="false" targetId="969d-a430-c610-2e63" type="selectionEntry" import="true"/>
+            <entryLink id="6af7-5c5d-7b6a-5d68" name="Runesmith" hidden="false" collective="false" targetId="f8ce-634d-2d53-1a48" type="selectionEntry" import="true"/>
+            <entryLink id="b984-3a1c-ec4b-5673" name="Master of the Watch" hidden="false" collective="false" targetId="a379-8062-7ee3-4ebc" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="15"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="4bf3-da21-dc09-f24f" name="Granite Stoneguard (one per Hold Militia unit in same Warband)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="increment" field="1274-80b9-e1e9-02bd" value="1">
+          <repeats>
+            <repeat field="selections" scope="force" childId="828b-12c9-32e5-2666" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" repeats="1" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="1274-80b9-e1e9-02bd" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="0f8e-38ca-2981-f8b5" name="Granite Stoneguard" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">4"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">5</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">12</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="b59d-c2b7-6dd6-be44" name="Special Rules — Granite Stoneguard" hidden="false">
+          <description>Living Bulwark. When defending against a Combat Attack, re-roll one Defence die; accept the second result. Shield of the Hold. When eligible to support an Infantry unit containing a Character from its own Warband, contribute two extra D6 in total (instead of one), regardless of the Stoneguard’s own CA. This uses one of the attacker’s two support positions and the Stoneguard’s one support action for the Player Turn.</description>
+        </rule>
+        <rule id="2ba1-4b7e-5887-5ecd" name="Recruitment prerequisite" hidden="false">
+          <description>Recruit one Hold Militia unit in this Warband for each Granite Stoneguard unit. Each Stoneguard occupies two Core slots. Militia in other Warbands do not count.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="13a5-bdd4-b2cd-1e80" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="dabc-fae4-7491-dbbb" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="2df5-c200-a3c5-f4dc" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="38e2-d0ab-8350-02dd" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="205b-d716-123b-5c09" name="Infantry" hidden="false" targetId="4d5e-6706-d362-94a7" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="50ed-af8d-98ac-af50" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+        <categoryLink id="ce8e-8b0c-eceb-5266" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" primary="false" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="997e-94d3-263e-ef7c" name="Interlocking Shields" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="675a-9e4c-7524-7d72" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="ebc0-1b96-7545-d8ff" name="Interlocking Shields" hidden="false">
+              <description>D +1 ⚄ against Combat Attacks by Monsters.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="eeab-f383-9e1f-bce6" name="Oathguard" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="991a-bec6-1048-84c8" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="efe4-c8e0-b428-8306" name="Oathguard" hidden="false">
+              <description>Once per Game Round, when another Infantry unit containing a Character in the same Warband within 3" defends against a Combat Attack, it may re-roll one Defence die.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="c68f-1d96-64ba-fd28" name="Veteran" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="627c-f6cb-74c0-a5d9" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="9315-b6bd-6750-4922" name="Veteran" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum 6 after modifiers). Apply Iron Resolve after permitted re-rolls and before this modifier. This does not grant a Retreat Roll where prohibited.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="3852-db0f-82b7-58d4" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="0956-3b10-db62-543c" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="3473-7170-c3b6-50b1" name="Hold Thane" hidden="false" collective="false" targetId="969d-a430-c610-2e63" type="selectionEntry" import="true"/>
+            <entryLink id="ff8c-9018-4300-5b14" name="Runesmith" hidden="false" collective="false" targetId="f8ce-634d-2d53-1a48" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="23"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="6c5a-b7dd-fa9b-6f98" name="Runic Hammerguard (one per attached Runesmith in same Warband)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="increment" field="ebff-1551-724d-b977" value="1">
+          <repeats>
+            <repeat field="selections" scope="force" childId="f8ce-634d-2d53-1a48" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" repeats="1" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="ebff-1551-724d-b977" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="d8d8-937c-66f3-7265" name="Runic Hammerguard" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">4"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">5(3)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">12</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="da5a-e557-0ab1-8551" name="Special Rules — Runic Hammerguard" hidden="false">
+          <description>Hammer of the Deep. CA (⚄ +1) against enemy Infantry with an attached Mage. Against other Infantry, re-roll one CA die instead. Etched Plate. Once per game, when this unit suffers wounds from a spell, reduce the wounds remaining after Fate rolls by 1 (minimum 0).</description>
+        </rule>
+        <rule id="f20c-5b5f-e30b-2cdf" name="Recruitment prerequisite" hidden="false">
+          <description>Recruit one Runesmith attached to an eligible Infantry unit in this Warband for each Runic Hammerguard unit. Each Hammerguard occupies two Core slots. Runesmiths in other Warbands do not count. A Runesmith may be attached to the Hammerguard itself.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="5abc-fe7a-9d80-122f" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="8827-5995-c81e-1c6b" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="d2f5-84fd-8f92-4c3a" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="6301-4d9b-9db4-753d" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="4c5c-bd5f-a344-5536" name="Infantry" hidden="false" targetId="4d5e-6706-d362-94a7" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="01a1-5aa6-eadc-1a06" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+        <categoryLink id="d4fe-116d-ae43-5960" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" primary="false" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="69ef-3ef0-9f08-4468" name="Bronze Hammerheads" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="aa52-28d1-1380-706f" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="8c6d-37d4-c860-4368" name="Bronze Hammerheads" hidden="false">
+              <description>CA +1 ⚄ when attacking Monsters.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="ebe3-ae8c-4135-e81c" name="Rune-etched Helmets" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="7d4f-561f-9d14-56af" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="0131-0439-19b2-443a" name="Rune-etched Helmets" hidden="false">
+              <description>Improve F by 1 against wounds caused by spells (best 2+). Use the greater improvement if Warding Runes also applies.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="b52b-b7f2-c5ee-b77d" name="Oath Hammers" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="7c82-aaa8-301e-12a2" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="a374-464e-242b-94c3" name="Oath Hammers" hidden="false">
+              <description>Once per game, re-roll up to two CA dice in a Combat Attack.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="b47f-7217-12c1-edd8" name="Veteran" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="0afe-9bf2-a2f1-6816" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="8997-880e-ad14-1b63" name="Veteran" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum 6 after modifiers). Apply Iron Resolve after permitted re-rolls and before this modifier. This does not grant a Retreat Roll where prohibited.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="3420-5691-dbf7-5139" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="2ffc-1834-6564-5baf" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="1a18-6ced-7824-5609" name="Hold Thane" hidden="false" collective="false" targetId="969d-a430-c610-2e63" type="selectionEntry" import="true"/>
+            <entryLink id="099d-a709-d85a-5cb1" name="Runesmith" hidden="false" collective="false" targetId="f8ce-634d-2d53-1a48" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="23"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d3f8-5818-0a6e-302b" name="Gate Shieldbearers (requires Runehold Spearmen in same Warband; max 1)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="increment" field="8d1b-e18c-8d6b-4433" value="1">
+          <repeats>
+            <repeat field="selections" scope="force" childId="4aba-1738-a35b-87c5" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" repeats="1" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="c090-e931-6439-9305" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+        <constraint id="8d1b-e18c-8d6b-4433" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="e2bc-f73d-b2d8-a0af" name="Gate Shieldbearers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">4"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">12</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="c761-2072-df74-0508" name="Special Rules — Gate Shieldbearers" hidden="false">
+          <description>Overlapping Shields. Other friendly Infantry in the same Warband within 3" gain D +1 ⚄ against Shooting Attacks. A unit can receive this bonus only once per attack; it does not stack with Sheltering Bulk.</description>
+        </rule>
+        <rule id="d67c-d9bd-0f57-8b8a" name="Recruitment prerequisite" hidden="false">
+          <description>Recruit at least one Runehold Spearmen unit in this Warband to unlock one Gate Shieldbearers unit. Maximum one Gate Shieldbearers per Warband; Spearmen in other Warbands do not count.</description>
+        </rule>
+        <rule id="d756-3167-c01c-57a1" name="Recruitment limit" hidden="false">
+          <description>Maximum one Gate Shieldbearers selection per Warband. This limit resets for each separate Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="82ad-a6ad-aee9-e350" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="2095-1a0c-b4b4-62f4" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="9187-ea43-608e-3e00" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="badc-ad63-e401-23a5" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="4355-c746-5ea0-5600" name="Infantry" hidden="false" targetId="4d5e-6706-d362-94a7" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="cabd-8523-a69d-839a" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+        <categoryLink id="2657-e59c-e6ae-51ba" name="Gate Shieldbearers (maximum 1 per Warband)" targetId="eb08-6da9-958f-5db1" primary="false" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="f7e0-1fc1-8174-0b61" name="Interlocking Shields" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="6b20-b184-6947-2753" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="fdf8-13e5-b86a-3aa5" name="Interlocking Shields" hidden="false">
+              <description>D +1 ⚄ against Combat Attacks by Monsters.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="622e-4706-e74c-34d2" name="Carved Hearthstones" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="6b95-7eb6-e8c9-3445" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="50a5-4efb-9520-bd78" name="Carved Hearthstones" hidden="false">
+              <description>Once per game, re-roll one failed Fate roll against a Combat Attack; accept the new result.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="ba42-3b0e-2a82-189c" name="Mobile Pavise" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="a669-34ec-d902-e6f0" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="608e-a344-903b-2ba2" name="Mobile Pavise" hidden="false">
+              <description>This unit gains +1" to its movement allowance during Standard Moves only.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="2a50-1d16-eac3-135b" name="Veteran" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="0cf2-64e7-d791-9a16" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="8804-12d7-8a3e-c617" name="Veteran" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum 6 after modifiers). Apply Iron Resolve after permitted re-rolls and before this modifier. This does not grant a Retreat Roll where prohibited.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="7e49-7903-5307-5759" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="f6eb-b392-e71e-5cb9" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="0f60-f4a5-4704-5b8a" name="Hold Thane" hidden="false" collective="false" targetId="969d-a430-c610-2e63" type="selectionEntry" import="true"/>
+            <entryLink id="3cec-eaff-f846-5fa1" name="Runesmith" hidden="false" collective="false" targetId="f8ce-634d-2d53-1a48" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="15"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="4d0f-cdd4-54b3-6781" name="Bronze Ballistae (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="c40d-6539-e458-ab48" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="6efa-2d11-6ba1-19a9" name="Bronze Ballistae" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">2"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">0</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">6 / 48"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="6cef-fef0-d3c6-6a8b" name="Special Rules — Bronze Ballistae" hidden="false">
+          <description>Shielded Emplacement. D +2 ⚄ against Shooting Attacks. Stationary Artillery. This unit may shoot only if it remained stationary throughout its controlling Player Turn up to the shot, including during any bonus movement. All normal Shooting Attack eligibility restrictions apply. This unit cannot provide supporting attacks.</description>
+        </rule>
+        <rule id="7710-4b9e-c0e8-5f95" name="Recruitment limit" hidden="false">
+          <description>Maximum one Bronze Ballistae selection per Warband. This limit resets for each separate Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="dc87-6ab8-f4ba-4d42" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="52b2-d1d2-4736-2a7d" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="d6d5-c5bf-3e17-23db" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="e041-c4f9-bc89-a056" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="9c7f-c5cc-b456-581a" name="Infantry" hidden="false" targetId="4d5e-6706-d362-94a7" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="6395-aff7-d49e-4c05" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+        <categoryLink id="41fb-7d35-03b7-5f73" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" primary="false" hidden="false"/>
+        <categoryLink id="64a9-d179-d72d-56e5" name="Bronze Ballistae (maximum 1 per Warband)" targetId="8995-8842-126b-5683" primary="false" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="fdf0-ceee-3c13-e2d9" name="Reinforced Pavise" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="5442-e588-da0d-031a" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="37d2-614a-5f02-3eca" name="Reinforced Pavise" hidden="false">
+              <description>D +1 ⚄ against Combat Attacks by Infantry.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="40fa-456a-5953-c9a6" name="Bronze-tipped Bolts" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="5"/>
+          </costs>
+          <constraints>
+            <constraint id="61f3-735f-2925-6603" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="8337-c1f4-e0c4-432c" name="Bronze-tipped Bolts" hidden="false">
+              <description>SA (⚄ +1) against Monsters.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="1d46-ca74-f647-9c2d" name="Quick-release Carriage" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="b556-fe61-7c85-1c7d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="3d53-3d31-7252-0b5f" name="Quick-release Carriage" hidden="false">
+              <description>This unit gains +2" to its movement allowance for Standard Moves only; Stationary Artillery still applies.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="ae63-8180-9e79-5c9a" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="f85d-3590-2245-5578" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="d6de-ee48-6856-5d37" name="Hold Thane" hidden="false" collective="false" targetId="969d-a430-c610-2e63" type="selectionEntry" import="true"/>
+            <entryLink id="bb05-db4a-b490-516d" name="Runesmith" hidden="false" collective="false" targetId="f8ce-634d-2d53-1a48" type="selectionEntry" import="true"/>
+            <entryLink id="18e0-2772-d807-5d24" name="Master of the Watch" hidden="false" collective="false" targetId="a379-8062-7ee3-4ebc" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="37"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="25bf-d3cf-51ce-db56" name="Stonewrights (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="f39f-1a98-e235-36b8" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="c67d-13a1-99df-59d1" name="Stonewrights" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">1(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="9fb4-000b-6469-fe54" name="Special Rules — Stonewrights" hidden="false">
+          <description>Field Repairs. Once per Game Round, at the end of this unit’s controlling Player Turn, if it is unengaged and did not shoot, fight or support, choose another unengaged friendly Infantry unit or Monster from its Warband within 3". That unit recovers up to 2 lost W. A unit may benefit from Field Repairs only once per Game Round.</description>
+        </rule>
+        <rule id="f955-06a6-6075-58d6" name="Recruitment limit" hidden="false">
+          <description>Maximum one Stonewrights selection per Warband. This limit resets for each separate Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="54ee-80b5-e698-6385" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="0395-7e03-b443-7682" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="b637-f7af-160e-4ac9" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="afcf-c0f3-c7d0-e70f" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="4ac7-3877-9a03-5b3c" name="Infantry" hidden="false" targetId="4d5e-6706-d362-94a7" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="ff51-60ac-b99f-6726" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+        <categoryLink id="92ce-2cbf-92ea-54cf" name="Stonewrights (maximum 1 per Warband)" targetId="5ade-69f2-d0cd-57de" primary="false" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="4eb8-a0d8-1ead-6b64" name="Bronze Toolkits" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="1e76-0179-be71-daf8" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="2c73-0e22-fba0-bba2" name="Bronze Toolkits" hidden="false">
+              <description>Increase Field Repairs range to 6".</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="05a6-1c63-14aa-e395" name="Emergency Repairs" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="3829-63e0-f11c-a755" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="d089-7195-4dcb-7d9b" name="Emergency Repairs" hidden="false">
+              <description>Once per game, Field Repairs may target an engaged friendly unit; the Stonewrights must remain unengaged.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="ed28-b69a-cf53-55e4" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="4a12-9bf3-21e8-53f1" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="024b-8ff3-e5b3-5d73" name="Hold Thane" hidden="false" collective="false" targetId="969d-a430-c610-2e63" type="selectionEntry" import="true"/>
+            <entryLink id="9aca-5b6f-bdc3-57d3" name="Runesmith" hidden="false" collective="false" targetId="f8ce-634d-2d53-1a48" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="13"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7c80-a37a-1c58-0d29" name="Passfinders (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="41a1-413a-b7e3-daff" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="069b-cc33-0ff8-4ff4" name="Passfinders" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="85ea-bc00-b8a9-b8d9" name="Special Rules — Passfinders" hidden="false">
+          <description>Mark the Route. Once per Game Round, one other friendly Infantry unit in this Warband starting a Standard Move within 3" gains +2" to its movement allowance for that move only. This does not apply to charges, retreats, arrival or bonus moves. Passfinders must be unengaged when the move begins.</description>
+        </rule>
+        <rule id="32e1-03fd-037b-5d72" name="Recruitment limit" hidden="false">
+          <description>Maximum one Passfinders selection per Warband. This limit resets for each separate Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="20be-c18a-2d41-9b3d" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="2c88-4d40-6e93-1b71" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="a266-fff3-6179-eb16" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="37c7-5893-a9b0-5e5a" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="f88e-a2ec-4280-541e" name="Infantry" hidden="false" targetId="4d5e-6706-d362-94a7" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="4af3-6bc6-b5fb-3ad3" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+        <categoryLink id="077a-83d8-226f-54b1" name="Passfinders (maximum 1 per Warband)" targetId="ccdd-4478-5ffb-583c" primary="false" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="d8de-2ec8-bfa6-049b" name="Surveyor’s Flags" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="2dc5-fe79-0084-3990" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="cf83-d922-8333-890d" name="Surveyor’s Flags" hidden="false">
+              <description>Increase Mark the Route range to 6".</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="6e3a-3517-29b0-2697" name="Mountain Guides" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="4a48-03c2-30c4-b7a8" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="5247-7a5f-720b-3e71" name="Mountain Guides" hidden="false">
+              <description>Once per game, the recipient of Mark the Route also ignores up to 2" of terrain movement penalties during that move; Impassable Terrain remains prohibited.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="7607-36d5-71cb-5d82" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="8f47-5473-90fb-5af0" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="c644-0a77-fcd0-597c" name="Hold Thane" hidden="false" collective="false" targetId="969d-a430-c610-2e63" type="selectionEntry" import="true"/>
+            <entryLink id="617d-7d92-1517-5f5a" name="Runesmith" hidden="false" collective="false" targetId="f8ce-634d-2d53-1a48" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="831c-a501-0d57-ee43" name="Crag Hounds" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="b7ba-fedb-c489-d233" name="Crag Hounds" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="5fa3-4e2b-1a67-2fcd" name="Special Rules — Crag Hounds" hidden="false">
+          <description>Watchdogs. When an enemy with Ambushers makes an attack against this unit or another friendly unit within 3", the defender may re-roll one Defence die. A supporting unit is not a separate attacker. Crag Hounds also gain CA +1 ⚄ when attacking a unit with Ambushers.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="4e44-442e-1c52-aca3" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="0397-2d9d-ae99-eac3" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="4c40-1bfc-1b1b-bc03" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="3323-e36a-7f23-b682" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="b7f9-7422-c8e7-522e" name="Beasts" hidden="false" targetId="78d7-d35c-ec24-2041" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="3804-8a7c-df83-fca8" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="4dfb-482a-bc62-63b2" name="Bronze Spiked Collars" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+          <constraints>
+            <constraint id="c625-a910-7513-fc9f" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="0dd3-b00c-ea4d-2448" name="Bronze Spiked Collars" hidden="false">
+              <description>CA +1 ⚄ against Beasts.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="30df-9a9b-6751-b6ea" name="Scent Trackers" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="0744-1fa4-e87f-7466" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="ffe7-940a-2b75-89fb" name="Scent Trackers" hidden="false">
+              <description>Increase the protective range of Watchdogs to 6".</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="6397-0be8-ab5d-5e2a" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="1a41-7a59-ff22-5f71" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="0569-6fff-138d-57cd" name="Beast Warden" hidden="false" collective="false" targetId="b437-f93a-860b-830d" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="13"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="5ca7-42b7-6318-5a84" name="Mountain Goat Herd" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="ea51-4dc0-c500-7701" name="Mountain Goat Herd" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="1703-f759-5fad-6ebb" name="Special Rules — Mountain Goat Herd" hidden="false">
+          <description>Pack Animals. Once per Game Round, one other friendly Infantry unit in the same Warband beginning a Standard Move within 3" may ignore up to 2" of terrain movement penalties during that move. This does not permit entry into Impassable Terrain or apply to charges, retreats, arrival or bonus moves.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="c3d0-b2f2-42fe-60ed" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="8945-313c-04d8-eac4" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="af2e-0261-e2d6-8185" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="96a4-5f4f-53c8-3990" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="a0f3-6c02-a1cf-5796" name="Beasts" hidden="false" targetId="78d7-d35c-ec24-2041" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="7a3d-5482-d058-94fe" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="c169-f565-70f8-d10a" name="Hide Barding" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="b315-06af-1809-a8a6" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="1a85-f177-1356-8eab" name="Hide Barding" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="bb7b-841e-25f6-a1e0" name="Ironstone Hoof Guards" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="0dd8-79df-3816-f69a" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="ac3e-e1b1-bcd2-5463" name="Ironstone Hoof Guards" hidden="false">
+              <description>D +1 ⚄ against Combat Attacks while occupying a Hill.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="20a3-0c8d-3bdc-c1ab" name="Supply Crates" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="969a-8259-78c5-b679" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="f8d4-fde3-3a9b-fb02" name="Supply Crates" hidden="false">
+              <description>Once per game, at the end of this unit’s controlling Player Turn if unengaged and it did not shoot, fight or support, select another unengaged Infantry unit in its Warband within 3" to recover 1 lost W.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="0aaa-8759-4e3c-575f" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="a7de-60f7-72b1-5690" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="33e3-3c3f-b646-5d22" name="Beast Warden" hidden="false" collective="false" targetId="b437-f93a-860b-830d" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="11"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="3756-b7d4-820a-4618" name="Giant Falcon (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="286f-4ef3-c3e3-ba00" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="a591-086c-4743-4ea3" name="Giant Falcon" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="a20b-2a20-ab3f-016f" name="Special Rules — Giant Falcon" hidden="false">
+          <description>Fly. Follow Core Rules Chapter 9 for off-board flight, a 4+ landing roll from Game Round 2, normal or direct combat landing, and taking off. This unit cannot make a Retreat Move. Talon Strike. CA +1 ⚄ against an enemy the Falcon landed directly into combat with during the same Player Turn.</description>
+        </rule>
+        <rule id="cf8b-0d16-3e77-5728" name="Recruitment limit" hidden="false">
+          <description>Maximum one Giant Falcon selection per Warband. This limit resets for each separate Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="9669-739a-ad84-ab4a" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="127e-c4dc-aa65-3352" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="18a9-4ea3-fcb8-bc7c" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="6b18-670d-2672-3418" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="50ca-e7f2-4053-50eb" name="Beasts" hidden="false" targetId="78d7-d35c-ec24-2041" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="9357-95e9-deb3-b200" name="Core" targetId="5622-57f0-3ce3-ad02" primary="true" hidden="false"/>
+        <categoryLink id="3f2a-c9b2-5dd1-56a3" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" primary="false" hidden="false"/>
+        <categoryLink id="1258-83d3-f7ff-591a" name="Giant Falcon (maximum 1 per Warband)" targetId="6981-1813-97cc-5979" primary="false" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="2da1-cd27-dba7-de31" name="Bronze Talon Spurs" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="4102-2bd6-8620-a179" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="1a05-42f9-49ed-0178" name="Bronze Talon Spurs" hidden="false">
+              <description>CA (⚄ +1) against Beasts.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="7f3f-2cfd-c1f7-6345" name="Leather Falcon Hood" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="5e09-3abb-7a69-60c3" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="fd3c-0bb6-e321-ffc7" name="Leather Falcon Hood" hidden="false">
+              <description>Once per game, re-roll a failed landing die (a natural 1–3); accept the new result. This does not override legal placement requirements.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="c243-be60-14b3-c7d2" name="Far-seeing Eyes" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="b08e-67b4-bd4c-7438" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="2a53-7b33-a45f-ceca" name="Far-seeing Eyes" hidden="false">
+              <description>Once per Game Round, during its controlling player’s Shooting Phase, while on-board and unengaged, nominate one enemy within 6" before the benefiting shot. The next friendly Shooting Attack against that enemy this Player Turn may re-roll one SA die. All normal range, LOS and shooting eligibility restrictions apply. Cannot be used in the Falcon’s arrival Game Round.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="19"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="6503-aae2-66bb-f4ea" name="Stoneback Behemoth (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="499c-d302-b3bd-10ee" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="4f06-61f8-556f-2c0e" name="Stoneback Behemoth" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">4"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">5(3)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">7</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">28</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="82f4-be23-0915-0f9a" name="Special Rules — Stoneback Behemoth" hidden="false">
+          <description>Armoured Carapace. D +1 ⚄ against Combat Attacks by Monsters. Sheltering Bulk. Other friendly Infantry in the same Warband within 3" gain D +1 ⚄ against Shooting Attacks. This does not stack with Overlapping Shields or another Sheltering Bulk.</description>
+        </rule>
+        <rule id="ed62-a56c-165f-50b2" name="Recruitment limit" hidden="false">
+          <description>Maximum one Stoneback Behemoth selection per Warband. This limit resets for each separate Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="17b4-a732-5d65-6609" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="00e0-0711-5bce-71f8" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="4b0d-70ef-0c7b-81a2" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="bdb5-f098-3301-7824" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="8c6c-5b66-51ea-5a77" name="Monsters" hidden="false" targetId="6ddd-7893-8234-459e" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="8d9a-93ca-c2bc-de38" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" primary="true" hidden="false"/>
+        <categoryLink id="06fb-3c71-2274-534e" name="Stoneback Behemoth (maximum 1 per Warband)" targetId="16b2-bd6f-29bc-5688" primary="false" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="e44d-c6c8-97f7-0970" name="Bronze Carapace Plates" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="5"/>
+          </costs>
+          <constraints>
+            <constraint id="f72f-6b10-158b-b73b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="b49b-a871-dd5b-03a5" name="Bronze Carapace Plates" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="cfb0-5187-7888-7c31" name="Lookout Platform" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="6"/>
+          </costs>
+          <constraints>
+            <constraint id="6a75-2ab8-e8d4-90b4" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="9ac3-db2a-dc6d-12df" name="Lookout Platform" hidden="false">
+              <description>Gains SA 2(1) / 16".</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="d989-d706-cfce-ec79" name="Shelter Rig" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="dc57-47e0-63ba-e18b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="9826-89f5-0c6e-7393" name="Shelter Rig" hidden="false">
+              <description>Increase Sheltering Bulk range to 6".</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="4548-9fff-a3d0-5b88" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="876f-9d47-7029-56d0" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="56a1-c74b-06e1-541a" name="Beast Warden" hidden="false" collective="false" targetId="b437-f93a-860b-830d" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="59"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="be59-346d-0ec3-29e8" name="Great Mountain Ram" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="f4b1-3494-8671-e9a1" name="Great Mountain Ram" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">6(4)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">22</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="853e-4f2e-8bf3-1df7" name="Special Rules — Great Mountain Ram" hidden="false">
+          <description>Ridge Breaker. CA +1 ⚄ during a Player Turn in which this unit successfully charges a Monster or Chariot. Rockbound Hooves. Ignore movement penalties from Hills.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="d832-e7c8-c227-7e14" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="75b2-7a6b-52d4-415f" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="d50e-91e1-23a6-ab31" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="7d3c-aac2-d1b1-9b7b" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="8320-4e5e-6015-5d8c" name="Monsters" hidden="false" targetId="6ddd-7893-8234-459e" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="f64d-764f-3f4b-192a" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" primary="true" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="2d44-59cd-9ae1-6924" name="Bronze Horn Caps" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="bf37-4229-7c2f-07a0" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="d491-6f64-9478-5221" name="Bronze Horn Caps" hidden="false">
+              <description>CA (⚄ +1) against Chariots.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="3da4-3f69-6fc4-ddfa" name="Ironstone Hoof Guards" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+          <constraints>
+            <constraint id="f6ed-3e79-9889-0736" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="1650-e4e2-2a6d-59f8" name="Ironstone Hoof Guards" hidden="false">
+              <description>D +1 ⚄ against Combat Attacks while occupying a Hill.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="4233-d76e-9239-076a" name="Ramming Horns" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="2835-d829-a8ac-8238" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="a894-8aec-fb9e-87f2" name="Ramming Horns" hidden="false">
+              <description>Once per game, when charging a Monster or Chariot, if the initial M + D6 allowance after modifiers is insufficient to reach contact, re-roll the charge D6 before moving. Accept the new result and resolve the charge normally. This cannot bypass an obstructed route.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="fd86-095f-1c4e-55d4" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="7c1b-01b2-2ecf-5ca9" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="65d8-bf67-c0ab-5491" name="Beast Warden" hidden="false" collective="false" targetId="b437-f93a-860b-830d" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="43"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d6cb-2dc1-8453-fa89" name="Deep Cave Bear" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="c6f6-6049-cf7b-4883" name="Deep Cave Bear" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">6(4)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">5</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">24</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="310c-7364-5ae0-697d" name="Special Rules — Deep Cave Bear" hidden="false">
+          <description>Cave Guardian. D (⚄ +1) against Combat Attacks by Infantry while at or below half maximum W.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="086f-6179-043e-0a05" name="Runic Resistance" hidden="false" targetId="c9b5-bded-c37d-fdd4" type="rule"/>
+        <infoLink id="d038-0b3d-1629-7f90" name="Shieldwall of the Holds" hidden="false" targetId="4f7c-9046-e0a9-6c3f" type="rule"/>
+        <infoLink id="322a-388e-f3db-5e0b" name="Children of the Mountain" hidden="false" targetId="acb3-90f6-ff4f-18a2" type="rule"/>
+        <infoLink id="576f-af89-6b88-0da7" name="No Mages or Magic" hidden="false" targetId="4c48-7bee-d88f-cdd2" type="rule"/>
+        <infoLink id="af19-91c7-fed3-5c82" name="Monsters" hidden="false" targetId="6ddd-7893-8234-459e" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="9173-c868-5ac5-7836" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" primary="true" hidden="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="ccdf-89ab-baee-030e" name="Layered Hide Armour" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="5"/>
+          </costs>
+          <constraints>
+            <constraint id="7721-4971-dd2d-afdf" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="ff05-5491-0126-64bf" name="Layered Hide Armour" hidden="false">
+              <description>When defending against a CA or SA attack, re-roll one Defence die; accept the second result.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry id="7da9-34d5-e19f-5e89" name="Den Guardian" hidden="false" collective="false" type="upgrade" import="true">
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+          <constraints>
+            <constraint id="3c9e-f546-025a-c015" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="573d-a6b4-b078-826e" name="Den Guardian" hidden="false">
+              <description>Once per game, re-roll one Retreat Roll, if this unit is eligible to make one.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="8e16-2f2b-bcfb-5c20" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="8f40-236e-c847-5d75" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="c33d-bcc8-2054-5cad" name="Beast Warden" hidden="false" collective="false" targetId="b437-f93a-860b-830d" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="46"/>
+      </costs>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedRules>
+    <rule id="c9b5-bded-c37d-fdd4" name="Runic Resistance" hidden="false">
+      <description>When an enemy Mage attempts a spell that would directly affect one or more on-board friendly Runeholds units, after any permitted friendly casting re-roll and before checking the final natural match, the Runeholds player may select one casting die not already re-rolled and require the Mage to re-roll it. Accept the new result. Apply this rule once per casting attempt, regardless of the number of affected units. If Master of Wards or Rune of Severance applies, up to two distinct eligible dice may be selected instead; never exceed two. A die cannot be re-rolled twice. Spells affecting only the caster’s side or terrain, without directly affecting a friendly Runeholds unit, do not trigger this rule.</description>
+    </rule>
+    <rule id="4f7c-9046-e0a9-6c3f" name="Shieldwall of the Holds" hidden="false">
+      <description>Infantry gain D +1 ⚄ when defending against a Combat Attack during a Player Turn in which the attacker successfully charged them, provided at least one other unengaged friendly Infantry unit from their own Warband is within 3". This bonus applies once per Defence roll.</description>
+    </rule>
+    <rule id="acb3-90f6-ff4f-18a2" name="Children of the Mountain" hidden="false">
+      <description>Infantry and Beasts ignore all movement penalties imposed by Hills and cannot suffer wounds caused by Hill terrain effects. They cannot enter Impassable Terrain.</description>
+    </rule>
+    <rule id="4c48-7bee-d88f-cdd2" name="No Mages or Magic" hidden="false">
+      <description>This Faction has no spell list and may not recruit Mages. It never makes casting attempts, even near Magical Forests. Runic abilities and upgrades are Special Rules, not spells; they do not use casting dice or a Strategy Phase action unless a rule expressly says otherwise.</description>
+    </rule>
+  </sharedRules>
+</catalogue>
