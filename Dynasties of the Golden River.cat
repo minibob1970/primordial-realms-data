@@ -1,0 +1,1905 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="54ca-b183-ae31-4b0d" name="Dynasties of the Golden River" revision="9" battleScribeVersion="2.03" gameSystemId="5be8-33ad-e3bf-a32e" gameSystemRevision="9" library="false" authorName="Primordial Realms" authorUrl="https://www.primordial-realms.com/" authorContact="">
+  <comment>Dynasties of the Golden River Core Faction V1.0 — New Recruit V0.1 revision 9. Copyright © 2026 Primordial Realms. All rights reserved.</comment>
+  <forceEntries xmlns:ns0="http://www.battlescribe.net/schema/gameSystemSchema">
+    <forceEntry id="52f4-a9dd-a0ff-47cf" name="Army" hidden="false">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="3ab5-411c-9034-4373" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="b17b-46e5-1149-5fb9" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="3ab5-411c-9034-4373" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="b17b-46e5-1149-5fb9" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="3ab5-411c-9034-4373" type="max" field="forces" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <forceEntries>
+        <forceEntry id="69a3-3330-dfe6-410a" name="Warband" hidden="false">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="b17b-46e5-1149-5fb9" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <categoryLinks>
+            <categoryLink id="8fb1-3a74-ef72-4a9d" name="Core" targetId="5622-57f0-3ce3-ad02" primary="false" hidden="false">
+              <constraints>
+                <constraint id="94bc-51ec-6bc6-47dc" type="min" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+                <constraint id="b28e-5805-a35e-43b4" type="max" field="selections" scope="force" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <modifiers>
+                <modifier field="b28e-5805-a35e-43b4" type="decrement" value="1">
+                  <repeats>
+                    <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="855a-aa7e-1553-570e" repeats="1" roundUp="false"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+            </categoryLink>
+            <categoryLink id="92fc-1ec5-26d2-4116" name="Characters" targetId="c6fd-db07-ec5e-e50f" primary="false" hidden="false">
+              <constraints>
+                <constraint id="44eb-2aae-80b0-4b83" type="max" field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="84ef-a15a-5389-4cce" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" primary="false" hidden="false">
+              <constraints>
+                <constraint id="43d8-7f5a-7642-474c" type="max" field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="189d-6e89-235c-48e0" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" primary="false" hidden="true"/>
+            <categoryLink id="8ce5-1453-4af1-4862" name="Khevaru Scorpion Keeper (maximum 1 per Warband)" targetId="4481-8553-d2c3-4149" hidden="true" primary="false">
+              <constraints>
+                <constraint id="902a-47fe-a3d1-43fc" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="d47a-7eca-d34b-4634" name="Dune Scouts (maximum 1 per Warband)" targetId="9848-52a4-9a5d-48ed" hidden="true" primary="false">
+              <constraints>
+                <constraint id="716f-1fb5-ad05-4c05" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="c790-b070-ba82-4d88" name="Sacred Ibis Flock (maximum 1 per Warband)" targetId="9b43-de06-274a-4440" hidden="true" primary="false">
+              <constraints>
+                <constraint id="22dd-6fdf-ea6e-4489" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="c19e-ab32-0723-4525" name="Sunstone Sphinx (maximum 1 per Warband)" targetId="9906-19c2-9211-4dc2" hidden="true" primary="false">
+              <constraints>
+                <constraint id="138e-f5eb-ed98-4eb9" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="56d7-519d-0d50-40ba" name="Flood Surveyors (maximum 1 per Warband)" targetId="1e0c-cb37-a7a3-40cf" hidden="true" primary="false">
+              <constraints>
+                <constraint id="462c-9d73-14d1-4f6e" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="5df8-8d1a-78e5-445e" name="Mortuary Attendants (maximum 1 per Warband)" targetId="f57e-afc6-a025-43ec" hidden="true" primary="false">
+              <constraints>
+                <constraint id="8950-d35c-582b-47cf" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="a5e5-d200-0007-475a" name="Royal Sun Chariots prerequisite infantry (River Levy Spearmen or Reedbow Archers)" targetId="fec5-c532-0b5c-4609" hidden="true" primary="false"/>
+          </categoryLinks>
+        </forceEntry>
+      </forceEntries>
+    </forceEntry>
+  </forceEntries>
+  <entryLinks>
+    <entryLink id="529c-922c-7e08-4d0b" name="River Levy Spearmen" targetId="fd45-8788-3e1a-492f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="224a-44b8-ddd1-447b" name="Golden Spear Guard (one per 2 River Levy Spearmen in same Warband)" targetId="e131-b648-c577-488f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="feb0-88a1-3a92-4250" name="Reedbow Archers" targetId="7a9c-59e1-e679-42a4" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="8c2e-ba9a-d4f7-4297" name="River Clay Slingers" targetId="8333-38c9-715a-4d16" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="87d8-fa86-a445-4751" name="Kharume Longbowmen" targetId="d558-fffe-3a61-4a87" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="78cb-3f8e-ddbb-4c4a" name="Kharume Club Warriors" targetId="2a7b-191c-5f36-42a5" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="dd13-4d35-3b89-4a8d" name="Dune Scouts (max 1 per Warband)" targetId="b811-5365-1361-4e74" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="c665-19f0-5874-4026" name="Khevaru Scorpion Handlers" targetId="d419-07d0-ea23-4114" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="6c75-a923-f685-49fc" name="Desert Jackal Pack" targetId="a920-90f0-12e6-4505" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="daae-c9c9-9261-42ce" name="River Crocodiles" targetId="1d24-b174-b608-4c18" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="edb4-1e17-335f-4110" name="Sacred Ibis Flock (max 1 per Warband)" targetId="c37a-a6e5-d74d-4ded" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="698e-6483-673a-47b3" name="Giant Scorpions (one per Khevaru Scorpion Handlers in same Warband)" targetId="45cb-4303-327d-4b22" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="b57f-4ceb-dfca-4e91" name="Sunstone Sphinx (max 1 per Warband)" targetId="2d0d-9112-813c-47e2" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="f3c3-a543-f5a9-4ad4" name="Great Dune Serpent" targetId="0bdf-50d1-6bb6-4585" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="09e3-680b-c45f-4851" name="Riverrunner Chariots" targetId="51ba-4cc7-983e-4459" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="39a6-5667-818a-45c5" name="Royal Sun Chariots (one per 2 River Levy Spearmen / Reedbow Archers in same Warband)" targetId="353a-b3e3-f09c-4e27" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="0358-a1f9-3fa4-4053" name="Flood Surveyors (max 1 per Warband)" targetId="8920-ae09-b1f4-469d" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="b22b-7173-afc8-47ae" name="Mortuary Attendants (max 1 per Warband)" targetId="df78-8454-0157-496f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+  </entryLinks>
+  <sharedSelectionEntries>
+    <selectionEntry id="892b-8b7e-f5f2-496f" name="Sun-Crowned Dynast" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="4a5e-2ebf-f8e5-4335" name="Sun-Crowned Dynast" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+1</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+1</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry or Chariots</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="7a1d-ccbe-771b-41a8" name="Special Rules — Sun-Crowned Dynast" hidden="false">
+          <description>Host — Majesty of the Sun. The host improves F by 1 against Combat Attacks (best effective F 2+). Warband — Royal Banner. Once per Warband per Game Round, when another friendly Infantry or Chariots unit from its Warband within 6" of the host makes a Retreat Roll or fails a Fate roll against a Combat Attack, it may add +1 to the Retreat Roll or re-roll that failed Fate die, respectively. Choose one use only.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="ab7f-9b50-2c28-46ec" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="bf9c-6941-fd3e-4ed1" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="f063-b327-ad94-445c" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="04f5-f3a3-5dd4-4f07" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="bb46-bfaf-801a-4e2c" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="dbc4-cbb7-ec95-460d" name="Golden War Mask" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="5604-bdc3-7057-43c1" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="4980-abde-d2fa-41ca" name="Golden War Mask" hidden="false">
+              <description>Host gains D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="b936-522e-6168-4a20" name="Sunforged Blade" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="12f3-b112-5913-4160" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="4982-04a0-ab5d-435a" name="Sunforged Blade" hidden="false">
+              <description>Host gains CA (⚄ +1) against Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6cea-fce7-b54b-49d3" name="Processional Standard" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="a1b6-c6ac-fc3f-465f" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="9681-eebb-e0fb-4700" name="Processional Standard" hidden="false">
+              <description>The host gains +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="27"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="0758-917c-0de6-4ba0" name="High Priest of Nesherat" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="a85d-613d-a1bd-4172" name="High Priest of Nesherat" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+0</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+0</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="7db0-feb4-7c44-4748" name="Special Rules — High Priest of Nesherat" hidden="false">
+          <description>Host — Mage. Knows all four spells of the Lore of the Golden River and may attempt one spell per Game Round in its controlling Strategy Phase, using 5D6 before modifiers. Host — Ritual of the Rising Sun. Add one casting die if the on-board host declares a stationary commitment before casting and remains stationary that Player Turn. Independently, add one casting die if the host occupies or is within 3" of a Water Body when casting. There is no casting-dice cap. Warband — Blessing of the Banks. Once per Warband per Game Round, after a successful cast, one other friendly Infantry or Beasts unit within 6" of the host in its Warband may recover 1 lost W.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="2ea9-4935-3610-47a7" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="7388-1ad0-9907-4d66" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="5a50-1bcc-8b28-44e1" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="3dae-5e77-3142-4189" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+        <infoLink id="cca9-37cc-0cdd-40ed" name="Lore of the Golden River" targetId="c363-cac1-220a-447a" hidden="false" type="rule"/>
+        <infoLink id="656d-8c79-4523-48ee" name="Sun’s Rebuke | Double" targetId="9cc4-7935-e4b2-491f" hidden="false" type="rule"/>
+        <infoLink id="3ba5-21a0-befb-484d" name="Blessing of the Inundation | Triple" targetId="8117-18c2-143f-4a3c" hidden="false" type="rule"/>
+        <infoLink id="aa1a-f391-fb1f-4478" name="Chariots of the Dawn | Quad" targetId="2053-398a-6845-4057" hidden="false" type="rule"/>
+        <infoLink id="edd0-f362-1006-444c" name="Judgement of the Golden Sun | Quint" targetId="329e-73b5-2d53-42bd" hidden="false" type="rule"/>
+        <infoLink id="4ed0-93fe-d038-4e00" name="Golden River casting notes" targetId="9e0c-f00f-42af-4948" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="83b6-97c9-79ff-4898" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="2d98-5aab-ca89-4ef1" name="Staff of Golden Reeds" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="dd1d-7cbd-3c43-4960" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="84d1-bbd3-91ee-4524" name="Staff of Golden Reeds" hidden="false">
+              <description>Add one casting die to each casting attempt.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="499e-5774-ee93-4e26" name="Sacred Ibis Amulet" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="6ab9-2265-cd33-4029" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="9bbe-e220-3c5e-49af" name="Sacred Ibis Amulet" hidden="false">
+              <description>Once per game, after an unsuccessful initial casting roll, re-roll up to two distinct casting dice simultaneously before enemy casting interference. Accept the results. This is the single friendly casting re-roll source for that attempt.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="d14e-4e54-e97c-48e3" name="Sun Disk" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="97ea-e525-9c93-4458" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="3cf7-6c5f-ffeb-491f" name="Sun Disk" hidden="false">
+              <description>Once per game, before rolling a casting attempt, add one casting die.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="29"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="f4dd-767a-e70c-4307" name="Chariot Marshal" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="a4e6-bd0f-3bf7-48e4" name="Chariot Marshal" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+1</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+1</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+0</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry or Chariots</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="b8df-1c42-d8a4-42bc" name="Special Rules — Chariot Marshal" hidden="false">
+          <description>Host — Master of the Reins. A Chariots host gains +1" to its movement allowance during Standard Moves only. An Infantry host with usable SA may re-roll one SA die if it began its Player Turn on the battlefield and remained stationary up to the shot, including during bonus movement. Warband — Signal of the Chariots. Once per Warband per Game Round, one other friendly Chariots unit from its Warband within 6" of the host may re-roll its charge distance D6 before moving. Accept the new result; charge path restrictions still apply.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="e893-a87b-45a3-4431" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="46bf-1538-b00f-4b03" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="c7f6-5cbf-9c13-44eb" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="13af-beab-71d7-4863" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="e913-4556-0ff5-4ff5" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="b9d6-bbbf-76d2-4859" name="Bronze Signal Horn" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="f70b-3deb-c0bf-4546" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c14e-dd87-f405-4ab7" name="Bronze Signal Horn" hidden="false">
+              <description>Increase Signal of the Chariots range to 9".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="81d0-38ab-ad3f-4972" name="Royal Composite Bow" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="59b0-dc5e-3440-44de" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="7379-f3ab-3d09-432e" name="Royal Composite Bow" hidden="false">
+              <description>Increase the host’s existing SA range by 4"; requires a host with SA.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6acd-5a09-125b-495a" name="Dispatch Pennant" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="697e-655d-851f-45a3" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="4303-2107-937a-4304" name="Dispatch Pennant" hidden="false">
+              <description>Once per Game Round, another friendly unengaged Chariots unit beginning a Standard Move within 6" of the host gains +1" to its movement allowance for that move.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="8b83-d35c-2dbb-424e" name="Khevaru Scorpion Keeper (max 1 per Warband)" hidden="false" collective="false" type="upgrade" import="true">
+      <constraints>
+        <constraint id="af51-6d1a-1b93-4a96" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="f580-6d31-76cd-4ddc" name="Khevaru Scorpion Keeper" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+1</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+0</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Khevaru Scorpion Handlers, Beasts without Fly, or Giant Scorpions; max 1 per Warband</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="83d5-d084-4cef-4f18" name="Special Rules — Khevaru Scorpion Keeper" hidden="false">
+          <description>Host — Venom Master. A Giant Scorpions or Khevaru Dune Scorpions host may re-roll one CA die against Chariots. Other eligible Beasts hosts gain CA (⚄ +1) against Chariots. A Khevaru Scorpion Handlers host may contribute two extra D6 in total (instead of one) when supporting Giant Scorpions. This does not add to Masters of the Sting; the contribution remains two dice in total. Warband — Whisper of the Dunes. Once per Warband per Game Round, one other friendly Beasts or Giant Scorpions unit within 6" of the host from the same Warband may re-roll one D die against a Combat Attack.</description>
+        </rule>
+        <rule id="8858-7c95-fd14-436b" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="bf5c-7736-cb2b-4f99" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="cfe0-7eeb-b492-48bc" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="68b9-72f4-500a-4114" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="306c-3d0c-f44b-46a7" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="920c-7360-eae5-4bff" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+        <categoryLink id="c00f-6e6f-7e21-499f" name="Khevaru Scorpion Keeper (maximum 1 per Warband)" targetId="4481-8553-d2c3-4149" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="8587-7de2-fb61-46f5" name="Scorpion Idol" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="56b5-f6e1-627d-47f1" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="bb96-fd1b-b051-4197" name="Scorpion Idol" hidden="false">
+              <description>Once per game, before the host or another friendly Giant Scorpions or Khevaru Dune Scorpions unit within 6" of the host makes a Combat Attack, grant CA +1 ⚄ and a re-roll of one CA die for that attack.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="5"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="c3f1-be71-35c6-4678" name="Venom-resistant Hide" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="349a-23e5-c649-4717" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="e247-1c8d-8409-4459" name="Venom-resistant Hide" hidden="false">
+              <description>Once per game, the host may re-roll up to two failed Fate rolls caused by the same Combat Attack.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6ade-2784-238f-4d3f" name="Brood Whistle" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="dacb-5967-07dc-4304" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="8ee1-1437-6959-4b42" name="Brood Whistle" hidden="false">
+              <description>Once per Game Round, another friendly Giant Scorpions or Khevaru Dune Scorpions unit starting a Standard Move within 6" of the host gains +1" to its movement allowance for that move.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="fd45-8788-3e1a-492f" name="River Levy Spearmen" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="57f2-950f-e2d1-49c3" name="River Levy Spearmen" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="85f9-b0f9-f303-4f25" name="Special Rules — River Levy Spearmen" hidden="false">
+          <description>Reed Shield Line. D +1 ⚄ against Combat Attacks by Beasts or Chariots that successfully charged this unit in the same Player Turn. While within 3" of a scenario objective, this unit may treat a final natural 1 on its Retreat Roll as 2, after permitted re-rolls and before modifiers.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="d7ea-0b53-15fa-4344" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="45fa-b940-dbd4-4820" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="e9c1-f536-f889-4987" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="1841-fb53-77c9-4f2f" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="7cf3-082a-3342-4859" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="76bc-bafe-375d-407d" name="Royal Sun Chariots prerequisite infantry (River Levy Spearmen or Reedbow Archers)" targetId="fec5-c532-0b5c-4609" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="050b-d037-b8eb-49e4" name="Bronze Spearheads" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="179f-ef5a-6105-44cc" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="3aa3-da1d-95c7-4654" name="Bronze Spearheads" hidden="false">
+              <description>CA (⚄ +1) against Chariots.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="4195-e700-91b0-4716" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="640f-0198-c5e6-46c7" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="be3e-b260-53dc-44c4" name="Veterans" hidden="false">
+              <description>+1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="4f16-b88a-8a7e-4bcb" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="a177-b23a-9b63-4402" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="685f-6dc6-e46d-4ee6" name="Sun-Crowned Dynast" targetId="892b-8b7e-f5f2-496f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="9e13-e302-487a-43ec" name="High Priest of Nesherat" targetId="0758-917c-0de6-4ba0" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="8460-1b1c-f88c-4728" name="Chariot Marshal" targetId="3c94-4fa2-e05c-4f24" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="10"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e131-b648-c577-488f" name="Golden Spear Guard (one per 2 River Levy Spearmen in same Warband)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="increment" field="7e35-0799-a1bb-4f5f" value="1">
+          <repeats>
+            <repeat field="selections" scope="force" childId="fd45-8788-3e1a-492f" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" repeats="1" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="7e35-0799-a1bb-4f5f" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="f680-0eb2-2509-4977" name="Golden Spear Guard" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(3)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">12</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="829b-ee22-e711-4310" name="Special Rules — Golden Spear Guard" hidden="false">
+          <description>Guardians of the Throne. While joined by a Sun-Crowned Dynast, re-roll one CA die when attacking. Once per Game Round, another friendly Infantry unit containing a Character within 3" of these unengaged Guard may re-roll one failed Fate roll against a Combat Attack.</description>
+        </rule>
+        <rule id="42e2-12a0-ba65-461e" name="Recruitment prerequisite" hidden="false">
+          <description>Recruit two River Levy Spearmen units in this Warband for each Golden Spear Guard. This unit consumes two Core slots. Units in other Warbands do not count.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="ab75-df81-58cd-4ffc" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="14de-610f-373a-46af" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="7efa-5903-aaf1-4969" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="437f-9216-04cb-4204" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="81d7-9e42-a497-4602" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="de2e-0dcc-1521-427f" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="501a-0a3d-6663-41e7" name="Gilded Shield Rims" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="2357-755d-81a4-4797" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="4d04-00fd-94cc-4932" name="Gilded Shield Rims" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="5374-273a-3838-4cd8" name="Royal Standard" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="15c7-f3cd-8eae-4a09" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="ca3b-f584-4426-491d" name="Royal Standard" hidden="false">
+              <description>Once per game, re-roll this unit’s Retreat Roll.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="5e90-bb87-8163-40b5" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="ddf9-5e9b-621d-45e6" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="afc3-0bf4-ff4e-448b" name="Sun-Crowned Dynast" targetId="892b-8b7e-f5f2-496f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="f5a9-61e6-2874-44c6" name="High Priest of Nesherat" targetId="0758-917c-0de6-4ba0" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="3b82-94ec-2efe-49ec" name="Chariot Marshal" targetId="3c94-4fa2-e05c-4f24" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="21"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7a9c-59e1-e679-42a4" name="Reedbow Archers" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="9c28-8426-306c-425e" name="Reedbow Archers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">3(2) / 18"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="920e-ab75-d2d4-415f" name="Special Rules — Reedbow Archers" hidden="false">
+          <description>Reedbank Volley. Re-roll one SA die while occupying or within 1" of a Water Body.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="eb9b-e6d5-34d5-4dc9" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="a4b9-5cc2-f002-48cb" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="99c6-6e6a-d74d-4039" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="06b1-4d73-0fd9-42db" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="a7d6-8a2a-34dc-4dbb" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="4545-6e6f-8c77-41a6" name="Royal Sun Chariots prerequisite infantry (River Levy Spearmen or Reedbow Archers)" targetId="fec5-c532-0b5c-4609" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="e00f-a205-af77-432f" name="Bronze-tipped Arrows" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="d8ef-5a6c-a6a8-4caa" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="e888-8ab5-8083-415f" name="Bronze-tipped Arrows" hidden="false">
+              <description>SA +1 ⚄ when shooting.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="3299-5978-382d-4e79" name="Reed Cloaks" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="6910-d58e-389f-4c1f" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="1504-3f4c-0124-4f64" name="Reed Cloaks" hidden="false">
+              <description>D +1 ⚄ against shooting while occupying a Water Body.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="c816-6c2c-b7c7-44b2" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="9426-70ee-4411-4296" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="6c03-283a-fc31-430f" name="Sun-Crowned Dynast" targetId="892b-8b7e-f5f2-496f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="36f7-2c81-bbef-4c38" name="High Priest of Nesherat" targetId="0758-917c-0de6-4ba0" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="aa55-aaca-b828-477a" name="Chariot Marshal" targetId="f4dd-767a-e70c-4307" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="8333-38c9-715a-4d16" name="River Clay Slingers" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="6eb8-f3bb-2294-41c4" name="River Clay Slingers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1) / 16"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="f257-fcc1-cf2e-46d8" name="Special Rules — River Clay Slingers" hidden="false">
+          <description>Clay Shot. After a Shooting Attack causes at least 1 lost W, the surviving target loses 1 SA die (minimum 1 if capable of shooting) on its next Shooting Attack before the end of the next Game Round.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="0ba0-1063-8771-4273" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="6cfc-2364-e8ac-4721" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="8047-2be9-4cea-4270" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="6090-3157-533e-449b" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="5a21-e2d6-ad4a-49b7" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="40ae-4987-3936-4f45" name="Heavy Stone Shot" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="4fbf-ebdc-1e25-490c" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="bc56-32da-d220-4b45" name="Heavy Stone Shot" hidden="false">
+              <description>SA (⚄ +1) against Chariots.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="124e-61f3-2e8a-4625" name="Dust Pellets" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="6a6a-22fe-3509-43da" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="8022-ac06-a7d2-4bd1" name="Dust Pellets" hidden="false">
+              <description>Once per game, apply Clay Shot after a legal Shooting Attack even if it causes no lost W.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="2716-828f-24f2-47c3" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="8540-150f-7bf2-4240" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="4626-bc14-bfd2-4405" name="Sun-Crowned Dynast" targetId="892b-8b7e-f5f2-496f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="f5bc-4e13-11a5-4a05" name="High Priest of Nesherat" targetId="0758-917c-0de6-4ba0" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="3fa2-95e7-7bcc-4abe" name="Chariot Marshal" targetId="f4dd-767a-e70c-4307" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="10"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d558-fffe-3a61-4a87" name="Kharume Longbowmen" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="643b-123a-fae3-4ffd" name="Kharume Longbowmen" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">3(2) / 24"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="7635-e414-8ff6-4f3f" name="Special Rules — Kharume Longbowmen" hidden="false">
+          <description>Arrows of the Southern Hills. If this unit began its Player Turn on the battlefield and remained stationary up to the shot, including during bonus movement, re-roll one SA die. Once per Game Round, if its Shooting Attack causes at least 1 lost W, mark the surviving target: the next Shooting Attack by another friendly Infantry unit from its Warband against that target may re-roll one SA die. Remove the mark after use or at the end of this Player Turn.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="37b8-151a-f017-47eb" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="806c-10e4-c4ea-455e" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="c567-3729-69fb-4157" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="5824-713e-89ff-40ea" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="09df-def6-bb91-4629" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="9aec-3813-768b-4467" name="Hardened Bronze Arrows" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="e9e1-de8e-8dd1-48b6" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="20f6-f0fb-cb9f-4474" name="Hardened Bronze Arrows" hidden="false">
+              <description>SA +1 ⚄ against Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="5997-8bb9-3b59-4a1f" name="Range Stakes" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="55d0-3e46-4cef-4636" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="28c7-21ae-cfdf-497d" name="Range Stakes" hidden="false">
+              <description>Increase SA range by 3" if this unit began its Player Turn on the battlefield and remained stationary up to the shot, including during bonus movement.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="fbe2-42d3-9327-4381" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="387d-0ac1-ef62-4d33" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="3046-a215-adf8-41af" name="Sun-Crowned Dynast" targetId="892b-8b7e-f5f2-496f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="ee2b-f519-2acb-4038" name="High Priest of Nesherat" targetId="0758-917c-0de6-4ba0" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="bc0c-3819-119e-474b" name="Chariot Marshal" targetId="f4dd-767a-e70c-4307" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="14"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="2a7b-191c-5f36-42a5" name="Kharume Club Warriors" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="2ddc-411a-305b-4738" name="Kharume Club Warriors" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="196d-5244-500b-4eb9" name="Special Rules — Kharume Club Warriors" hidden="false">
+          <description>Shieldbreakers. CA (⚄ +1) against Infantry with a D profile of 4 or more before temporary modifiers. If this attack causes at least 1 lost W, the surviving target cannot provide supporting CA dice until the end of its next Player Turn or next Game Round, whichever is earlier.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="5b1e-efbc-f7a5-4812" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="8926-1a65-3126-4cc2" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="aaaf-bffb-4ce7-49f1" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="6f1f-dfb7-5909-4d23" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="4f5a-8796-e9e1-4e24" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="2c5c-2918-7a31-479f" name="Stone-headed Maces" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="9524-b1f7-05a9-4a71" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="170f-85f9-f2e8-44fd" name="Stone-headed Maces" hidden="false">
+              <description>CA +1 ⚄ against Chariots.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="e579-a122-daa6-4a5a" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="1805-a3ec-a577-435c" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="341d-3ab9-4f8d-4eb5" name="Veterans" hidden="false">
+              <description>+1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="1d50-499e-d253-4a18" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="7d69-7ef1-45e7-4768" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="81f3-3511-29ea-46a5" name="Sun-Crowned Dynast" targetId="892b-8b7e-f5f2-496f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="51e8-f667-0a35-4447" name="High Priest of Nesherat" targetId="0758-917c-0de6-4ba0" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="cdf7-7a6c-42d2-4aa4" name="Chariot Marshal" targetId="3c94-4fa2-e05c-4f24" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="b811-5365-1361-4e74" name="Dune Scouts (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="ecc0-f6bb-8552-4604" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="ad77-67a7-cd88-4230" name="Dune Scouts" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1) / 8"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="0d72-da94-4a30-435e" name="Special Rules — Dune Scouts" hidden="false">
+          <description>Ambushers. Follow Core Rules Chapter 9. Ordinary Ambushers may arrive without a roll from Game Round 2 onwards, subject to legal placement and arrival restrictions. Sand Veil. D +1 ⚄ against Shooting Attacks during the Game Round in which this unit arrives from Ambush mode.</description>
+        </rule>
+        <rule id="aa82-cdfa-e63a-44cb" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="22e8-0e4e-fcbd-4fe9" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="3edc-cf2c-d6cf-4cb2" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="60f9-96f5-a318-45b0" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="aaa5-e5ae-2c32-48e0" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="dae2-fa16-a445-4006" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="e98f-dc61-1cc7-4911" name="Dune Scouts (maximum 1 per Warband)" targetId="9848-52a4-9a5d-48ed" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="76e9-941b-b228-414e" name="Obsidian Javelins" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="baf7-937e-d58a-475e" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="75fc-b1f5-56a1-4c95" name="Obsidian Javelins" hidden="false">
+              <description>SA (⚄ +1) against Infantry.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="4fce-9d76-c549-4d83" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="8049-79f8-affb-4a96" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="b5bb-212f-5834-4643" name="Sun-Crowned Dynast" targetId="892b-8b7e-f5f2-496f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="6849-5ac2-2316-4cc2" name="High Priest of Nesherat" targetId="0758-917c-0de6-4ba0" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="f1d1-79d8-9ef0-4135" name="Chariot Marshal" targetId="f4dd-767a-e70c-4307" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="15"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d419-07d0-ea23-4114" name="Khevaru Scorpion Handlers" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="0b26-689f-2fde-41b2" name="Khevaru Scorpion Handlers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1) / 6"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="35c9-c909-2b9d-4d41" name="Special Rules — Khevaru Scorpion Handlers" hidden="false">
+          <description>Masters of the Sting. When supporting Giant Scorpions from the same Warband, contribute two extra D6 in total (instead of one). This uses one of the attacker’s two support positions and the Handlers’ one support action for the Player Turn. Calming Signals. Once per Warband per Game Round, a friendly Giant Scorpions unit within 3" of these unengaged Handlers may re-roll its Retreat Roll. In the Dominion Warhost, a Khevaru Dune Scorpions unit may be selected instead.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="8cb7-1902-a905-41a3" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="d940-e3f8-ff73-4c3b" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="2df4-ddb0-fc26-442d" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="6e32-807a-ea73-4982" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="d2f1-2a28-f8bc-46f0" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="4d98-d4ce-1b06-4bcd" name="Venom-tipped Javelins" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="7ff5-e55f-d176-4948" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="7492-662e-4601-461c" name="Venom-tipped Javelins" hidden="false">
+              <description>SA (⚄ +1) against Infantry or Beasts.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="9342-684b-b6e6-4018" name="Handler’s Harness" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="7492-4ef4-6417-4e5b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="6710-e47f-c4b2-4390" name="Handler’s Harness" hidden="false">
+              <description>Increase Calming Signals range to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="5368-1452-dd8f-400f" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="1e5d-9ce8-1c6e-417e" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="3626-d993-5a3a-4ab5" name="Sun-Crowned Dynast" targetId="892b-8b7e-f5f2-496f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="78ca-2894-3181-40c2" name="High Priest of Nesherat" targetId="0758-917c-0de6-4ba0" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="b994-2971-2dc8-4a62" name="Chariot Marshal" targetId="f4dd-767a-e70c-4307" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="9ece-3bfb-26b5-4986" name="Khevaru Scorpion Keeper (max 1 per Warband)" targetId="8b83-d35c-2dbb-424e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="14"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="a920-90f0-12e6-4505" name="Desert Jackal Pack" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="efba-53be-174d-41ff" name="Desert Jackal Pack" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="74cc-8150-0c68-4ab8" name="Special Rules — Desert Jackal Pack" hidden="false">
+          <description>Pack Harriers. When an enemy with Ambushers makes an attack against this unit or another friendly unit within 3", the defender may re-roll one Defence die. A supporting unit is not a separate attacker. Desert Jackal Packs also gain CA +1 ⚄ when attacking a unit with Ambushers.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="ec83-4645-1a15-4e9b" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="1aba-a365-2b72-45c5" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="18f4-57f6-6644-4523" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="6347-d9b4-93ae-4dd5" name="Beasts" targetId="78d7-d35c-ec24-2041" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="4dcc-0630-c7e8-402d" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="9e4d-b02c-0b4c-4bcb" name="Bronze Fang Collars" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="7527-c4a5-1f71-41ed" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="792b-94ab-3da3-417a" name="Bronze Fang Collars" hidden="false">
+              <description>CA (⚄ +1) against Beasts.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6152-36ee-2824-4f0c" name="Scent Trackers" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="4f27-cc27-a08b-4b8a" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="8210-ef2f-e2be-441b" name="Scent Trackers" hidden="false">
+              <description>Increase the protective range of Pack Harriers to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="caf9-6a29-857d-49fc" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="c41a-0271-cf39-4914" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="a379-233a-3f82-4b2d" name="Khevaru Scorpion Keeper (max 1 per Warband)" targetId="8b83-d35c-2dbb-424e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="13"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="1d24-b174-b608-4c18" name="River Crocodiles" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="11da-cc3a-264b-421c" name="River Crocodiles" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">12</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="a560-6439-c183-4b1f" name="Special Rules — River Crocodiles" hidden="false">
+          <description>River Lurkers. Ignore all Water Body movement penalties. While occupying a Water Body, re-roll one D die against Combat Attacks. Terrain wounds still apply. Ambushers. Follow Core Rules Chapter 9, including automatic arrival from Game Round 2 onwards and legal placement restrictions.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="605a-1d35-3b44-4cc1" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="e8cb-a1d1-de81-4cfa" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="b85e-214c-3924-4196" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="b718-9907-cfbf-4424" name="Beasts" targetId="78d7-d35c-ec24-2041" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="2917-0cf0-13a1-473e" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="8be9-95f4-4802-4481" name="Thick Scales" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="35c2-f848-9bbe-448c" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="d5f1-a457-65a5-4ce5" name="Thick Scales" hidden="false">
+              <description>D +1 ⚄ against Combat Attacks by Beasts.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="f929-08b9-909c-4923" name="Riverbank Sentinel" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="1948-04dd-9861-4ab9" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c645-32e3-be2e-4aa4" name="Riverbank Sentinel" hidden="false">
+              <description>+1 to Retreat Rolls while occupying a Water Body (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="1846-d747-5396-4cdb" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="1f2f-0ba1-c22b-4af1" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="e34f-21a8-265c-41e2" name="Khevaru Scorpion Keeper (max 1 per Warband)" targetId="8b83-d35c-2dbb-424e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="17"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="c37a-a6e5-d74d-4ded" name="Sacred Ibis Flock (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="0fc1-5d81-59d3-424b" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="e1fb-af48-780d-45a1" name="Sacred Ibis Flock" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="5a2d-357b-6ea2-48f9" name="Special Rules — Sacred Ibis Flock" hidden="false">
+          <description>Fly. Follow Core Rules Chapter 9 for off-board flight, a 4+ landing roll from Game Round 2, normal or direct combat landing, and taking off. This unit cannot make a Retreat Move. Blinding Wings. When attacking an enemy this unit landed directly into combat with during the same Player Turn, that defender suffers D −1 ⚄ for that attack (minimum two D dice). Omen of Nesherat. Once per Warband per Game Round, during Strategy before a friendly High Priest from this Warband within 6" makes a casting attempt, an on-board, unengaged Ibis Flock may grant that attempt +1 casting die. It cannot be used in the Ibis Flock’s arrival Game Round.</description>
+        </rule>
+        <rule id="cb7a-eb3a-8b03-4ac4" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="fcb1-054d-9b76-42a1" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="2e8c-e344-9f88-4c9d" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="42c7-8631-3f12-4a8b" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="3e80-282c-9b01-4bc8" name="Beasts" targetId="78d7-d35c-ec24-2041" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="9f32-99f4-14d6-44a7" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="63d8-da2c-3a16-45d6" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" hidden="true" primary="false"/>
+        <categoryLink id="5c73-8762-92f4-4ba8" name="Sacred Ibis Flock (maximum 1 per Warband)" targetId="9b43-de06-274a-4440" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="d92b-f474-1eca-4549" name="Sun-feather Charm" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="f7fa-98e3-8794-4eec" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="1073-e29f-84e1-463b" name="Sun-feather Charm" hidden="false">
+              <description>Once per game, re-roll a failed landing die (natural 1–3); accept the new result. This does not override legal placement requirements.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="71f1-dc49-0098-4a14" name="Sacred Feathers" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="f238-45d0-eb9b-4c46" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="0e65-605f-2ffc-4c4c" name="Sacred Feathers" hidden="false">
+              <description>Increase Omen of Nesherat range to 9".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="18"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="45cb-4303-327d-4b22" name="Giant Scorpions (one per Khevaru Scorpion Handlers in same Warband)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="increment" field="a997-0b60-cac7-417c" value="1">
+          <repeats>
+            <repeat field="selections" scope="force" childId="d419-07d0-ea23-4114" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" repeats="1" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="a997-0b60-cac7-417c" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="80f1-7007-e3dd-45b7" name="Giant Scorpions" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">6(4)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">5</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">24</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="5294-4100-da0f-45d8" name="Special Rules — Giant Scorpions" hidden="false">
+          <description>Venomous Sting. After this unit resolves a Combat Attack that causes at least 1 lost W, its surviving target suffers 1 additional wound. Roll Fate separately against this additional wound. Pincer Grip. When an enemy attempts to retreat from this unit, reduce its normal adjusted Retreat allowance by 2" if a legal Retreat Move is still possible with that reduced allowance. Otherwise use the normal allowance. Resolve the Retreat Table normally after completing the move.</description>
+        </rule>
+        <rule id="dde6-6ca9-8974-4ed3" name="Recruitment prerequisite" hidden="false">
+          <description>Recruit one Khevaru Scorpion Handlers unit in this Warband for each Giant Scorpions unit. Units in other Warbands do not count.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="3696-2ef7-0c76-4e03" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="7ed1-f2c2-3c22-4187" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="2dd4-d094-61ff-4888" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="c795-af8e-0fb6-414b" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="caf9-c9fe-9ac2-472e" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="5599-c3ee-fdb0-4b05" name="Bronze Carapace Plates" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="5012-3f2e-9907-4c21" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="53a5-194a-5736-4db7" name="Bronze Carapace Plates" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="269d-19fe-9095-41c5" name="Concentrated Venom" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="afea-55ff-f7a9-409d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="3ad5-99da-fa6c-42a8" name="Concentrated Venom" hidden="false">
+              <description>Venomous Sting causes 2 additional wounds instead of 1; normal Fate applies.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="2adf-68da-0e32-4c7e" name="Burrowing Claws" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="1ffd-e3b3-f0cf-4bb1" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="2661-7dad-4de3-4e11" name="Burrowing Claws" hidden="false">
+              <description>Once per game when beginning a legal Standard Move, ignore up to 2" of terrain movement penalties.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="c581-9e86-dd79-4757" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="dd60-c967-6e75-47b6" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="fc89-538c-bc07-43c9" name="Khevaru Scorpion Keeper (max 1 per Warband)" targetId="8b83-d35c-2dbb-424e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="50"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="2d0d-9112-813c-47e2" name="Sunstone Sphinx (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="b8ce-918f-85fc-4aa9" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="1a0b-0123-e6dd-4ca9" name="Sunstone Sphinx" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">6(4)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">6</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">28</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">4+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="9266-1f9a-859a-4685" name="Special Rules — Sunstone Sphinx" hidden="false">
+          <description>Riddle of the Ancients. Once per Game Round, when an enemy Mage within 6" attempts a spell that would directly affect this unit or another friendly Infantry unit within 3" of it, select one casting die not already re-rolled and force a re-roll after any permitted friendly casting re-roll and before checking the final natural match. Accept the new result. Does not stack with other forced re-roll abilities. Guardian of the Necropolis. Once per Warband per Game Round, another friendly Infantry unit from its Warband within 3" may re-roll one failed Fate roll against a Combat Attack.</description>
+        </rule>
+        <rule id="be06-a7cd-0e70-4df0" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="d2e7-b8e8-24b3-4959" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="9bbb-d4a9-af1c-4003" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="3860-c1e5-3bcb-45d3" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="8d03-e44e-954c-4b5e" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="5131-4ccd-9c48-4ec0" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+        <categoryLink id="2ce7-1fb9-8976-44a3" name="Sunstone Sphinx (maximum 1 per Warband)" targetId="9906-19c2-9211-4dc2" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="f429-e138-d082-4333" name="Gilded Stone Wings" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="deb3-aa46-0b69-4058" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="b8e2-9c60-a05e-4ee2" name="Gilded Stone Wings" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks. Does not grant Fly.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="8ef8-e9d9-49c9-4a7d" name="Tomb Seal" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="d1d2-d45b-1fb1-4a1c" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="db00-8d8f-4245-4b98" name="Tomb Seal" hidden="false">
+              <description>Once per game, another friendly Infantry unit within 3" may re-roll its Retreat Roll.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="64"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="0bdf-50d1-6bb6-4585" name="Great Dune Serpent" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="ccb0-30b1-cac2-4503" name="Great Dune Serpent" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">6(3)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1) / 8"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">24</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="c567-80bd-c11f-4dfd" name="Special Rules — Great Dune Serpent" hidden="false">
+          <description>Spitting Venom. SA (⚄ +1) against Infantry or Beasts. Coils of the Desert. If its Combat Attack causes at least 1 lost W, the surviving target cannot receive supporting attack dice on its next Combat Attack before the end of the next Game Round.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="a071-1dfb-ed7a-4402" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="382c-83fc-9bd8-442f" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="aabc-6b3f-e709-4fcd" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="9ea7-39ad-3b89-49c3" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="3107-8369-1305-496d" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="0802-7eb1-2ac9-4d75" name="Ancient Scales" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="8746-af30-daaa-430c" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="5665-0689-515a-4870" name="Ancient Scales" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="892a-54dd-dd55-465e" name="Searing Venom" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="a018-2c97-4b60-41d5" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="377e-9732-fd39-42c5" name="Searing Venom" hidden="false">
+              <description>If a Shooting Attack causes lost W, the surviving target cannot recover W until the end of its next Player Turn or next Game Round, whichever is earlier.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="48"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="51ba-4cc7-983e-4459" name="Riverrunner Chariots" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="1319-3a3d-eac5-4d66" name="Riverrunner Chariots" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">10"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">3(2) / 18"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">12</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Chariots</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="da18-d6a7-2d58-42ab" name="Special Rules — Riverrunner Chariots" hidden="false">
+          <description>Running Bowmen. After a Standard Move of at least 4", gain SA +1 ⚄ for this Player Turn. Normal shooting eligibility applies.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="c1e6-caf7-bc7f-4150" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="0835-4d9e-d439-4ff7" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="71bc-7112-0364-40ff" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="ff61-918a-3c8b-4424" name="Chariots" targetId="7e13-e748-d119-9a8a" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="9840-19e6-6d2f-4399" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="ba4e-82d3-9ca4-409e" name="Composite Bows" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="603f-46c9-22c0-47fa" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="223d-595a-1d16-4cd9" name="Composite Bows" hidden="false">
+              <description>Increase SA range by 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="46f3-a368-3034-491a" name="Bronze Arrowheads" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="fa7e-df85-410f-4ee6" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="102e-5321-0192-4df7" name="Bronze Arrowheads" hidden="false">
+              <description>SA (⚄ +1) against Infantry.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="7dc2-8488-7564-4800" name="Courier Harness" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="850a-e257-a393-4d04" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="68a7-b51e-fe4f-4956" name="Courier Harness" hidden="false">
+              <description>Once per Game Round, another friendly Infantry unit beginning a Standard Move within 3" gains +1" M if this unit is unengaged.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="c5f6-1aa0-dc1c-4497" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="d7b8-a67f-e157-4db2" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="3b2b-1763-7017-441d" name="Sun-Crowned Dynast" targetId="892b-8b7e-f5f2-496f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="1351-f819-d6bb-4573" name="Chariot Marshal" targetId="f4dd-767a-e70c-4307" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="26"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="353a-b3e3-f09c-4e27" name="Royal Sun Chariots (one per 2 River Levy Spearmen / Reedbow Archers in same Warband)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="increment" field="ef04-47af-148b-4ee7" value="1">
+          <repeats>
+            <repeat field="selections" scope="force" childId="fec5-c532-0b5c-4609" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" repeats="1" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="ef04-47af-148b-4ee7" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="5e71-829b-a5ab-437f" name="Royal Sun Chariots" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">9"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(3)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1) / 8"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">14</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Chariots</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="12a4-a671-f91b-46d9" name="Special Rules — Royal Sun Chariots" hidden="false">
+          <description>Royal Impact. Gain CA +1 ⚄ against Infantry this unit successfully charged during the same Player Turn, in addition to Impact Charge. Once per Warband per Game Round, another friendly Infantry or Chariots unit within 3" of this unit may add +1 to a Retreat Roll (maximum modified result 6). Shielded Crew. D +1 ⚄ against Shooting Attacks while joined by a Sun-Crowned Dynast or Chariot Marshal.</description>
+        </rule>
+        <rule id="9a29-d0b3-34c9-4436" name="Recruitment prerequisite" hidden="false">
+          <description>Recruit any two River Levy Spearmen and/or Reedbow Archers units in this Warband for each Royal Sun Chariots unit. Both types count together. Units in other Warbands do not count.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="7c85-c09d-ec33-4db7" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="461d-a1a0-6f0f-4d97" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="bd43-2711-010c-4f0a" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="f6f3-52e6-3423-43a7" name="Chariots" targetId="7e13-e748-d119-9a8a" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="215f-edcb-d811-490e" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="6012-bddb-c350-4c15" name="Bronze Axle Blades" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="d902-6dd6-d859-4807" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="e1b2-b1d6-7908-4af9" name="Bronze Axle Blades" hidden="false">
+              <description>CA +1 ⚄ against Beasts this unit successfully charged during the same Player Turn.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="1e31-d85d-e9f6-4b53" name="Reinforced Wheels" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="353e-1e99-1010-464a" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="92cc-49d5-e880-4bb1" name="Reinforced Wheels" hidden="false">
+              <description>Once per game, ignore one wound from Fragile Mobility. Other terrain effects still apply.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="a563-5701-dac9-47f5" name="Veteran Crew" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="546f-1bf7-4fe5-436b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="bd7a-339a-40c1-4abd" name="Veteran Crew" hidden="false">
+              <description>+1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="dbe5-6430-333c-40a2" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="d313-3843-4324-4287" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="7abc-6178-7281-4804" name="Sun-Crowned Dynast" targetId="892b-8b7e-f5f2-496f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="fea3-1b11-317e-4f62" name="Chariot Marshal" targetId="f4dd-767a-e70c-4307" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="35"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="8920-ae09-b1f4-469d" name="Flood Surveyors (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="fe85-f21a-8e95-4fba" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="9044-f530-32a1-45c7" name="Flood Surveyors" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="3191-7b57-f81a-40ee" name="Special Rules — Flood Surveyors" hidden="false">
+          <description>Survey the Ford. Once per Game Round, another unengaged friendly Infantry, Beasts or Chariots unit from its Warband beginning a Standard Move within 3" of these unengaged Surveyors may choose either to ignore up to 2" of Water Body movement penalties or to gain +1" M on a move that does not enter a Water Body. Choose before moving. Terrain wounds and Fragile Mobility still apply.</description>
+        </rule>
+        <rule id="5598-9b0e-3aef-40cf" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="a08b-100c-9702-490c" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="88d1-fc31-3cd2-42d0" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="6d66-0c0b-f734-40cc" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="108f-c3da-fe38-4cb2" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="f30d-0965-dfdf-4302" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="d34d-c3be-6778-49c8" name="Flood Surveyors (maximum 1 per Warband)" targetId="1e0c-cb37-a7a3-40cf" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="e011-72ae-4249-4a52" name="Measuring Reeds" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="2553-9778-4fc3-4e6d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="6381-8fdf-4e51-4ba6" name="Measuring Reeds" hidden="false">
+              <description>Increase Survey the Ford range to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="e25b-4f02-31ef-405a" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="649f-ec89-97d3-48b2" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c952-240a-9e8d-4099" name="Veterans" hidden="false">
+              <description>+1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="c0ff-71ab-abca-44e1" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="8932-5d3b-4d66-47c6" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="894c-4371-80a0-44b0" name="Sun-Crowned Dynast" targetId="892b-8b7e-f5f2-496f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="6a44-bce1-92ab-4b61" name="High Priest of Nesherat" targetId="0758-917c-0de6-4ba0" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="82dd-ca61-5646-49f6" name="Chariot Marshal" targetId="3c94-4fa2-e05c-4f24" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="df78-8454-0157-496f" name="Mortuary Attendants (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="275f-cc86-054f-43d7" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="987d-6f4e-b7a1-47ac" name="Mortuary Attendants" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">1(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="e075-26a1-5382-49cc" name="Special Rules — Mortuary Attendants" hidden="false">
+          <description>Rites of Preservation. Once per Game Round, at the end of this unit’s controlling Player Turn, if it is unengaged and did not shoot, fight or support, another unengaged friendly Infantry or Beasts unit from its Warband within 3" recovers up to 2 lost W.</description>
+        </rule>
+        <rule id="a125-7d3a-9f75-4d8e" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="3278-cc73-1b54-4911" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="cd90-ce29-ef29-4a67" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="9f9a-cded-fec9-4a88" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="7436-73ab-a966-40b8" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="63b7-d076-aa9b-4c30" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="e84c-359a-6cc5-4f0c" name="Mortuary Attendants (maximum 1 per Warband)" targetId="f57e-afc6-a025-43ec" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="ad4b-c784-8b58-4e16" name="Embalming Oils" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="fd7d-c5cc-808f-4013" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="cc5c-5a53-0eb4-45ec" name="Embalming Oils" hidden="false">
+              <description>Increase Rites of Preservation range to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="b1a2-96ae-b0a5-43e7" name="Solar Censer" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="b296-2cde-fbf3-488a" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c4d7-59a4-1b5a-4f24" name="Solar Censer" hidden="false">
+              <description>During Strategy, if on-board and unengaged, commit to remain stationary and not shoot, fight or support this Player Turn, instead of using Rites of Preservation. Prepare a rite. The next friendly High Priest from this Warband casting within 3" this Player Turn may consume it for +1 casting die. The Attendants must remain alive and unengaged; unused preparation expires at the end of this Player Turn.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="8435-b1a8-dd0c-4ff2" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="5c90-7d3b-0f0f-4477" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="92bd-7b87-a4cd-4eeb" name="Veterans" hidden="false">
+              <description>+1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="4b8b-2d9b-7ccb-48cc" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="aa88-03dc-1403-4d83" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="5b93-2cf5-9922-48f6" name="Sun-Crowned Dynast" targetId="892b-8b7e-f5f2-496f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="4606-fb1e-c508-4ba9" name="High Priest of Nesherat" targetId="0758-917c-0de6-4ba0" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="0246-165b-b940-464a" name="Chariot Marshal" targetId="3c94-4fa2-e05c-4f24" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="13"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="3c94-4fa2-e05c-4f24" name="Chariot Marshal" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="13de-4aab-2f9f-4403" name="Chariot Marshal" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+1</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+1</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+0</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry or Chariots</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="39c0-c713-5b0a-4d39" name="Special Rules — Chariot Marshal" hidden="false">
+          <description>Host — Master of the Reins. A Chariots host gains +1" to its movement allowance during Standard Moves only. An Infantry host with usable SA may re-roll one SA die if it began its Player Turn on the battlefield and remained stationary up to the shot, including during bonus movement. Warband — Signal of the Chariots. Once per Warband per Game Round, one other friendly Chariots unit from its Warband within 6" of the host may re-roll its charge distance D6 before moving. Accept the new result; charge path restrictions still apply.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="4e33-b2ff-3eb0-4a26" name="Born of the Flood" targetId="f343-6a93-e2f6-41bb" hidden="false" type="rule"/>
+        <infoLink id="a809-2ce7-e748-4a25" name="Royal Procession" targetId="a6ed-50ca-8e00-45fd" hidden="false" type="rule"/>
+        <infoLink id="b809-f7a0-bb5a-4a57" name="Pact of Sand and Reed" targetId="51e5-00e7-27bd-4b14" hidden="false" type="rule"/>
+        <infoLink id="9965-e2ce-3ca8-4335" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="808d-7059-959c-4fa5" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="1ed9-d498-040c-4b3f" name="Bronze Signal Horn" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="4023-aaeb-1a91-4bc9" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="8d5a-bef1-5c99-4d15" name="Bronze Signal Horn" hidden="false">
+              <description>Increase Signal of the Chariots range to 9".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="36ef-a5d5-30c9-4998" name="Dispatch Pennant" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="8b23-9741-414d-4106" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="7fd4-9e4d-6bd7-40e9" name="Dispatch Pennant" hidden="false">
+              <description>Once per Game Round, another friendly unengaged Chariots unit beginning a Standard Move within 6" of the host gains +1" to its movement allowance for that move.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="25"/>
+      </costs>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedRules>
+    <rule id="f343-6a93-e2f6-41bb" name="Born of the Flood" hidden="false">
+      <description>Friendly Infantry and Beasts reduce each Water Body movement penalty by 1", to a minimum penalty of 0". Terrain wounds and other effects still apply. This does not permit entry into Impassable Terrain.</description>
+    </rule>
+    <rule id="a6ed-50ca-8e00-45fd" name="Royal Procession" hidden="false">
+      <description>Once per Warband per Game Round, a friendly Chariots unit within 3" of an unengaged friendly Infantry unit from its Warband may re-roll one D die against a Shooting Attack.</description>
+    </rule>
+    <rule id="51e5-00e7-27bd-4b14" name="Pact of Sand and Reed" hidden="false">
+      <description>Once per Warband per Game Round, when a friendly Infantry unit is supported by at least one eligible Beasts unit from its Warband, or a friendly Beasts or Monsters unit is supported by at least one eligible Infantry unit from its Warband, the attacker may re-roll one CA die. Normal support rules apply.</description>
+    </rule>
+    <rule id="c363-cac1-220a-447a" name="Lore of the Golden River" hidden="false">
+      <description>Known only by the High Priest of Nesherat. Four rites draw on the powers of the river, the sun and the royal dead. During Strategy, choose one known spell and declare all targets before rolling 5D6 plus modifiers. Follow Core Rules Chapter 10.2: a natural match of at least the required size succeeds. One attempt per Mage per Game Round, even if failed. Resolve at most one eligible friendly casting re-roll source, then enemy casting interference, before checking the final natural match. Sacred Ibis Amulet requires an unsuccessful initial roll. No die may be re-rolled twice. Measure from the host; all unit targets and sources must be on the battlefield. Eligible friendly targets may include the host. No casting-dice cap applies.</description>
+    </rule>
+    <rule id="9cc4-7935-e4b2-491f" name="Sun’s Rebuke | Double" hidden="false">
+      <description>Target. One visible enemy with SA greater than 0 within 12". Effect. On its next Shooting Attack, the target loses 1 SA die (minimum 1 if otherwise able to shoot) and cannot re-roll SA dice. Expires after that attack or at the end of the next Game Round, whichever is earlier.</description>
+    </rule>
+    <rule id="8117-18c2-143f-4a3c" name="Blessing of the Inundation | Triple" hidden="false">
+      <description>Target. One visible battlefield point within 12". Effect. Place a Sacred Crossing marker centred on the chosen point, with a 3" radius. Friendly units beginning a Standard Move with any part of their base within this area may ignore up to 2" of Water Body or Forest movement penalties in total during that move (minimum remaining penalty 0"). Terrain wounds, Fragile Mobility and Impassable Terrain restrictions still apply. Lasts until the end of the next Game Round; a new friendly Sacred Crossing marker replaces the old one.</description>
+    </rule>
+    <rule id="2053-398a-6845-4057" name="Chariots of the Dawn | Quad" hidden="false">
+      <description>Target. Up to two friendly Infantry or Chariots units from the caster’s Warband within 12" and LOS. Effect. At the end of each target’s next Player Turn after casting, it may make a bonus move of up to 3" if unengaged and it did not charge or retreat during that Player Turn. A unit committed to remaining stationary, a unit that arrived this Game Round or a unit that has already made a friendly bonus move this Game Round cannot use it. Apply normal terrain, spacing and scenario restrictions. No new attack, Player Turn or charge. Expires after that Player Turn or the end of the next Game Round, whichever is earlier.</description>
+    </rule>
+    <rule id="329e-73b5-2d53-42bd" name="Judgement of the Golden Sun | Quint" hidden="false">
+      <description>Target. One visible unengaged enemy within 18", plus up to two other visible unengaged enemies within 3" of the first and within 18" of the caster. Effect. For each target, in the caster’s chosen order, its controller chooses to suffer 4 direct spell wounds (Fate permitted; no D roll or Desperate Defence) or immediately move its base 3" along a legal path, ending farther from the caster and unengaged. Apply terrain penalties and hazards. If a full 3" legal move is impossible, suffer the wounds instead. This is forced displacement, not a Standard Move, Retreat or Player Turn. No unit may be displaced by this spell more than once per Game Round; a repeat target must suffer wounds.</description>
+    </rule>
+    <rule id="9e0c-f00f-42af-4948" name="Golden River casting notes" hidden="false">
+      <description>Casting bonuses include eligible terrain. Identical effects do not stack. Sacred Crossing markers do not block LOS, change terrain or count as objectives.</description>
+    </rule>
+  </sharedRules>
+</catalogue>
