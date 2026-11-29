@@ -1,0 +1,1843 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="3700-667e-eed3-4c42" name="Verdant Kin" revision="11" battleScribeVersion="2.03" gameSystemId="5be8-33ad-e3bf-a32e" gameSystemRevision="11" library="false" authorName="Primordial Realms" authorUrl="https://www.primordial-realms.com/" authorContact="">
+  <comment>Verdant Kin Core Faction V1.0 — New Recruit V0.1 revision 10. Copyright © 2026 Primordial Realms. All rights reserved. Revision 11: extend opposing-Army exclusion to Bronze Sea; recruitment data unchanged.</comment>
+  <forceEntries xmlns:ns0="http://www.battlescribe.net/schema/gameSystemSchema">
+    <forceEntry id="56c3-695f-317e-472d" name="Army" hidden="false">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="731c-591a-8f1a-4056" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="b17b-46e5-1149-5fb9" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="731c-591a-8f1a-4056" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="b17b-46e5-1149-5fb9" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="52f4-a9dd-a0ff-47cf" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="731c-591a-8f1a-4056" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="52f4-a9dd-a0ff-47cf" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="86c8-1ff1-ffa1-432d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="731c-591a-8f1a-4056" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="86c8-1ff1-ffa1-432d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="731c-591a-8f1a-4056" type="max" field="forces" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <forceEntries>
+        <forceEntry id="eee6-2a28-1ea4-4611" name="Warband" hidden="false">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="b17b-46e5-1149-5fb9" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="52f4-a9dd-a0ff-47cf" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="86c8-1ff1-ffa1-432d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <categoryLinks>
+            <categoryLink id="dfbb-7095-1a20-4f36" name="Core" targetId="5622-57f0-3ce3-ad02" primary="false" hidden="false">
+              <constraints>
+                <constraint id="6115-61c2-b81f-4978" type="min" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+                <constraint id="62c2-7f32-3a61-4f93" type="max" field="selections" scope="force" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <modifiers>
+                <modifier field="62c2-7f32-3a61-4f93" type="decrement" value="1">
+                  <repeats>
+                    <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="855a-aa7e-1553-570e" repeats="1" roundUp="false"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+            </categoryLink>
+            <categoryLink id="507e-0389-ba22-4e0e" name="Characters" targetId="c6fd-db07-ec5e-e50f" primary="false" hidden="false">
+              <constraints>
+                <constraint id="a858-ce67-e0d5-4636" type="max" field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="d42e-9254-1451-4f86" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" primary="false" hidden="false">
+              <constraints>
+                <constraint id="def4-ba06-eac1-42c6" type="max" field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <modifiers>
+                <modifier field="def4-ba06-eac1-42c6" type="decrement" value="1">
+                  <repeats>
+                    <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="a3cd-6491-09de-4149" repeats="1" roundUp="false"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+            </categoryLink>
+            <categoryLink id="54b1-bfba-bcb5-4282" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" primary="false" hidden="true"/>
+            <categoryLink id="9da7-7890-7038-418d" name="Ancient Grove Warden (maximum 1 per Warband)" targetId="d3b5-6bd7-2f0b-496f" hidden="true" primary="false">
+              <constraints>
+                <constraint id="05f5-8080-de94-4a65" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="f083-fe4a-07d7-4068" name="Jungle Stalkers (maximum 1 per Warband)" targetId="0c8d-7632-d6cd-43fc" hidden="true" primary="false">
+              <constraints>
+                <constraint id="3035-05ad-4dc4-4798" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="8511-184f-1645-4a91" name="Canopy Guides (maximum 1 per Warband)" targetId="7bc5-4f9b-36eb-4229" hidden="true" primary="false">
+              <constraints>
+                <constraint id="6c0f-a9af-7fac-4679" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="2d71-d42b-7c4f-4de0" name="Herbalists (maximum 1 per Warband)" targetId="6fe9-7646-6813-49a8" hidden="true" primary="false">
+              <constraints>
+                <constraint id="ce1f-97ec-6a92-4ea8" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="7986-ce7a-0d9e-4309" name="Great Hornbill Flock (maximum 1 per Warband)" targetId="5f8c-63bb-5021-4431" hidden="true" primary="false">
+              <constraints>
+                <constraint id="a2d6-3014-a815-4b26" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="1efa-3f9c-c2ab-4bac" name="Barkbound prerequisite infantry (Leafblade Hunters or Thorn Spear Kin)" targetId="edbd-4e0f-3215-410f" hidden="true" primary="false"/>
+            <categoryLink id="dbea-0832-ec78-4752" name="Extra Monster / Chariot slot (two-slot units)" targetId="a3cd-6491-09de-4149" hidden="true" primary="false"/>
+            <categoryLink id="dae7-6340-8e81-45d6" name="Rootwardens prerequisite Characters (Tree Speaker or Ancient Grove Warden)" targetId="5484-97f1-ca51-4bfc" hidden="true" primary="false"/>
+            <categoryLink id="1bc5-06db-bd65-420f" name="Tree Spirit Infantry" targetId="803c-850a-3636-4df4" hidden="true" primary="false"/>
+            <categoryLink id="1ff8-e963-05ab-40d7" name="Tree Spirit Monsters" targetId="9754-4b77-749a-4a5e" hidden="true" primary="false"/>
+          </categoryLinks>
+        </forceEntry>
+      </forceEntries>
+    </forceEntry>
+  </forceEntries>
+  <entryLinks>
+    <entryLink id="3937-d509-0047-4280" name="Leafblade Hunters" targetId="a725-db5a-ef2f-4851" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="630c-1c7c-cc90-499d" name="Thorn Spear Kin" targetId="df1f-1af7-95d2-4905" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="014f-ec73-d706-4b03" name="Canopy Archers" targetId="f856-04e1-914a-4416" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="3ed0-d3d4-5b2a-4012" name="Vine Slingers" targetId="5767-5c57-ef8c-4b55" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="cc74-7154-7c97-4b0f" name="Jungle Stalkers (max 1 per Warband)" targetId="774e-8302-2522-4f7d" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="0f39-1715-87a9-4734" name="Barkbound Warriors (one per Leafblade Hunters / Thorn Spear Kin in same Warband)" targetId="e871-5b14-2cee-4be8" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="9648-ff08-2952-4a46" name="Rootwardens (one per Tree Speaker / Ancient Grove Warden in same Warband)" targetId="7be2-c51f-c8e4-4536" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="563f-a2b7-944c-4e7a" name="Thorn Spirits" targetId="3a22-4923-ccb1-4844" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="2853-76b7-2faf-4fec" name="Jungle Cat Prowlers" targetId="b15a-420f-f7bd-481d" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="4387-c2c8-30b3-45ca" name="Giant Web Spiders" targetId="b12d-279a-4c85-4ce6" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="e061-c0b3-6ff0-4424" name="Canopy Ape Pack" targetId="38d8-19eb-b1c3-44ca" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="6f0c-fe96-2a65-41e6" name="Great Hornbill Flock (max 1 per Warband)" targetId="6ba8-c5dd-d61e-475c" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="d841-256b-93eb-4530" name="Treeman" targetId="e6af-4054-0a5e-41c1" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="d6de-419a-55dd-4f6e" name="Ancient Treeman (requires 2 Tree Spirit Infantry in same Warband; 2 Monster slots)" targetId="566b-e85d-51c3-412d" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="78ea-9ad1-6410-4377" name="Great Canopy Ape" targetId="bdc3-2e15-de96-4084" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="76fa-08cd-b5ad-467e" name="Giant Forest Serpent" targetId="b33c-3c31-0b91-4b8e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="40f8-607b-6c3e-4550" name="Canopy Guides (max 1 per Warband)" targetId="2a72-24cd-5382-4752" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="4589-e659-aea3-43a6" name="Herbalists (max 1 per Warband)" targetId="ba98-aaf6-d7cb-47fc" hidden="false" collective="false" type="selectionEntry" import="true"/>
+  </entryLinks>
+  <sharedSelectionEntries>
+    <selectionEntry id="d867-9f1e-ca58-4f4b" name="Grove Chieftain" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="0120-5fb1-2933-403d" name="Grove Chieftain" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+1</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+1</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Mortal Infantry only</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="8785-1c3e-0373-47df" name="Special Rules — Grove Chieftain" hidden="false">
+          <description>Host — Blade of the Canopy. The host gains CA +1 ⚄ against an enemy occupying a Forest. Warband — Trailblazer. Once per Warband per Game Round, another friendly Infantry unit from the same Warband beginning a Standard Move within 6" of the host may gain +2" M for that move.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="ad29-8249-717c-445b" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="e40f-ee87-bccd-40c5" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="c5d9-c499-09ea-4b32" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="d98d-986a-5220-4202" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="796d-fb15-84a8-4c9f" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="5a0d-4d9a-cffb-4d62" name="Jade-edged Blade" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="52b8-d12c-a60e-4987" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="4bb8-d7ed-8a91-43db" name="Jade-edged Blade" hidden="false">
+              <description>Host gains CA (⚄ +1) against Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="75a9-5cd1-8e51-4fd0" name="Woven Leaf Mantle" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="890a-6a13-0331-4483" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="fff8-74a7-7c13-475c" name="Woven Leaf Mantle" hidden="false">
+              <description>Host gains D +1 ⚄ against Shooting Attacks while occupying a Forest.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="98f1-c8c4-1855-47da" name="War Paint" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="001c-2a82-3da3-4ab3" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="3ab1-9034-9b8d-4047" name="War Paint" hidden="false">
+              <description>Once per game, another friendly Infantry unit within 6" in the host’s Warband may re-roll its Retreat Roll.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="24"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d7cb-bb03-3bc4-4caf" name="Tree Speaker" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="9fd0-a8b5-fb57-4e3b" name="Tree Speaker" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+0</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+0</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry, including Tree Spirit Infantry</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="1b10-af1b-4e7a-4432" name="Special Rules — Tree Speaker" hidden="false">
+          <description>Host — Mage. Knows the four spells of the Lore of the Tree Spirit only. Host — Voices of the Grove. Add one casting die if the host occupies a Forest, and one if another friendly Tree Spirit unit from its Warband is within 6" (maximum two dice from this rule). Warband — Sap of Life. Once per Warband per Game Round, after this Mage successfully casts, one other friendly Tree Spirit unit from its Warband within 6" recovers 1 lost W.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="efdd-a5a2-7d75-49d3" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="44d5-f5ec-df62-4ff6" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="b787-0566-3278-490c" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="d802-f479-f651-4025" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+        <infoLink id="abde-15b9-7937-4afb" name="Lore of the Tree Spirit" targetId="a706-a54f-549f-4e74" hidden="false" type="rule"/>
+        <infoLink id="8349-e647-6152-43f9" name="Sap of Renewal | Double" targetId="fbba-c478-8b1e-4793" hidden="false" type="rule"/>
+        <infoLink id="76b6-92bb-952a-4646" name="Mantle of Bark | Triple" targetId="5c3e-8fdd-96a7-405d" hidden="false" type="rule"/>
+        <infoLink id="a009-23f7-90d4-4a25" name="Awakening of the Grove | Quad" targetId="a2d2-90e6-463b-4d83" hidden="false" type="rule"/>
+        <infoLink id="1396-1a13-e18c-46a9" name="Heart of the Ancient Forest | Quint" targetId="4f54-061e-c7e5-44a3" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="4003-47d7-d930-4d34" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+        <categoryLink id="1497-82c1-5dc9-419a" name="Rootwardens prerequisite Characters (Tree Speaker or Ancient Grove Warden)" targetId="5484-97f1-ca51-4bfc" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="b825-0100-cc01-4c78" name="Living Root Staff" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="84f1-30f0-c984-4378" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="f16d-c710-5a4c-412d" name="Living Root Staff" hidden="false">
+              <description>Add one casting die to each casting attempt.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="680e-cbe1-b1b4-4ffe" name="Amber Casting Stones" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="1dfd-2953-0a0c-4891" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c17c-fc75-b238-4dd3" name="Amber Casting Stones" hidden="false">
+              <description>Once per game, after a failed initial casting roll, re-roll up to two distinct casting dice simultaneously, before any enemy casting interference. Accept the new results.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="29"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="f47e-7407-c530-4826" name="Beast Shaman" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="8fb0-2eb5-8180-490a" name="Beast Shaman" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+0</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+0</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Mortal Infantry or Beasts without Fly</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="9ccd-fa2f-2b61-4171" name="Special Rules — Beast Shaman" hidden="false">
+          <description>Host — Mage. Knows the four spells of the Lore of the Beasts only. Host — Call of the Wild. Add one casting die if another friendly Beasts unit or non-Tree Spirit Monsters unit from its Warband is within 6". Add one more if the host is a Beasts unit. Warband — Spirit of the Hunt. Once per Warband per Game Round, one other friendly Beasts unit in the same Warband within 6" of the host may re-roll its Charge distance die before moving. Accept the new result; this does not bypass charge path or placement restrictions.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="4ead-26ea-00ad-44f9" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="f843-b420-346a-4abc" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="bdb4-6917-7087-409e" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="ced3-9d8f-6d64-4e99" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+        <infoLink id="5e45-71d9-fabb-4521" name="Lore of the Beasts" targetId="0886-f3a3-7ba2-4d7f" hidden="false" type="rule"/>
+        <infoLink id="f133-1c43-b56b-4a37" name="Fleet of the Hunt | Double" targetId="b30a-ed07-c2af-424d" hidden="false" type="rule"/>
+        <infoLink id="d8f1-1fae-9eec-4d65" name="Feral Fury | Triple" targetId="2896-ede3-09b5-415a" hidden="false" type="rule"/>
+        <infoLink id="517c-8e5a-4682-4b82" name="Wrath of the Great Serpent | Quad" targetId="01c0-e1f6-92e9-41bb" hidden="false" type="rule"/>
+        <infoLink id="d569-1a48-6f0d-44ce" name="Stampede of the Wild | Quint" targetId="7153-5ec6-e62a-4152" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="3490-ba54-c6d3-4a73" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="f283-1004-5e4c-49c7" name="Fang Fetish" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="2153-afaf-9789-4993" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="1fdf-0e02-098d-48dc" name="Fang Fetish" hidden="false">
+              <description>Add one casting die to each casting attempt.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="b2f8-8c83-17d3-4360" name="Predator Bones" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="a748-330a-a4fa-4cd0" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="edff-795f-6281-471f" name="Predator Bones" hidden="false">
+              <description>Once per game, after a failed initial casting roll, re-roll up to two distinct casting dice simultaneously, before any enemy casting interference. Accept the new results.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="28"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="6197-9124-6ee6-473a" name="Ancient Grove Warden (max 1 per Warband)" hidden="false" collective="false" type="upgrade" import="true">
+      <constraints>
+        <constraint id="0ae9-0fe1-cc00-4579" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="133c-9ac3-3bec-4515" name="Ancient Grove Warden" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+1</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+1</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Tree Spirit Infantry or Tree Spirit Monsters only; max 1 per Warband</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="72a4-93f6-18e0-4d60" name="Special Rules — Ancient Grove Warden" hidden="false">
+          <description>Host — Heartwood. Host may re-roll one D die against Combat Attacks; accept the new result. Warband — Roots of Kinship. Other friendly Tree Spirit units from its Warband within 6" gain +1 to Retreat Rolls while occupying a Forest.</description>
+        </rule>
+        <rule id="bbe3-6a5b-b99b-4110" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="9e8a-5534-f02f-49a3" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="167f-a7f8-b9a8-40bd" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="e013-7ca2-5371-4586" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="054d-05f0-a285-47e3" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="4978-cfb1-2e18-4031" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+        <categoryLink id="3643-8e11-7202-4e06" name="Ancient Grove Warden (maximum 1 per Warband)" targetId="d3b5-6bd7-2f0b-496f" hidden="true" primary="false"/>
+        <categoryLink id="e88a-8430-8ad2-4e02" name="Rootwardens prerequisite Characters (Tree Speaker or Ancient Grove Warden)" targetId="5484-97f1-ca51-4bfc" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="c299-fe49-4d2f-4a01" name="Amber Heartstone" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="6308-fd1e-f85c-4122" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="78ed-5c34-0b6d-4aa4" name="Amber Heartstone" hidden="false">
+              <description>Once per game, at the end of the host’s Player Turn, recover up to 3 lost W.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="5"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="eb07-66fe-5401-463f" name="Root Sigil" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="b3ee-15cc-a4ae-4194" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="b1c5-b762-69db-4de4" name="Root Sigil" hidden="false">
+              <description>Once per game, another friendly Tree Spirit unit within 6" in its Warband may re-roll one failed Fate Roll against a Combat Attack.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="31"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="a725-db5a-ef2f-4851" name="Leafblade Hunters" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="e16a-b0cb-1a46-4cbd" name="Leafblade Hunters" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1)/8"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="67e3-a633-336d-4817" name="Special Rules — Leafblade Hunters" hidden="false">
+          <description>Forest Skirmishers. SA (⚄ +1) when targeting an enemy occupying a Forest. Once per game during Strategy, if on-board and unengaged, this unit may commit to remain stationary and forgo shooting this Player Turn. Choose another friendly Infantry unit from its Warband within 3"; that unit gains +1 to its next Retreat Roll this Player Turn.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="7bcc-551d-565c-4658" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="9b33-fe48-efb9-4ca1" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="7699-7a31-e7e5-4915" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="a04f-dd48-44e8-4ee7" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="d666-dbaa-2125-482c" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="a526-a4db-c5dc-408e" name="Barkbound prerequisite infantry (Leafblade Hunters or Thorn Spear Kin)" targetId="edbd-4e0f-3215-410f" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="4481-242e-d878-4516" name="Bronze-tipped Arrows" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="fb24-1ffb-6921-447e" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c9e5-453f-e1cf-4986" name="Bronze-tipped Arrows" hidden="false">
+              <description>SA +1 ⚄ when shooting.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="1621-c982-eebd-4182" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="2938-0da8-d28c-4e7f" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="fa19-0b77-8f97-42fe" name="Veterans" hidden="false">
+              <description>Add +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="3459-38fe-df27-4e68" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="229f-f094-28f5-469b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="ad0a-f900-8b2e-410c" name="Grove Chieftain" targetId="d867-9f1e-ca58-4f4b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="0273-17bf-4a49-40d3" name="Tree Speaker" targetId="d7cb-bb03-3bc4-4caf" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="0702-a3e1-3a5e-4766" name="Beast Shaman" targetId="f47e-7407-c530-4826" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="11"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="df1f-1af7-95d2-4905" name="Thorn Spear Kin" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="583f-b81d-7b54-48cc" name="Thorn Spear Kin" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="6028-02ad-2000-4531" name="Special Rules — Thorn Spear Kin" hidden="false">
+          <description>Thornwall. D +1 ⚄ against Combat Attacks by Beasts or Chariots that successfully charged this unit during the same Player Turn. While within 3" of a scenario objective marker, gain +1 to Retreat Rolls.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="9095-351d-ac67-46fb" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="6124-0d68-8b75-49ea" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="1338-ce84-61ab-43bf" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="d562-cba3-bffe-48a8" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="f222-9581-2079-41e3" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="b7a9-4f02-4a52-4973" name="Barkbound prerequisite infantry (Leafblade Hunters or Thorn Spear Kin)" targetId="edbd-4e0f-3215-410f" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="b453-342d-24c0-43ea" name="Barbed Spears" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="e4cc-9fa4-976e-464a" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="5964-7465-9708-402e" name="Barbed Spears" hidden="false">
+              <description>CA (⚄ +1) against Beasts.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="93d2-e461-0ca2-4324" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="fd96-946b-e88e-4429" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="98e8-835d-bf41-462b" name="Veterans" hidden="false">
+              <description>Add +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="c13a-c6b6-3905-4be4" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="8533-8adb-ddc0-4052" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="4e25-644c-258f-4ae7" name="Grove Chieftain" targetId="d867-9f1e-ca58-4f4b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="d84f-82d6-cd81-4bb2" name="Tree Speaker" targetId="d7cb-bb03-3bc4-4caf" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="9a67-3b9d-8509-4c13" name="Beast Shaman" targetId="f47e-7407-c530-4826" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="f856-04e1-914a-4416" name="Canopy Archers" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="9fa8-4765-6d8b-45b8" name="Canopy Archers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">3(2)/16"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="2323-7579-657b-47fc" name="Special Rules — Canopy Archers" hidden="false">
+          <description>High Branches. When occupying a Forest, this unit may re-roll one SA die; accept the new result.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="e8a5-80d7-9007-4efd" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="a1b2-51bf-169e-48e7" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="0f2a-b6d6-5ad6-4994" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="9e78-8119-9d72-42fa" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="258c-b096-b2f6-4a9f" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="1f5a-74c7-18e1-4bf5" name="Bronze-tipped Arrows" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="85c1-a038-ad40-4329" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="8e10-d2e8-6bb6-48a3" name="Bronze-tipped Arrows" hidden="false">
+              <description>SA +1 ⚄ when shooting.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="c41e-125a-db77-4963" name="Longwood Bows" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="f2a3-20ef-3fb6-4e86" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="5730-21ff-f068-42c8" name="Longwood Bows" hidden="false">
+              <description>Increase SA range by 4".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6faf-9c2b-cf81-43d0" name="Signal Arrows" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="f13e-41d6-1278-45b0" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="9f11-68bd-7ae1-4997" name="Signal Arrows" hidden="false">
+              <description>Once per Game Round, after this unit causes lost W with a Shooting Attack, nominate its surviving target. The next Shooting Attack by another friendly unit from its Warband against that target this Player Turn may re-roll one SA die.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="3dc5-3991-8c51-4d08" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="10da-cc96-35e1-454a" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="0b23-33c5-e622-479d" name="Grove Chieftain" targetId="d867-9f1e-ca58-4f4b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="34cc-54a3-8a30-41e0" name="Tree Speaker" targetId="d7cb-bb03-3bc4-4caf" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="94cc-40e7-136e-4a58" name="Beast Shaman" targetId="f47e-7407-c530-4826" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="5767-5c57-ef8c-4b55" name="Vine Slingers" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="d9f4-98df-0fff-4ec4" name="Vine Slingers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1)/12"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="d741-3f6d-7632-41d3" name="Special Rules — Vine Slingers" hidden="false">
+          <description>Tangle Shot. If a Shooting Attack causes at least 1 lost W, the target suffers −1" M on its next Standard Move. The effect ends after that move or at the end of its next Player Turn or the next Game Round, whichever comes first.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="2242-dd0f-c030-4cc2" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="0887-2a28-c1e3-4df2" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="b755-3552-aa22-465b" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="ffcf-e429-4d76-431f" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="15f3-a72b-0796-4a67" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="1e65-5388-35d2-46bf" name="Hardened Clay Shot" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="f9c2-e5df-bf80-47c2" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="dda0-3001-6674-46a6" name="Hardened Clay Shot" hidden="false">
+              <description>SA (⚄ +1) against Infantry.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="7244-81b3-5235-4cbf" name="Weighted Vines" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="a614-0c1c-4ec3-48eb" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="f713-d1ce-69dc-42fb" name="Weighted Vines" hidden="false">
+              <description>Tangle Shot imposes −2" M instead of −1".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="9b2e-0642-2f80-4f0f" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="4f45-d478-ea37-4273" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="9495-fd58-7ce4-4448" name="Grove Chieftain" targetId="d867-9f1e-ca58-4f4b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="6343-00d9-3be6-4f0e" name="Tree Speaker" targetId="d7cb-bb03-3bc4-4caf" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="2730-5df3-816b-415e" name="Beast Shaman" targetId="f47e-7407-c530-4826" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="10"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="774e-8302-2522-4f7d" name="Jungle Stalkers (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="1d49-5547-814c-49e8" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="a71b-ce5d-fcd2-47bf" name="Jungle Stalkers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1)/6"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="48f8-7b22-840d-4fd6" name="Special Rules — Jungle Stalkers" hidden="false">
+          <description>Ambushers. Follow Core Rulebook Chapter 9. Ordinary Ambushers may arrive from Game Round 2 without a roll. Sudden Volley. SA +1 ⚄ during the Player Turn in which this unit arrives from Ambush mode. From the next Game Round onward, while occupying a Forest, it may re-roll one D die against Shooting Attacks. All normal shooting and arrival restrictions apply.</description>
+        </rule>
+        <rule id="7890-226b-c419-491f" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="1a70-3162-1e74-4392" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="8a45-1479-ca83-4946" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="3bee-bd05-0ccb-4658" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="f1e7-5fa5-8ef0-4894" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="e5b6-a96c-1923-4688" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="7747-ddb7-68be-4370" name="Jungle Stalkers (maximum 1 per Warband)" targetId="0c8d-7632-d6cd-43fc" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="78af-29ff-6e75-4c9c" name="Obsidian Blades" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="a93a-2790-f435-45ae" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c413-379a-1af5-4861" name="Obsidian Blades" hidden="false">
+              <description>CA (⚄ +1) against Infantry while occupying a Forest.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="6912-3227-e65c-4e02" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="c45e-0854-c4f4-4380" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="b4ae-cd3c-6867-4419" name="Grove Chieftain" targetId="d867-9f1e-ca58-4f4b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="cacb-adaf-a1dd-403f" name="Tree Speaker" targetId="d7cb-bb03-3bc4-4caf" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="83ce-61fb-df8c-477c" name="Beast Shaman" targetId="f47e-7407-c530-4826" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="15"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e871-5b14-2cee-4be8" name="Barkbound Warriors (one per Leafblade Hunters / Thorn Spear Kin in same Warband)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="increment" field="807e-8ac3-29d3-4a0f" value="1">
+          <repeats>
+            <repeat field="selections" scope="force" childId="edbd-4e0f-3215-410f" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" repeats="1" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="807e-8ac3-29d3-4a0f" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="f037-4014-8711-486c" name="Barkbound Warriors" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">12</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="f7bc-4247-5c6f-4c0d" name="Special Rules — Barkbound Warriors" hidden="false">
+          <description>Hardened Bark. D +1 ⚄ against Combat Attacks by Beasts. If this unit remains stationary and unengaged throughout its controlling Player Turn, it may re-roll its first Retreat Roll during its next controlling Player Turn. Unused benefit expires at the end of that turn; it cannot accumulate.</description>
+        </rule>
+        <rule id="f679-8581-9430-484f" name="Recruitment prerequisite" hidden="false">
+          <description>Recruit one Leafblade Hunters or Thorn Spear Kin unit in this Warband for each Barkbound Warriors. Both types count together. Occupies two Core slots. Units in other Warbands do not count.</description>
+        </rule>
+        <rule id="bc60-ce9f-9d69-4a95" name="Tree Spirit" hidden="false">
+          <description>Tree Spirit designation; retains its printed Unit Type.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="0de6-b37e-355f-4ab5" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="bd37-c56a-07e5-45bf" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="c29b-11ed-6b88-4c53" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="e65b-3a1a-10c6-46fc" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="8a5e-54b6-5f04-4212" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="297c-d3a9-50c7-4b92" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" hidden="true" primary="false"/>
+        <categoryLink id="26f1-e8b2-44c1-4b87" name="Tree Spirit Infantry" targetId="803c-850a-3636-4df4" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="ce9b-5cf5-efab-472c" name="Ironwood Growth" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="5e88-1eb4-62e6-455d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="ee5d-81dc-5ef9-4cb2" name="Ironwood Growth" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="e0e8-a080-22b2-4688" name="Deep Roots" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="e77d-43ef-f6e0-440a" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="a53c-de1d-eb10-4a1c" name="Deep Roots" hidden="false">
+              <description>Add +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="b59e-549c-45cb-40e2" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="ba62-5cdb-c3dd-4857" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="eb5f-0164-83de-42fa" name="Tree Speaker" targetId="d7cb-bb03-3bc4-4caf" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="e834-cadb-40e1-40a4" name="Ancient Grove Warden (max 1 per Warband)" targetId="6197-9124-6ee6-473a" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="20"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7be2-c51f-c8e4-4536" name="Rootwardens (one per Tree Speaker / Ancient Grove Warden in same Warband)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="increment" field="d88f-199e-8231-4ad0" value="1">
+          <repeats>
+            <repeat field="selections" scope="force" childId="5484-97f1-ca51-4bfc" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" repeats="1" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="d88f-199e-8231-4ad0" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="fb96-36c8-63b9-43eb" name="Rootwardens" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="08b1-f258-6f33-479a" name="Special Rules — Rootwardens" hidden="false">
+          <description>Sheltering Roots. When supporting a friendly Tree Spirit Monster from the same Warband, contribute two extra D6 in total (instead of one), using one support position and this unit’s one support action for the Player Turn. Other friendly Tree Spirit Infantry from its own Warband within 3" gain +1 to Retreat Rolls while this unit is unengaged.</description>
+        </rule>
+        <rule id="dc4d-88c6-2087-4b99" name="Recruitment prerequisite" hidden="false">
+          <description>Recruit one attached Tree Speaker or Ancient Grove Warden in this Warband for each Rootwardens unit. Both Characters count together, including those attached to Rootwardens. Units in other Warbands do not count.</description>
+        </rule>
+        <rule id="40be-9d34-0058-4837" name="Tree Spirit" hidden="false">
+          <description>Tree Spirit designation; retains its printed Unit Type.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="bdfa-a060-9a14-473b" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="3078-2195-5661-4437" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="debc-9139-dab1-45e8" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="03cf-4198-6c8b-438f" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="7a7f-d2e7-9e49-4fd6" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="858b-79cf-34a5-4ab8" name="Tree Spirit Infantry" targetId="803c-850a-3636-4df4" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="d4db-d313-ba68-44ad" name="Knotted Heartwood" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="d86e-04f4-9132-487b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="ebf3-8440-31c9-47a5" name="Knotted Heartwood" hidden="false">
+              <description>Once per game, re-roll one failed Fate roll against a Combat Attack.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="9203-c42d-7580-4bc7" name="Root Network" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="6105-f0c5-55f9-494e" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="3b73-6fad-d806-450d" name="Root Network" hidden="false">
+              <description>Increase Sheltering Roots Retreat bonus range to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="c981-f714-cd50-451e" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="2a47-48a0-898a-44da" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="7bd6-616e-9dd1-4916" name="Tree Speaker" targetId="d7cb-bb03-3bc4-4caf" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="cb4e-8416-b6f8-48ff" name="Ancient Grove Warden (max 1 per Warband)" targetId="6197-9124-6ee6-473a" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="17"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="3a22-4923-ccb1-4844" name="Thorn Spirits" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="6c53-9d9e-8234-46b5" name="Thorn Spirits" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">1/6"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="f339-a66c-3401-4092" name="Special Rules — Thorn Spirits" hidden="false">
+          <description>Bramble Lash. If this unit’s Combat Attack causes at least 1 lost W, the surviving defender cannot provide supporting attack dice until the end of its next Player Turn or the end of the next Game Round, whichever comes first.</description>
+        </rule>
+        <rule id="21d1-3020-a373-41f2" name="Tree Spirit" hidden="false">
+          <description>Tree Spirit designation; retains its printed Unit Type.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="d269-a438-1319-4b53" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="3e53-93e0-f18f-45c0" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="8019-67c2-4f19-4e8f" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="df21-7699-cf69-4c4b" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="8e62-4c65-cc79-409e" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="145c-0e26-8f24-45b3" name="Tree Spirit Infantry" targetId="803c-850a-3636-4df4" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="b4d1-d9c9-6252-49cb" name="Poison Thorns" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="9cb6-e626-27b3-47a3" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c17a-6afb-536e-4992" name="Poison Thorns" hidden="false">
+              <description>SA (⚄ +1) against Beasts.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="aeec-bc99-52ce-4a12" name="Entangling Thorns" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="b42d-315f-2291-4970" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="bb77-955b-275b-4f93" name="Entangling Thorns" hidden="false">
+              <description>Bramble Lash also reduces the target’s next Standard Move by 1" for the same duration.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="6bfa-2443-edcc-41b8" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="2286-7c54-1f54-4d5d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="76c6-96f5-b466-4cb8" name="Tree Speaker" targetId="d7cb-bb03-3bc4-4caf" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="6402-e885-17c6-4f9c" name="Ancient Grove Warden (max 1 per Warband)" targetId="6197-9124-6ee6-473a" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="14"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="b15a-420f-f7bd-481d" name="Jungle Cat Prowlers" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="3b4a-47f2-ce80-4163" name="Jungle Cat Prowlers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">9"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="a6e6-4b62-4287-4398" name="Special Rules — Jungle Cat Prowlers" hidden="false">
+          <description>Ambushers. Follow Core Rulebook Chapter 9. Ordinary Ambushers may arrive from Game Round 2 without a roll. Pouncing Hunters. CA +1 ⚄ when attacking a Beasts unit this unit successfully charged during the same Player Turn. Once per game, when charging an enemy at or below half its maximum W, re-roll the Charge distance die before moving. Accept the new result; normal charge path and placement restrictions apply.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="6f04-1acd-ae65-4be7" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="12f3-c5fe-403a-4adf" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="3ea2-dff4-96f1-440c" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="394a-72a2-213e-4b4f" name="Beasts" targetId="78d7-d35c-ec24-2041" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="a2c7-70e2-9cca-48ed" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="2850-d00c-85dd-4e15" name="Razor Claws" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="0459-4a23-de4b-41e1" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="44df-1632-ab42-43cc" name="Razor Claws" hidden="false">
+              <description>CA (⚄ +1) against Beasts.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="ec81-7abc-3b3d-4737" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="e34c-6bcd-eb6b-4f46" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="89a1-e40c-9197-4438" name="Beast Shaman" targetId="f47e-7407-c530-4826" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="16"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="b12d-279a-4c85-4ce6" name="Giant Web Spiders" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="919b-98d1-04ab-4646" name="Giant Web Spiders" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1)/6"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="a1d2-c212-b40e-45ac" name="Special Rules — Giant Web Spiders" hidden="false">
+          <description>Binding Web. If this unit’s Shooting Attack causes at least 1 lost W, the surviving target loses 2" M on its next Standard Move before the end of its next Player Turn or the end of the next Game Round, whichever comes first. The penalty applies to that move only; multiple Binding Web effects do not stack.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="8f13-9ede-3d3c-4ee3" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="59ca-789a-6604-4939" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="a491-7d99-d673-4896" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="793c-8342-42d4-4932" name="Beasts" targetId="78d7-d35c-ec24-2041" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="d596-c6fd-fa87-4564" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="8e69-1595-2264-413e" name="Venom Sacs" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="601d-d5ab-304b-4d96" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="34be-a2f9-82f1-4038" name="Venom Sacs" hidden="false">
+              <description>CA (⚄ +1) against Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="a01e-4cb3-20c0-40e4" name="Silk Sacs" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="529e-7cb6-6936-4585" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="49af-930f-5cac-42a8" name="Silk Sacs" hidden="false">
+              <description>Increase SA range by 3"; Binding Web still requires lost W.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="d043-ce42-65b6-49ab" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="7ae8-bfee-2252-4e20" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="b282-0f28-94b6-4c6a" name="Beast Shaman" targetId="f47e-7407-c530-4826" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="17"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="38d8-19eb-b1c3-44ca" name="Canopy Ape Pack" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="1de3-f8ce-45a2-4f44" name="Canopy Ape Pack" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">1/6"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="5d3f-2aae-e6c3-4d9c" name="Special Rules — Canopy Ape Pack" hidden="false">
+          <description>Stone Hurlers. SA +1 ⚄ when shooting while occupying a Hill. Once per Game Round, during Strategy, if on-board and unengaged, commit not to shoot, fight or support this Player Turn and choose another friendly Infantry unit from its Warband within 3"; it may ignore 1" of Water Body movement penalty on its next Standard Move this Player Turn.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="b7b1-a37a-5fef-41cf" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="08b7-1fc7-2675-4b88" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="3e3a-778f-2c97-4e88" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="e659-a960-7366-4faa" name="Beasts" targetId="78d7-d35c-ec24-2041" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="1880-6ffc-512a-4b35" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="b554-7f44-6128-47fa" name="Hardened Clubs" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="b253-752b-38ee-45ba" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="e24c-59bc-d957-4e50" name="Hardened Clubs" hidden="false">
+              <description>CA +1 ⚄ against Chariots.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="a4aa-3f5c-f83b-4681" name="Foraging Packs" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="0936-3803-bf10-40a6" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="d6c9-7a51-5530-4388" name="Foraging Packs" hidden="false">
+              <description>Once per game, at the end of its controlling Player Turn spent unengaged without shooting, fighting or supporting, restore 1 lost W to another unengaged friendly Infantry unit from its Warband within 3".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="0592-8518-6d9e-4835" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="9f8f-86a9-37be-40c8" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="7953-148f-f535-4df8" name="Beast Shaman" targetId="f47e-7407-c530-4826" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="15"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="6ba8-c5dd-d61e-475c" name="Great Hornbill Flock (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="759c-5d84-a71b-4d02" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="0d2a-a3d3-ae67-4470" name="Great Hornbill Flock" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="f3ca-8c0c-a2d4-4d14" name="Special Rules — Great Hornbill Flock" hidden="false">
+          <description>Fly. Follow Core Rulebook Chapter 9 for off-board flight, landing on 4+ from Game Round 2, normal or direct combat landing and taking off. This unit cannot Retreat. Direct combat landing is not a charge. Canopy Watch. While on-board, unengaged and past its arrival round, once per Game Round nominate a visible enemy within 8" during the Shooting Phase before the benefiting shot. The next friendly Shooting Attack from its Warband against that enemy this Player Turn may re-roll one SA die.</description>
+        </rule>
+        <rule id="3b09-9eeb-41de-4de9" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="5801-e42b-fab6-475f" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="9a90-7389-8a2e-4ad1" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="2ae4-b955-cfd1-49ec" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="1f0f-f316-8760-41fe" name="Beasts" targetId="78d7-d35c-ec24-2041" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="90d6-5ef2-e322-4aac" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="ab9e-15a5-ae00-4c3a" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" hidden="true" primary="false"/>
+        <categoryLink id="1990-75c1-414b-4756" name="Great Hornbill Flock (maximum 1 per Warband)" targetId="5f8c-63bb-5021-4431" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="5f38-29e9-ccd5-44f4" name="Crest of the Wind" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="f6e8-592f-c008-4da0" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="80d6-f75e-397f-4d6b" name="Crest of the Wind" hidden="false">
+              <description>Once per game, re-roll a failed landing roll (natural 1–3); accept the new result. Legal placement requirements still apply.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="3763-b404-93bf-401a" name="Far-seeing Crest" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="620f-888c-1bc7-4fed" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c176-1fb8-8994-4789" name="Far-seeing Crest" hidden="false">
+              <description>Increase Canopy Watch range to 12".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="18"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e6af-4054-0a5e-41c1" name="Treeman" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="da03-76b2-adda-47c9" name="Treeman" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">5(3)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">5</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">24</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="09f6-b345-f03a-4278" name="Special Rules — Treeman" hidden="false">
+          <description>Branching Arms. CA +1 ⚄ against Chariots. Once per Game Round, an unengaged friendly Infantry unit from its Warband beginning a Standard Move within 3" may ignore 1" of Water Body movement penalty. Living Shelter. Other friendly Infantry from its Warband within 3" gain D +1 ⚄ against Shooting Attacks. Multiple Living Shelters do not stack.</description>
+        </rule>
+        <rule id="525c-ff04-a41c-4297" name="Tree Spirit" hidden="false">
+          <description>Tree Spirit designation; retains its printed Unit Type.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="2d11-5f53-c452-439b" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="3e74-9113-6c5c-4e2d" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="a765-9013-5911-4fac" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="e767-2811-08ae-4d27" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="8028-931a-e56e-40c3" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+        <categoryLink id="95f6-91d4-f61e-4efe" name="Tree Spirit Monsters" targetId="9754-4b77-749a-4a5e" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="20d0-6806-5ce9-47f3" name="Ironwood Bark" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="f2aa-b842-4184-45a1" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="43e0-934f-7826-4273" name="Ironwood Bark" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="ddaa-69ec-0759-4638" name="Thorned Branches" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="3be8-9f16-329d-4a27" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="a1ae-a04a-fe0a-42b2" name="Thorned Branches" hidden="false">
+              <description>CA (⚄ +1) against Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="5b84-d52a-0980-4c7d" name="Sheltering Boughs" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="0f3d-4901-2ece-4e73" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="fd17-b8e2-dc73-4afa" name="Sheltering Boughs" hidden="false">
+              <description>Increase Living Shelter range to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="6ab8-9b53-e148-4daf" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="c849-b3cb-c4b4-4a8b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="0d58-4c90-ea6f-47a1" name="Ancient Grove Warden (max 1 per Warband)" targetId="6197-9124-6ee6-473a" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="48"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="566b-e85d-51c3-412d" name="Ancient Treeman (requires 2 Tree Spirit Infantry in same Warband; 2 Monster slots)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="set" field="61fd-f136-0d1e-405f" value="1">
+          <conditions>
+            <condition type="atLeast" field="selections" scope="force" childId="803c-850a-3636-4df4" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="61fd-f136-0d1e-405f" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="3932-551f-b5bc-4034" name="Ancient Treeman" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">4"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">6(4)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">3(2)/12"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">7</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">30</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">4+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Monster / Chariot slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="0ec9-6f51-cf7e-4edb" name="Special Rules — Ancient Treeman" hidden="false">
+          <description>Ancient Roots. Ignore movement penalties imposed by Forests. Guardian of the Grove. D +1 ⚄ against Combat Attacks by Monsters. Once per Warband per Game Round, one other friendly Tree Spirit Infantry unit from its Warband within 3" may re-roll one failed Fate Roll against a Combat Attack.</description>
+        </rule>
+        <rule id="a125-8394-bdec-4509" name="Recruitment prerequisite" hidden="false">
+          <description>Requires at least two Tree Spirit Infantry units (Barkbound Warriors, Rootwardens, Thorn Spirits) in this Warband. Count units, not Core slots. Occupies both Monster slots. Units in other Warbands do not count.</description>
+        </rule>
+        <rule id="3f05-7090-4112-4091" name="Tree Spirit" hidden="false">
+          <description>Tree Spirit designation; retains its printed Unit Type.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="d369-faf9-8972-4d1a" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="4207-a479-4c5e-488f" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="bf32-d03a-55bc-4445" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="1ba1-027d-b512-4c3f" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="8feb-0ea2-5706-4017" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+        <categoryLink id="6318-2ff6-28b9-497b" name="Extra Monster / Chariot slot (two-slot units)" targetId="a3cd-6491-09de-4149" hidden="true" primary="false"/>
+        <categoryLink id="bfd1-4a1e-cc5c-4446" name="Tree Spirit Monsters" targetId="9754-4b77-749a-4a5e" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="0175-7cd8-db14-4ca3" name="Heart of Amber" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="9c5c-358e-7ba2-4a93" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="cf07-64f6-d5dc-4204" name="Heart of Amber" hidden="false">
+              <description>Once per game, at the end of its Player Turn while unengaged, recover up to 4 lost W.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="6"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="d1ba-c27d-9e79-45dc" name="Ancient Seed" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="42d4-6894-9e2b-4a61" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="a9a8-e014-cb18-4d89" name="Ancient Seed" hidden="false">
+              <description>Once per game, at the end of its controlling Player Turn spent unengaged, restore up to 2 lost W to another friendly unengaged Tree Spirit Infantry unit from its Warband within 3".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="c04b-be76-17dc-487b" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="3ec4-fc91-ed6d-48f2" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="9ab8-ef27-dad2-482c" name="Ancient Grove Warden (max 1 per Warband)" targetId="6197-9124-6ee6-473a" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="70"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="bdc3-2e15-de96-4084" name="Great Canopy Ape" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="f5f4-4783-b47d-4c2b" name="Great Canopy Ape" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">6(4)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1)/10"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">24</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="8e6c-667c-1e45-4acb" name="Special Rules — Great Canopy Ape" hidden="false">
+          <description>Canopy King. Once per Warband per Game Round, another friendly Beasts unit within 6" of this unit may re-roll its Retreat Roll. This unit must be alive and on-board. Accept the new result. Stone Breaker. SA (⚄ +1) against Chariots.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="42e6-9d4f-03e1-488d" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="84fa-3ec2-5d8a-46de" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="0bbc-a553-febc-42a6" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="ff90-4895-7d79-4906" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="725f-8bad-5e8a-4613" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="0eac-e3e7-f0e1-4e13" name="Bronze Arm Guards" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="3697-7e2f-585a-49f3" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="2bfd-824c-d0aa-4150" name="Bronze Arm Guards" hidden="false">
+              <description>D +1 ⚄ against Combat Attacks by Infantry.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="0caa-e34f-c26d-4451" name="Call of the Canopy" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="ffdc-08cc-bd91-487b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="e738-132d-d1d0-4848" name="Call of the Canopy" hidden="false">
+              <description>Increase Canopy King range to 9".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="47"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="b33c-3c31-0b91-4b8e" name="Giant Forest Serpent" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="c287-d341-c107-4471" name="Giant Forest Serpent" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">5(3)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">22</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="3ce6-07da-1089-4542" name="Special Rules — Giant Forest Serpent" hidden="false">
+          <description>Constrict. If its Combat Attack causes at least 1 lost W, the surviving defender cannot provide supporting attack dice and suffers −2" M on its next Standard Move until the end of its next Player Turn or the next Game Round, whichever comes first. Venomous Fangs. CA (⚄ +1) against Monsters.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="9d84-751e-5396-48da" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="28bf-6b6c-d4ec-4c80" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="495e-d939-c152-4e2d" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="8223-cbc1-2712-4885" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="04b0-d717-3b6f-4903" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="825a-e57c-ee86-4723" name="Ancient Scales" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="73dd-8327-bb00-4dd6" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="f9ed-0f62-9f46-4f85" name="Ancient Scales" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="17d7-4ce9-678e-4da1" name="Coiling Scales" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="3e1e-fb60-c000-4682" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="fe64-bf6d-4505-4c2d" name="Coiling Scales" hidden="false">
+              <description>Add +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="45"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="2a72-24cd-5382-4752" name="Canopy Guides (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="5a02-2d93-6833-4ff9" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="3a19-bd6b-391c-4e67" name="Canopy Guides" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="4ee4-db2a-84eb-4d8b" name="Special Rules — Canopy Guides" hidden="false">
+          <description>Hidden Paths. Once per Game Round, another friendly unengaged Infantry or Beasts unit from its Warband beginning a Standard Move within 3" of these unengaged Guides gains +2" M if the move starts within 3" of a Forest.</description>
+        </rule>
+        <rule id="e114-cd98-5685-4a35" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="6646-215b-31ad-4c1f" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="03d9-c1c3-54fb-4efc" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="5011-e085-4f0e-4e15" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="5e30-f47e-3831-484f" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="4178-5052-dc78-4d56" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="d735-2b28-52eb-48f2" name="Canopy Guides (maximum 1 per Warband)" targetId="7bc5-4f9b-36eb-4229" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="dee8-f8a4-3115-4d02" name="Trail Markers" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="8fa4-5248-ccc2-40f7" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="cff8-d8b0-f275-4a31" name="Trail Markers" hidden="false">
+              <description>Increase range of Hidden Paths to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="5a04-32b3-8a25-4059" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="50c3-c5dd-2fcf-4585" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="d585-e59b-4926-4ec9" name="Veterans" hidden="false">
+              <description>Add +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="5d31-983e-1808-45e8" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="fb68-3996-4fcf-40d0" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="f0df-3f29-4d90-46b9" name="Grove Chieftain" targetId="d867-9f1e-ca58-4f4b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="6430-d007-9546-4904" name="Tree Speaker" targetId="d7cb-bb03-3bc4-4caf" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="f153-94d0-8145-47d7" name="Beast Shaman" targetId="f47e-7407-c530-4826" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="ba98-aaf6-d7cb-47fc" name="Herbalists (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="3382-c301-d3e8-4af7" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="15e2-ccdd-9f8c-4b37" name="Herbalists" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">1(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="2030-4419-b49d-49e8" name="Special Rules — Herbalists" hidden="false">
+          <description>Forest Remedies. Once per Game Round, at the end of its controlling Player Turn, if this unit remained unengaged and did not shoot, fight or support, restore up to 2 lost W to another unengaged friendly mortal Infantry or Beasts unit from its Warband within 3".</description>
+        </rule>
+        <rule id="e282-b8d2-e7af-4b0d" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="95c5-f7ed-5ac5-4933" name="Forestborn" targetId="8b2c-566b-8aa6-4815" hidden="false" type="rule"/>
+        <infoLink id="2c9f-95f7-d06f-4576" name="Living Canopy" targetId="f4a1-46aa-2e85-4036" hidden="false" type="rule"/>
+        <infoLink id="d45f-1c0b-6734-4811" name="Kinship of the Wild" targetId="7e48-cd35-620c-4af8" hidden="false" type="rule"/>
+        <infoLink id="1fcb-dfa2-3fb3-4f5d" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="35c1-d2e7-fe3b-4e2e" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="cd44-8b34-be21-4b15" name="Herbalists (maximum 1 per Warband)" targetId="6fe9-7646-6813-49a8" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="3a7b-4ea0-ab15-483f" name="Healing Pouches" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="bd7d-5024-1f9a-4e25" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="e0d6-2b55-876f-4f8e" name="Healing Pouches" hidden="false">
+              <description>Increase Forest Remedies range to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="2c12-d492-f899-4b3a" name="Ritual Herbs" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="e28d-2fa7-4d0f-46af" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="ab3c-3d16-c3b8-4f3e" name="Ritual Herbs" hidden="false">
+              <description>Instead of Forest Remedies, during Strategy, if on-board and unengaged, commit to remain stationary and not shoot, fight or support this Player Turn; prepare herbs. The next Mage from its Warband casting within 3" this Player Turn may consume the preparation for +1 casting die. Herbalists must remain alive, on-board and unengaged; unused preparation expires at Player Turn end.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="b3ba-e789-6edc-409e" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="5743-6888-bba0-4e2a" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="fa0d-5ed8-ae44-4398" name="Veterans" hidden="false">
+              <description>Add +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="ed0a-3bc4-dd48-402a" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="f1fa-dd03-61ae-44cb" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="85d1-3785-c8cd-4848" name="Grove Chieftain" targetId="d867-9f1e-ca58-4f4b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="117d-5db7-9317-4182" name="Tree Speaker" targetId="d7cb-bb03-3bc4-4caf" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="70d2-5945-d9f5-4184" name="Beast Shaman" targetId="f47e-7407-c530-4826" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="13"/>
+      </costs>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedRules>
+    <rule id="8b2c-566b-8aa6-4815" name="Forestborn" hidden="false">
+      <description>Friendly Infantry and Beasts ignore all movement penalties imposed by Forests. Forest terrain wounds and other terrain effects still apply. This does not permit entry into Impassable Terrain.</description>
+    </rule>
+    <rule id="f4a1-46aa-2e85-4036" name="Living Canopy" hidden="false">
+      <description>Friendly Tree Spirit units gain D +1 ⚄ against Shooting Attacks while occupying a Forest.</description>
+    </rule>
+    <rule id="7e48-cd35-620c-4af8" name="Kinship of the Wild" hidden="false">
+      <description>Once per Warband per Game Round, when a friendly Beasts or Tree Spirit unit makes a Combat Attack supported by at least one eligible Infantry unit from its own Warband, it may re-roll one CA die. Accept the new result.</description>
+    </rule>
+    <rule id="a706-a54f-549f-4e74" name="Lore of the Tree Spirit" hidden="false">
+      <description>Known only by Tree Speakers. Rooted in protection, healing and the awakening of the ancient groves. During Strategy, choose one known spell from this lore and declare all targets or marker positions before rolling 5D6 plus modifiers. Follow Core Rulebook Chapter 10.2: a natural match of at least the required size succeeds. One attempt per Mage per Game Round, even if failed. Resolve at most one eligible friendly casting re-roll source, then enemy casting interference, before checking the final natural match. Amber Casting Stones requires an unsuccessful initial roll. No die may be re-rolled twice. Measure from the host; all unit targets and sources must be on the battlefield. Eligible friendly targets may include the host. No casting-dice cap applies.</description>
+    </rule>
+    <rule id="fbba-c478-8b1e-4793" name="Sap of Renewal | Double" hidden="false">
+      <description>Target. The caster’s own host unit, including while engaged. LOS is not required. Effect. During the caster’s next controlling Player Turn, add one casting die to that Mage’s casting attempt. This bonus may be combined with other casting-dice bonuses. It does not affect the current attempt or grant an additional attempt. The benefit expires at the end of that Player Turn if unused; it cannot accumulate with itself.</description>
+    </rule>
+    <rule id="5c3e-8fdd-96a7-405d" name="Mantle of Bark | Triple" hidden="false">
+      <description>Target. One friendly unit within 9" and LOS, including an engaged unit. Effect. The target may re-roll one failed Fate Roll per incoming Combat or Shooting Attack and gains +1 to Retreat Rolls until it moves, the start of the caster’s next Player Turn or the end of the next Game Round, whichever comes first. If the move is a Retreat, apply the +1 to the Retreat Roll for that move before ending the effect.</description>
+    </rule>
+    <rule id="a2d2-90e6-463b-4d83" name="Awakening of the Grove | Quad" hidden="false">
+      <description>Target. A visible point within 12" of the host. On a successful cast, place a Grove marker at that point; its area extends 3" from the marked point. Effect. Until the end of the next Game Round, friendly Tree Spirit units within 3" of the marked point gain +1 to Retreat Rolls and may re-roll one D die against Shooting Attacks. Enemies starting a Standard Move within 3" suffer −2" M. The marker is not terrain, does not alter LOS or count as an objective. Only one Grove marker per army; replace the old one on a successful cast.</description>
+    </rule>
+    <rule id="4f54-061e-c7e5-44a3" name="Heart of the Ancient Forest | Quint" hidden="false">
+      <description>Target. Up to three friendly Tree Spirit units within 12" and LOS, including engaged units. Effect. Each recovers up to D3 lost W (roll separately for each target) and improves F by 1 (best 2+) against Combat and Shooting Attacks until the end of the next Game Round. During this period each may re-roll its first Retreat Roll. Repeated castings refresh duration only and cannot grant another re-roll while the effect is active.</description>
+    </rule>
+    <rule id="0886-f3a3-7ba2-4d7f" name="Lore of the Beasts" hidden="false">
+      <description>Known only by Beast Shamans. Calls forth speed, savagery and the strength of the forest’s predators. During Strategy, choose one known spell from this lore and declare all targets or marker positions before rolling 5D6 plus modifiers. Follow Core Rulebook Chapter 10.2: a natural match of at least the required size succeeds. One attempt per Mage per Game Round, even if failed. Resolve at most one eligible friendly casting re-roll source, then enemy casting interference, before checking the final natural match. Predator Bones requires an unsuccessful initial roll. No die may be re-rolled twice. Measure from the host; all unit targets and sources must be on the battlefield. Eligible friendly targets may include the host. No casting-dice cap applies. For this lore, wild units are friendly Beasts and Monsters without the Tree Spirit designation.</description>
+    </rule>
+    <rule id="b30a-ed07-c2af-424d" name="Fleet of the Hunt | Double" hidden="false">
+      <description>Target. One unengaged friendly wild unit within 12" and LOS. Effect. Gain +2" M on its next Standard Move or +2" to its next Charge distance (choose when casting). Expires after that move or at the end of its next Player Turn or the end of the next Game Round, whichever comes first. Does not affect arrival or Retreat Moves. All normal movement and charge legality restrictions apply.</description>
+    </rule>
+    <rule id="2896-ede3-09b5-415a" name="Feral Fury | Triple" hidden="false">
+      <description>Target. One friendly wild unit within 9" and LOS, including an engaged unit. Effect. On its next Combat Attack, if at least one eligible unit from its own Warband supports it, add one CA die to the attacker’s pool and re-roll one CA die. This does not increase the number of supporting units or support actions allowed by the Core Rulebook. Expires after that attack or at the end of its next Player Turn or the end of the next Game Round, whichever comes first.</description>
+    </rule>
+    <rule id="01c0-e1f6-92e9-41bb" name="Wrath of the Great Serpent | Quad" hidden="false">
+      <description>Target. One visible enemy within 15" of the caster, including an engaged unit. Effect. The target suffers 3 wounds (Fate permitted). If it survives, it cannot provide or receive supporting attack dice and suffers −1 to Retreat Rolls (minimum result 1) until the end of its next Player Turn or the end of the next Game Round, whichever comes first. This isolates a dangerous target for the pack.</description>
+    </rule>
+    <rule id="7153-5ec6-e62a-4152" name="Stampede of the Wild | Quint" hidden="false">
+      <description>Target. Up to three unengaged friendly wild units from the caster’s Warband within 12" and LOS. Effect. Each may immediately make a bonus move of up to 4", before the Movement Phase. Apply normal terrain penalties and Forestborn where eligible; no other movement bonuses apply. A stationary commitment prevents this move. Until the end of the next Game Round, each gains +1" to its next Charge distance and CA +1 ⚄ on its next Combat Attack made after a successful charge. Each benefit is used once. Core Rulebook bonus movement and arrival restrictions apply; direct combat landing is not a charge.</description>
+    </rule>
+  </sharedRules>
+</catalogue>
