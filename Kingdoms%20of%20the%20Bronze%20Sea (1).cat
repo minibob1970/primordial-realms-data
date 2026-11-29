@@ -1,0 +1,1854 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="8861-99d3-4006-48b7" name="Kingdoms of the Bronze Sea" revision="12" battleScribeVersion="2.03" gameSystemId="5be8-33ad-e3bf-a32e" gameSystemRevision="12" library="false" authorName="Primordial Realms" authorUrl="https://www.primordial-realms.com/" authorContact="">
+  <comment>Kingdoms of the Bronze Sea Core Faction V1.0 — New Recruit V0.1 revision 11. Copyright © 2026 Primordial Realms. All rights reserved.</comment>
+  <forceEntries xmlns:ns0="http://www.battlescribe.net/schema/gameSystemSchema">
+    <forceEntry id="86c8-1ff1-ffa1-432d" name="Army" hidden="false">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="6148-b6ff-90bb-4633" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="b17b-46e5-1149-5fb9" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="6148-b6ff-90bb-4633" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="b17b-46e5-1149-5fb9" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="52f4-a9dd-a0ff-47cf" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="6148-b6ff-90bb-4633" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="52f4-a9dd-a0ff-47cf" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="56c3-695f-317e-472d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="6148-b6ff-90bb-4633" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="56c3-695f-317e-472d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="72af-6169-20d7-47cd" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="6148-b6ff-90bb-4633" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="72af-6169-20d7-47cd" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="6148-b6ff-90bb-4633" type="max" field="forces" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <forceEntries>
+        <forceEntry id="2f15-731f-8839-4e45" name="Warband" hidden="false">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="b17b-46e5-1149-5fb9" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="52f4-a9dd-a0ff-47cf" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="56c3-695f-317e-472d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="72af-6169-20d7-47cd" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <categoryLinks>
+            <categoryLink id="eb8a-a5b2-3cdf-4a2f" name="Core" targetId="5622-57f0-3ce3-ad02" primary="false" hidden="false">
+              <constraints>
+                <constraint id="c086-6931-43c4-47c9" type="min" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+                <constraint id="a9e2-cd64-fe54-4f8a" type="max" field="selections" scope="force" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <modifiers>
+                <modifier field="a9e2-cd64-fe54-4f8a" type="decrement" value="1">
+                  <repeats>
+                    <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="855a-aa7e-1553-570e" repeats="1" roundUp="false"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+            </categoryLink>
+            <categoryLink id="9669-a9d6-6827-4609" name="Characters" targetId="c6fd-db07-ec5e-e50f" primary="false" hidden="false">
+              <constraints>
+                <constraint id="c224-3581-a416-4620" type="max" field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="aba6-e522-474b-4aaa" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" primary="false" hidden="false">
+              <constraints>
+                <constraint id="cb25-3f8f-0013-4efd" type="max" field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <modifiers>
+                <modifier field="cb25-3f8f-0013-4efd" type="decrement" value="1">
+                  <repeats>
+                    <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="a3cd-6491-09de-4149" repeats="1" roundUp="false"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+            </categoryLink>
+            <categoryLink id="e5cf-79e2-2eff-47fb" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" primary="false" hidden="true"/>
+            <categoryLink id="10dd-c843-d086-48fe" name="Bronze Hero (maximum 1 per Warband)" targetId="9640-3e64-9f7f-486a" hidden="true" primary="false">
+              <constraints>
+                <constraint id="c1c4-bcf4-1239-46fd" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="7cea-7361-1925-4e6d" name="Warlord King (maximum 1 per Warband)" targetId="3f34-cca9-4d2b-4fa6" hidden="true" primary="false">
+              <constraints>
+                <constraint id="e837-2905-da7c-4714" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="f0ac-3d90-57a1-40cd" name="Harpies (maximum 1 per Warband)" targetId="ce91-0a59-522e-4981" hidden="true" primary="false">
+              <constraints>
+                <constraint id="2264-71ed-e0a8-4705" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="ddfc-fcc3-4f80-47b1" name="Noble Chariots (maximum 1 per Warband)" targetId="906e-13e0-d0f4-42e7" hidden="true" primary="false">
+              <constraints>
+                <constraint id="84b1-3f59-844f-47c8" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="0f7e-d74f-77ab-4be5" name="Signal Heralds (maximum 1 per Warband)" targetId="4528-d1ed-a8e4-4d87" hidden="true" primary="false">
+              <constraints>
+                <constraint id="d85f-7d0b-d4b7-4586" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="3c4f-875c-51eb-435a" name="Temple Attendants (maximum 1 per Warband)" targetId="5543-d9b9-fbfd-4bb3" hidden="true" primary="false">
+              <constraints>
+                <constraint id="cfcb-6a0e-078a-44b9" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="0a86-de94-1a2f-49d3" name="Akrathian Spearmen prerequisite counter" targetId="67a8-f13c-9cc4-48d8" hidden="true" primary="false"/>
+            <categoryLink id="f832-f3ad-68de-43c6" name="Extra Monster / Chariot slot (two-slot units)" targetId="a3cd-6491-09de-4149" hidden="true" primary="false"/>
+            <categoryLink id="5414-5aae-4cf0-469e" name="Kyrethian prerequisite infantry (Levy Spearmen or Akrathian Spearmen)" targetId="85b0-448a-887f-45e0" hidden="true" primary="false"/>
+          </categoryLinks>
+        </forceEntry>
+      </forceEntries>
+    </forceEntry>
+  </forceEntries>
+  <entryLinks>
+    <entryLink id="cdbb-efe7-9c03-4581" name="Levy Spearmen" targetId="fdf3-53fd-3824-4a46" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="db61-a709-a052-459a" name="Akrathian Spearmen" targetId="6377-26cb-a885-4108" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="f6b8-94eb-e741-4c18" name="Shield Bearers (one per Akrathian Spearmen in same Warband)" targetId="1817-265f-233c-4342" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="f212-807b-f13f-4d64" name="Kyrethian Warriors (one per 2 Levy / Akrathian Spearmen in same Warband)" targetId="efdc-cb42-ab21-4896" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="a547-8c26-427d-4d6e" name="Axe Guards" targetId="e5fb-37e1-0b01-40a7" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="2925-3b15-b8b5-4afc" name="Javelin Skirmishers" targetId="4a2f-daa9-f866-476e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="3f04-9bb9-42ed-473d" name="Nerythian Archers" targetId="d401-deba-9fb5-4ae4" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="7d3f-6608-0fe4-40b6" name="Slingers" targetId="5ce2-09eb-0915-4652" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="ae92-57ae-cdb5-433f" name="Centaur Hunters" targetId="1dfb-2bec-1e4c-4f60" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="fa43-126e-34fb-42f8" name="Harpies (max 1 per Warband)" targetId="0b8b-74c2-c383-47fc" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="3763-bb41-8fed-4df9" name="Light Chariots" targetId="128a-34c7-cb43-4c87" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="4d3e-0ee2-b163-43a3" name="Noble Chariots (max 1 per Warband)" targetId="e6b8-60bc-8662-4545" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="f83f-4664-a5df-45c3" name="Bull of Thalkeon" targetId="a361-58a3-3209-4719" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="3c5d-eeb6-b20f-4a4a" name="Minotaur" targetId="e7cc-a5cc-7230-46d9" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="8cd5-534d-1493-40a7" name="Cyclops" targetId="c753-8b90-f8f5-4d17" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="9a61-fb2a-36df-4abc" name="Talorion (requires 3 Akrathian Spearmen in same Warband; 2 Monster slots)" targetId="c092-59f1-1287-43f5" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="64c8-6d94-fcca-499a" name="Signal Heralds (max 1 per Warband)" targetId="cccf-ec3f-af3c-4974" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="773d-cd89-5d3c-46cc" name="Temple Attendants (max 1 per Warband)" targetId="ed0a-15d3-7db9-46ae" hidden="false" collective="false" type="selectionEntry" import="true"/>
+  </entryLinks>
+  <sharedSelectionEntries>
+    <selectionEntry id="50e1-f466-9955-42b7" name="Bronze Hero (max 1 per Warband)" hidden="false" collective="false" type="upgrade" import="true">
+      <constraints>
+        <constraint id="5764-7d15-fc4d-475e" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="e511-a343-eeb0-4f1b" name="Bronze Hero" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+2</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+0</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry; maximum one per Warband</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="66d1-d453-8615-480f" name="Special Rules — Bronze Hero" hidden="false">
+          <description>Host — Heroic Deed. Once per game, before the host rolls CA, the host gains CA (⚄ +1) for that attack, including supporting dice. Warband — Deeds of Valour. Once per Warband per Game Round, another friendly Infantry unit from the same Warband within 6" of the host may re-roll its Retreat Table result. Accept the new result.</description>
+        </rule>
+        <rule id="1d89-ad4e-48e1-40c1" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="3367-95a9-13e0-4f4e" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="21a6-4b9a-ed95-439e" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="042b-ebe0-3673-483e" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="abd6-e432-b80c-4b20" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="d6f6-4896-cfe4-453c" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+        <categoryLink id="288c-5923-9440-4698" name="Bronze Hero (maximum 1 per Warband)" targetId="9640-3e64-9f7f-486a" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="63b3-6c04-3ac8-43d6" name="Hero’s Bronze Blade" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="63d4-6427-941e-4e2b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="8318-b80f-a8f9-4720" name="Hero’s Bronze Blade" hidden="false">
+              <description>Host gains CA +1 ⚄ against Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="b0d9-defd-82ca-4dd8" name="Champion’s Oath" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="efec-fcdb-77c3-425c" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="5b1c-fe28-662b-4ce6" name="Champion’s Oath" hidden="false">
+              <description>Once per game, the host adds +1 to a Retreat Roll (maximum modified result 6). Resolve any otherwise eligible re-roll before this modifier; this upgrade does not grant a re-roll.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="24"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="1ca6-532e-d9af-4873" name="Warlord King (max 1 per Warband)" hidden="false" collective="false" type="upgrade" import="true">
+      <constraints>
+        <constraint id="1b4a-53bb-04af-4f11" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="f485-8cc3-3e56-47f9" name="Warlord King" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+1</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+1</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry or Chariots; maximum one per Warband</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="26eb-5b45-3210-40e4" name="Special Rules — Warlord King" hidden="false">
+          <description>Host — Royal Guard. Improve the host’s F by 1 against Combat Attacks (best 2+). Warband — Command of the King. Once per Warband per Game Round, another unengaged friendly Infantry unit from the same Warband beginning a Standard Move within 6" of the host gains +2" M for that move. The host must be on the battlefield.</description>
+        </rule>
+        <rule id="5658-db7f-5436-4615" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="b2e2-7f2b-510c-4201" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="1960-9764-3b28-49ac" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="4a8a-89ff-ae5c-45a3" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="78ff-f960-a3a0-4b49" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="a3c9-69d5-8aaa-4742" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+        <categoryLink id="8e9d-0eec-befd-44dd" name="Warlord King (maximum 1 per Warband)" targetId="3f34-cca9-4d2b-4fa6" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="1379-44d1-f825-4532" name="Royal Standard" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="4481-a07f-592b-46dd" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="458d-cd37-97fb-4a6b" name="Royal Standard" hidden="false">
+              <description>Once per game, a friendly Infantry unit in the same Warband within 6" of the host may re-roll its Retreat Table result; accept the new result.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="27b9-a64d-8a86-42c1" name="Command Pennant" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="6a45-bc3d-d41c-412d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="9aae-821c-3c0b-4fd3" name="Command Pennant" hidden="false">
+              <description>Increase Command of the King range to 9".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="27"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="002a-844f-da0e-450c" name="Oracle of Elytharos" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="7fed-414a-db7d-4ba6" name="Oracle of Elytharos" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+0</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+0</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="a652-2cde-9aff-44a9" name="Special Rules — Oracle of Elytharos" hidden="false">
+          <description>Host — Mage. Knows all four spells in the Lore of the Bronze Sea and may attempt one spell per Game Round in its controlling Strategy Phase, using 5D6 before modifiers. Host — Sacred Augury. Add one casting die if the on-board host declares a stationary commitment before casting and remains stationary that Player Turn, as required by Core Rulebook Chapter 12. Warband — Prophetic Sight. Once per Warband per Game Round, another friendly Infantry unit from the same Warband within 6" of the host may re-roll one SA die or its Retreat Roll. Choose one use only; accept the new result.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="2372-b401-819f-415c" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="e383-e0ce-2b0d-41d2" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="25c2-4774-85a6-431e" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="1d0b-56e9-2676-4177" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+        <infoLink id="0f75-fa07-5308-4263" name="Lore of the Bronze Sea" targetId="1ad5-e2e1-0eb6-4a53" hidden="false" type="rule"/>
+        <infoLink id="a907-ae09-d0f9-4a8f" name="Spear of Elytharos | Double" targetId="7008-df39-e42c-429a" hidden="false" type="rule"/>
+        <infoLink id="c845-7d11-52f1-4919" name="Aegis of Bronze | Triple" targetId="99d6-89c4-873b-4b92" hidden="false" type="rule"/>
+        <infoLink id="4835-cf2f-033a-4d6a" name="Call of the Heroes | Quad" targetId="fc7f-48b9-dcf7-4dff" hidden="false" type="rule"/>
+        <infoLink id="c4ee-909c-1e48-44e8" name="Tempest of the Gods | Quint" targetId="f6cb-ced6-4bc6-494a" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="a3d7-898d-8a5e-44e3" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="2a2e-6c56-e857-4a12" name="Laurel of Prophecy" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="3d26-a8e9-d88d-4277" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="8077-e611-2097-403c" name="Laurel of Prophecy" hidden="false">
+              <description>Add one casting die to each casting attempt.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="3942-dda4-b065-47ba" name="Casting Lots" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="7946-c004-3606-43dc" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="93a4-74c4-0f41-440b" name="Casting Lots" hidden="false">
+              <description>Once per game, after an unsuccessful initial casting roll, re-roll up to two distinct casting dice simultaneously before enemy casting interference. Accept the new results. This is the single friendly casting re-roll source for that attempt.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="28"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d128-6580-1075-4656" name="Priest of Varkethe" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="ffd9-bb59-5307-4f24" name="Priest of Varkethe" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+0</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+1</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+2</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="8d81-ae25-4c88-4b15" name="Special Rules — Priest of Varkethe" hidden="false">
+          <description>Host — Mage. Knows all four spells in the Lore of the Bronze Sea and may attempt one spell per Game Round in its controlling Strategy Phase, using 5D6 before modifiers. Host — Keeper of the Threshold. Add one casting die while another friendly Monsters unit from the same Warband is within 6" of the host. Warband — Veil of the Crossroads. Other friendly units from the same Warband within 6" of the host improve F by 1 against spell damage (best 2+).</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="93bc-cf0d-b8c8-49ca" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="484d-4329-3aa3-4544" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="4fdb-cede-8987-44ed" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="a40c-bdf2-b090-47eb" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+        <infoLink id="28b6-652a-b18b-4a93" name="Lore of the Bronze Sea" targetId="1ad5-e2e1-0eb6-4a53" hidden="false" type="rule"/>
+        <infoLink id="4248-5772-f317-4073" name="Spear of Elytharos | Double" targetId="7008-df39-e42c-429a" hidden="false" type="rule"/>
+        <infoLink id="3c8b-2626-3ffd-4718" name="Aegis of Bronze | Triple" targetId="99d6-89c4-873b-4b92" hidden="false" type="rule"/>
+        <infoLink id="7cfc-2e82-40f4-4d26" name="Call of the Heroes | Quad" targetId="fc7f-48b9-dcf7-4dff" hidden="false" type="rule"/>
+        <infoLink id="8617-a1a4-308b-4007" name="Tempest of the Gods | Quint" targetId="f6cb-ced6-4bc6-494a" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="20e1-185e-5bc1-4756" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="4768-7f20-1412-4845" name="Torch of the Crossroads" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="7013-f8ce-02ea-4d00" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="60cc-2ce8-8c34-4f76" name="Torch of the Crossroads" hidden="false">
+              <description>Once per game, after an unsuccessful initial casting roll, re-roll up to two distinct casting dice simultaneously before enemy casting interference. Accept the new results. This is the single friendly casting re-roll source for that attempt.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="5"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="75d8-9cf8-a12b-4a65" name="Sacred Incense" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="d729-5dfe-8810-4dd0" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="95ab-65ad-184a-447c" name="Sacred Incense" hidden="false">
+              <description>Add one casting die to each casting attempt.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="28"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="fdf3-53fd-3824-4a46" name="Levy Spearmen" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="bb22-1570-e83a-43ff" name="Levy Spearmen" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="1ae9-3fcc-732a-4c6b" name="Special Rules — Levy Spearmen" hidden="false">
+          <description>Citizen Levy. When supporting a friendly Akrathian Spearmen unit from the same Warband, contribute two extra D6 in total (instead of one). This uses one of the attacker’s two support positions and the Levy’s one support action for that Player Turn.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="69c5-c564-6a28-4ebf" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="4214-5e14-65b5-499a" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="abc9-30d1-64da-4d5b" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="8d47-a480-e46d-4b54" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="f707-7dfa-de84-4e9a" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="8709-044d-f860-4827" name="Kyrethian prerequisite infantry (Levy Spearmen or Akrathian Spearmen)" targetId="85b0-448a-887f-45e0" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="2ac1-a894-3db3-4522" name="Bronze-rimmed Shields" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="ba75-7fdd-8a31-4949" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="0eba-ac1c-5024-4a3b" name="Bronze-rimmed Shields" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="c80d-4f90-d165-4400" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="8e19-8cd4-984d-4c52" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="6117-7ac6-2f8b-4030" name="Veterans" hidden="false">
+              <description>Add +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="79dd-3e86-3f37-482a" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="8348-f946-4498-42f4" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="c1e2-3a73-bf22-4d2d" name="Bronze Hero (max 1 per Warband)" targetId="50e1-f466-9955-42b7" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="9a09-e4cf-4f8a-4e8a" name="Warlord King (max 1 per Warband)" targetId="1ca6-532e-d9af-4873" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="666e-e7f2-7001-4eba" name="Oracle of Elytharos" targetId="002a-844f-da0e-450c" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="63bb-7b9e-9722-471c" name="Priest of Varkethe" targetId="d128-6580-1075-4656" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="10"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="6377-26cb-a885-4108" name="Akrathian Spearmen" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="a704-3513-343e-498a" name="Akrathian Spearmen" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="d381-cb40-529e-42df" name="Special Rules — Akrathian Spearmen" hidden="false">
+          <description>Spear Wall. D +1 ⚄ against Combat Attacks by Beasts or Chariots that successfully charged this unit during the same Player Turn. While within 3" of a scenario objective, this unit adds +1 to Retreat Rolls (maximum modified result 6).</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="eae3-6169-7068-4e13" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="c328-ded0-c19b-4dc8" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="0df9-3a9b-df92-4c06" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="f8e7-408a-bdbc-471b" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="9c0c-3791-84e0-4f9f" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="ad87-86a0-1f5b-4f94" name="Kyrethian prerequisite infantry (Levy Spearmen or Akrathian Spearmen)" targetId="85b0-448a-887f-45e0" hidden="true" primary="false"/>
+        <categoryLink id="53d0-c963-9554-48e3" name="Akrathian Spearmen prerequisite counter" targetId="67a8-f13c-9cc4-48d8" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="44ee-b9a3-ab30-40f7" name="Long Bronze Spears" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="a361-d9b3-9b7f-4e95" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="a45d-df52-3bbf-405d" name="Long Bronze Spears" hidden="false">
+              <description>CA (⚄ +1) against Chariots.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="edf2-52bb-c6ec-44a8" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="e876-cfc0-a16d-4125" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="f1a6-23be-5812-406a" name="Veterans" hidden="false">
+              <description>Add +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="182e-4867-356a-4127" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="1690-65cd-e8a3-4603" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="acd4-dd7c-1304-4a5b" name="Bronze Hero (max 1 per Warband)" targetId="50e1-f466-9955-42b7" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="613f-c119-2ce2-4871" name="Warlord King (max 1 per Warband)" targetId="1ca6-532e-d9af-4873" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="7405-8412-c4e9-4fb3" name="Oracle of Elytharos" targetId="002a-844f-da0e-450c" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="36d4-5068-b486-4510" name="Priest of Varkethe" targetId="d128-6580-1075-4656" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="1817-265f-233c-4342" name="Shield Bearers (one per Akrathian Spearmen in same Warband)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="increment" field="6981-d872-3677-4db2" value="1">
+          <repeats>
+            <repeat field="selections" scope="force" childId="67a8-f13c-9cc4-48d8" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" repeats="1" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="6981-d872-3677-4db2" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="d9fc-67ee-73b1-4a16" name="Shield Bearers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="91c8-f2c1-f2ab-439c" name="Special Rules — Shield Bearers" hidden="false">
+          <description>Interlocking Shields. Other friendly Infantry from the same Warband within 3" gain D +1 ⚄ against Shooting Attacks; multiple Shield Bearers do not stack.</description>
+        </rule>
+        <rule id="7e34-e38c-6cb4-4bab" name="Recruitment prerequisite" hidden="false">
+          <description>Recruit one Akrathian Spearmen unit in this Warband for each Shield Bearers. Units in other Warbands do not count.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="ae20-7f15-4e7d-4515" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="37e1-fadf-914c-4730" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="edf3-2764-38cd-4b27" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="b027-7281-9caa-4efd" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="376c-cb24-10c9-4dd1" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="eb7e-fce1-3712-4b41" name="Layered Bronze Shields" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="3778-b0a2-1354-44fb" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="d615-3f69-e0f0-4e1f" name="Layered Bronze Shields" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="f202-bc5a-e318-407a" name="Shield Captain" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="900d-85a8-cdc6-4e95" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c3eb-7b21-2003-43f7" name="Shield Captain" hidden="false">
+              <description>Increase Interlocking Shields range to 4".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="c803-59c7-088d-45b7" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="fe2b-48fb-9d85-47e8" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="96dd-f4c1-6916-4b39" name="Bronze Hero (max 1 per Warband)" targetId="50e1-f466-9955-42b7" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="04db-24dc-9440-4195" name="Warlord King (max 1 per Warband)" targetId="1ca6-532e-d9af-4873" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="dd72-3aa5-79a4-4ff4" name="Oracle of Elytharos" targetId="002a-844f-da0e-450c" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="0ade-2447-3598-4af5" name="Priest of Varkethe" targetId="d128-6580-1075-4656" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="15"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="efdc-cb42-ab21-4896" name="Kyrethian Warriors (one per 2 Levy / Akrathian Spearmen in same Warband)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="increment" field="2052-c772-4cf9-43a0" value="1">
+          <repeats>
+            <repeat field="selections" scope="force" childId="85b0-448a-887f-45e0" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" repeats="1" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="2052-c772-4cf9-43a0" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="cfd0-489b-4b55-4418" name="Kyrethian Warriors" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(3)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">12</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="58c7-f816-5a17-48e8" name="Special Rules — Kyrethian Warriors" hidden="false">
+          <description>Chosen of the Spear. CA (⚄ +1) while joined by a Bronze Hero or Warlord King. Includes supporting dice. When within 3" of a scenario objective, the host may re-roll one failed Fate roll against a Combat Attack once per game.</description>
+        </rule>
+        <rule id="7a19-6973-1024-40a8" name="Recruitment prerequisite" hidden="false">
+          <description>Recruit two Levy Spearmen or Akrathian Spearmen units in any combination in this Warband for each Kyrethian Warriors. Occupies two Core slots. Units in other Warbands do not count.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="28af-93ac-3f13-40ec" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="d33c-ed63-01c5-4752" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="0b32-8aef-1a42-46bc" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="e7f3-2d55-caec-477f" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="3a4e-aebf-66c1-4645" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="9c78-f29d-b523-458b" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="1f0a-f38a-2815-414d" name="Bronze Greaves" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="8763-7688-57b5-4ba7" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="95da-c968-ec0c-480f" name="Bronze Greaves" hidden="false">
+              <description>D +1 ⚄ against Combat Attacks by Beasts.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="e39f-3cf5-98b1-46ea" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="2e1c-7bca-a70c-4679" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="d838-f3f8-e6e8-43b7" name="Veterans" hidden="false">
+              <description>Add +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="3120-28fd-02a0-46ba" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="7219-32bc-62ab-4d29" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="07dd-d03f-77e0-4bc8" name="Bronze Hero (max 1 per Warband)" targetId="50e1-f466-9955-42b7" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="b036-6714-07ea-496b" name="Warlord King (max 1 per Warband)" targetId="1ca6-532e-d9af-4873" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="51c7-2b03-65f1-40ff" name="Oracle of Elytharos" targetId="002a-844f-da0e-450c" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="9b36-dada-3b66-41dd" name="Priest of Varkethe" targetId="d128-6580-1075-4656" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="23"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e5fb-37e1-0b01-40a7" name="Axe Guards" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="e93c-09e2-3c00-4914" name="Axe Guards" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="f304-4357-3a71-4646" name="Special Rules — Axe Guards" hidden="false">
+          <description>Cleaving Blows. CA (⚄ +1) against Monsters.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="f9eb-05e7-e314-44a7" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="b2b5-8af9-5ec2-4fa7" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="91dd-a0d7-cd6c-46a5" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="115e-2687-f5b8-4f91" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="0beb-c4de-05b8-4dfa" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="f377-bcd0-913f-4be2" name="Heavy Bronze Axes" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="c23b-3843-9514-4503" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="7c57-0635-3f8c-4d7b" name="Heavy Bronze Axes" hidden="false">
+              <description>CA +1 ⚄ against Chariots.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="33dd-31be-1043-4944" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="125e-f8dc-9135-4be9" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="001c-d6f4-e488-4ad8" name="Veterans" hidden="false">
+              <description>Add +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="ab67-806f-237b-4386" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="c9ee-5058-3ee0-4230" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="e90b-3107-dbf0-40c8" name="Bronze Hero (max 1 per Warband)" targetId="50e1-f466-9955-42b7" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="8015-269a-278d-4efc" name="Warlord King (max 1 per Warband)" targetId="1ca6-532e-d9af-4873" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="9f11-e361-2f8e-416d" name="Oracle of Elytharos" targetId="002a-844f-da0e-450c" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="f2da-ef45-3c46-4c4a" name="Priest of Varkethe" targetId="d128-6580-1075-4656" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="13"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="4a2f-daa9-f866-476e" name="Javelin Skirmishers" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="43fd-6695-9a3c-4d5c" name="Javelin Skirmishers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">3(1)/8"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="65f2-d10a-2af7-4907" name="Special Rules — Javelin Skirmishers" hidden="false">
+          <description>Harassing Volley. If this unit’s Shooting Attack causes at least 1 lost W, the surviving target loses 1" M on its next Standard Move. Remove the effect after that move or at the end of the target’s next controlling Player Turn or the next Game Round, whichever occurs first.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="1188-259c-d2d7-4061" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="5123-f621-9df4-4a00" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="3d50-bcc7-f7d6-473d" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="2fa0-f791-d0f9-44d9" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="4af2-6d04-cdca-4080" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="b591-a9b4-63ab-40e6" name="Barbed Javelins" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="dcbd-b6d5-d3cc-486f" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="8ea0-b308-7794-470a" name="Barbed Javelins" hidden="false">
+              <description>Increase SA range by 2".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="26bb-2d3e-915d-4903" name="Light Foot" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="cd85-938d-ebf1-4011" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="cc8c-9c7b-d6f2-4f10" name="Light Foot" hidden="false">
+              <description>Ignore up to 1" of terrain penalty per Standard Move.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="f31a-1834-6081-44d5" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="128c-3a33-6a4b-40d9" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="da37-b79f-0ac5-4e30" name="Bronze Hero (max 1 per Warband)" targetId="50e1-f466-9955-42b7" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="bbaa-19ed-a457-4327" name="Warlord King (max 1 per Warband)" targetId="1ca6-532e-d9af-4873" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="e44c-671d-0c66-48e2" name="Oracle of Elytharos" targetId="002a-844f-da0e-450c" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="8655-478f-05e8-444f" name="Priest of Varkethe" targetId="d128-6580-1075-4656" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d401-deba-9fb5-4ae4" name="Nerythian Archers" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="ba54-2210-0bb9-4d86" name="Nerythian Archers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">3(2)/18"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="600f-41dc-3065-47ff" name="Special Rules — Nerythian Archers" hidden="false">
+          <description>Steady Hands. If this unit began its Player Turn on the battlefield and remained stationary up to the shot, including during bonus movement, it may re-roll one SA die; accept the new result.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="157a-6613-d5f5-4fa2" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="b385-04c4-fea5-4461" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="98c5-1898-5c50-4ad6" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="2442-c056-8b49-48f7" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="30ad-908f-c4bd-485a" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="92c0-635e-83fd-4097" name="Bronze-tipped Arrows" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="8e02-3d16-6d25-44f3" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="b2d9-72f9-3ea1-45e0" name="Bronze-tipped Arrows" hidden="false">
+              <description>SA +1 ⚄ when shooting.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="c512-7be4-1622-4e8d" name="Signal Arrows" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="4661-8180-d3eb-414d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="fdff-3fb0-cbd3-47dd" name="Signal Arrows" hidden="false">
+              <description>Once per Game Round, after resolving a Shooting Attack, mark the surviving target as per Spear of Elytharos for this unit’s Warband. Only a subsequent eligible attack may consume the mark; marks never stack.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="abaa-bfeb-6e2c-49cd" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="2b7b-de16-b769-4835" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="5ff9-d224-571f-4fb8" name="Bronze Hero (max 1 per Warband)" targetId="50e1-f466-9955-42b7" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="b3f8-17e1-5bb2-4723" name="Warlord King (max 1 per Warband)" targetId="1ca6-532e-d9af-4873" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="4dd5-2155-4cd1-47db" name="Oracle of Elytharos" targetId="002a-844f-da0e-450c" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="385c-2ce7-1f29-4e68" name="Priest of Varkethe" targetId="d128-6580-1075-4656" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="5ce2-09eb-0915-4652" name="Slingers" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="7987-ef3c-79dd-4f26" name="Slingers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1)/16"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="ed75-0012-3ff4-48a9" name="Special Rules — Slingers" hidden="false">
+          <description>High Arc. SA +1 ⚄ while occupying a Hill. Suppressing Stones. After this unit causes at least 1 lost W with a Shooting Attack, the surviving target loses one SA die on its next Shooting Attack (minimum 1 if otherwise able to shoot). Expires after that attack or at the end of the next Game Round, whichever comes first.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="38b4-1f4a-768c-4f78" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="e84f-78df-882b-49eb" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="29a1-aa2a-0be1-46d0" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="b7d8-40b4-66ec-4ccc" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="a689-2299-3ca2-418c" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="c029-3b61-b3dc-4ded" name="Cast Bronze Shot" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="9548-a2d2-e9ae-443f" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="29e7-f216-2f1a-4a6c" name="Cast Bronze Shot" hidden="false">
+              <description>SA (⚄ +1) against Infantry.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="a799-b258-9067-4032" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="87d0-e8bf-0c9a-49d7" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="82d7-2427-3ae1-4e8f" name="Veterans" hidden="false">
+              <description>Add +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="5ee9-872c-6148-4b13" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="cd32-8c22-e4e5-4557" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="05ae-8973-ea52-4c74" name="Bronze Hero (max 1 per Warband)" targetId="50e1-f466-9955-42b7" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="c1b0-140e-9720-4d24" name="Warlord King (max 1 per Warband)" targetId="1ca6-532e-d9af-4873" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="6c8d-c0ba-d698-46cd" name="Oracle of Elytharos" targetId="002a-844f-da0e-450c" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="6fff-192f-3a3a-40cc" name="Priest of Varkethe" targetId="d128-6580-1075-4656" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="10"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="1dfb-2bec-1e4c-4f60" name="Centaur Hunters" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="0c55-fc30-7212-4a8c" name="Centaur Hunters" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">3(2)/12"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">12</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="01a8-5481-830a-4c85" name="Special Rules — Centaur Hunters" hidden="false">
+          <description>Mounted Hunters. Reduce the movement penalty of each Forest by 1" (minimum 0"). Pursuing Shots. After a Standard Move of at least 4", this unit may re-roll one SA die on its Shooting Attack during the same Player Turn. Accept the new result.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="c840-66a6-1fae-4988" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="bea5-8e43-b80f-4f4b" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="8a04-5c40-e379-4095" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="65f9-622e-66a0-48e4" name="Beasts" targetId="78d7-d35c-ec24-2041" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="889c-b889-9be8-4cc1" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="c528-7303-5037-49a5" name="Bronze-tipped Arrows" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="4eec-3879-cf23-4802" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="95d5-fb8b-6c3c-4660" name="Bronze-tipped Arrows" hidden="false">
+              <description>SA +1 ⚄ when shooting.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="aa56-7200-0773-4d85" name="Fleet Scouts" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="a68e-ebf2-1a3e-4658" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="ef91-d315-5f94-465d" name="Fleet Scouts" hidden="false">
+              <description>Once per Game Round, another friendly Infantry unit from this Warband beginning a Standard Move within 3" gains +1" M for that move.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="18"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="0b8b-74c2-c383-47fc" name="Harpies (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="4d03-a37c-ad05-4ec1" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="3a0c-f209-2738-400d" name="Harpies" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="f73f-ed0a-6638-447e" name="Special Rules — Harpies" hidden="false">
+          <description>Fly. Follow Core Rulebook Chapter 9 for off-board flight, a 4+ landing roll from Game Round 2, normal or direct combat landing, and taking off. This unit cannot make a Retreat Move. Direct combat landing is not a Charge Move. Screeching Descent. CA +1 ⚄ against an enemy this unit landed directly into combat with during the same Player Turn.</description>
+        </rule>
+        <rule id="73f3-1c85-d920-419f" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="039c-644c-a0b9-4bb8" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="3e5c-43ed-f7e1-4521" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="ddd9-2712-2509-477b" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="9a61-e8cb-d1c6-4f92" name="Beasts" targetId="78d7-d35c-ec24-2041" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="83a7-d833-839a-4b98" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="cf2e-45b2-729d-486b" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" hidden="true" primary="false"/>
+        <categoryLink id="096f-acb7-c3d6-43f4" name="Harpies (maximum 1 per Warband)" targetId="ce91-0a59-522e-4981" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="eb0c-ac92-3df0-4759" name="Raking Talons" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="e4df-2600-0c8d-411e" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="f559-869b-d3c1-42b4" name="Raking Talons" hidden="false">
+              <description>CA (⚄ +1) against Infantry this unit landed directly into combat with during the same Player Turn.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="1685-4bea-e64a-4a55" name="Sky Scouts" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="80ad-e788-6be1-4fe6" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="5d8f-17fc-146d-47d8" name="Sky Scouts" hidden="false">
+              <description>Once per Game Round, at the end of its controlling Player Turn, if on-board and unengaged, mark one visible enemy within 9" as per Spear of Elytharos for this unit’s Warband. Cannot mark in its arrival Game Round.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="18"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="128a-34c7-cb43-4c87" name="Light Chariots" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="4ab3-70da-05da-466c" name="Light Chariots" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">9"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">3(2)/10"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">12</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Chariots</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="d2eb-112c-6387-47fe" name="Special Rules — Light Chariots" hidden="false">
+          <description>Mobile Archers. SA (⚄ +1) if this unit made a Standard Move during the same Player Turn.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="b627-d86f-526e-48f0" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="dd27-cfe3-186c-4cad" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="439a-73fb-9238-4c91" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="0247-754d-d709-4e10" name="Chariots" targetId="7e13-e748-d119-9a8a" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="f20e-b28e-a7af-4dd8" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="def1-1354-23a3-4067" name="Bronze-tipped Arrows" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="acb3-7add-80ac-4a8d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="b281-fadf-ab4f-45df" name="Bronze-tipped Arrows" hidden="false">
+              <description>SA +1 ⚄ when shooting.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6640-ceb6-9211-45f6" name="Reinforced Wheels" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="5a5e-2b3e-218d-4eb3" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="050a-50c1-e6cb-4e14" name="Reinforced Wheels" hidden="false">
+              <description>Once per game, ignore one wound from Fragile Mobility.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="8870-6a01-9188-4fb7" name="Courier Chariot" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="8baf-c891-51e6-4e23" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="1ee9-3f14-400b-4e23" name="Courier Chariot" hidden="false">
+              <description>Once per Game Round, another friendly Infantry unit from this Warband beginning a Standard Move within 3" gains +1" M for that move.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="2019-49fa-b00b-4eea" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="7f90-8f06-522b-4488" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="d6d3-f1ac-d16e-4193" name="Warlord King (max 1 per Warband)" targetId="1ca6-532e-d9af-4873" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e6b8-60bc-8662-4545" name="Noble Chariots (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="df5d-21e9-0b0e-4b1c" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="99e5-1755-f6b8-422e" name="Noble Chariots" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1)/8"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">14</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Chariots</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="1334-bdcb-f26d-4d6c" name="Special Rules — Noble Chariots" hidden="false">
+          <description>Royal Charge. CA +1 ⚄ when attacking a Monster or Chariot this unit successfully charged during the same Player Turn. Once per Game Round, another friendly Infantry unit from its Warband within 3" may add +1 to a Retreat Roll (maximum modified result 6).</description>
+        </rule>
+        <rule id="9885-c8f6-da85-42a4" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="5420-c259-589e-43fd" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="7d66-ed75-da54-429c" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="892f-fa2a-e67d-4e76" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="e568-957b-133c-4995" name="Chariots" targetId="7e13-e748-d119-9a8a" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="7220-37c4-e914-4852" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+        <categoryLink id="22b6-bc84-67d8-43f6" name="Noble Chariots (maximum 1 per Warband)" targetId="906e-13e0-d0f4-42e7" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="ea79-ef32-b056-4b63" name="Bronze Wheel Guards" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="0919-c9a4-bef1-4478" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="7f6a-938c-5fba-42ab" name="Bronze Wheel Guards" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="0f84-c535-d0d1-4c20" name="Reinforced Wheels" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="b328-8b05-e20d-4041" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="29fe-db08-e29c-427f" name="Reinforced Wheels" hidden="false">
+              <description>Once per game, ignore one wound from Fragile Mobility.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="caee-fc32-a53f-49d8" name="Royal Banner" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="4de2-9912-0ec4-4708" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="6970-df2a-2227-4273" name="Royal Banner" hidden="false">
+              <description>Increase Royal Charge Retreat bonus range to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="0618-19ea-fabf-45ed" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="b1f7-e9ce-121a-4065" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="7c55-480c-7c45-4e57" name="Warlord King (max 1 per Warband)" targetId="1ca6-532e-d9af-4873" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="33"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="a361-58a3-3209-4719" name="Bull of Thalkeon" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="a06e-d981-5694-4c48" name="Bull of Thalkeon" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">5(3)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">22</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="7343-9a47-e6e3-469a" name="Special Rules — Bull of Thalkeon" hidden="false">
+          <description>Earthshaker. CA +1 ⚄ against Monsters or Chariots this unit successfully charged during the same Player Turn. Once per Game Round, after this unit causes at least 1 lost W with a Combat Attack, the surviving target cannot provide support until the end of its next controlling Player Turn or the next Game Round, whichever comes first.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="6343-9762-b26a-460e" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="b88d-b5dc-c8dd-452f" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="e8f0-4465-1e95-4fd1" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="3576-cdf0-5a4a-42b3" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="c401-161d-3f11-42d6" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="22c4-d4c0-e759-490b" name="Bronze Horn Caps" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="dc70-184e-f372-478d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="6ca2-d71f-98ec-49d6" name="Bronze Horn Caps" hidden="false">
+              <description>CA (⚄ +1) against Chariots.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="e141-f1bf-c94a-421c" name="Sacred Harness" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="0e11-101d-9eea-493e" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="248b-9eb2-81c4-48ac" name="Sacred Harness" hidden="false">
+              <description>Once per game, re-roll its Retreat Table result.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="44"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e7cc-a5cc-7230-46d9" name="Minotaur" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="8278-7156-17fd-4215" name="Minotaur" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">6(3)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">20</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="29d1-f988-4ba2-4cfd" name="Special Rules — Minotaur" hidden="false">
+          <description>Labyrinth Fury. CA (⚄ +1) when at or below half maximum W.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="4a29-7230-dc89-434a" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="c789-dcb3-deee-4c0f" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="2a10-7b12-a2e9-49b6" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="8d02-d001-f152-4058" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="a43a-38c3-4a24-4240" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="72d0-f424-ec24-4b82" name="Double-headed Bronze Axe" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="94fd-f868-fe58-4e23" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="dcba-3eb7-9a65-4b2c" name="Double-headed Bronze Axe" hidden="false">
+              <description>CA (⚄ +1) against Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="cc60-f4aa-30ab-4b45" name="Labyrinth Instinct" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="7eb6-f82f-d5c3-4eb9" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c894-7a9a-b57c-4fc7" name="Labyrinth Instinct" hidden="false">
+              <description>Ignore up to 1" of Forest penalty per Standard Move.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="40"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="c753-8b90-f8f5-4d17" name="Cyclops" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="e90d-e266-c4ec-49e6" name="Cyclops" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">6(4)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">3(1)/10"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">24</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster / Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="698a-b92a-dd2a-4a8a" name="Special Rules — Cyclops" hidden="false">
+          <description>Boulder Throw. SA (⚄ +1) against Monsters or Chariots. After this unit causes at least 1 lost W with a Shooting Attack, the surviving target suffers −1" M on its next Standard Move. Expires after that move or at the end of the next Game Round, whichever comes first. Crushing Grip. CA +1 ⚄ against Monsters.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="86ce-9e42-1336-4c55" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="eefe-7224-757e-4c82" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="bd80-051a-0002-42d4" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="ae86-de99-1c9c-4cbd" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="3d1c-ff63-7a18-4b77" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="83c5-2172-714d-4c0c" name="Heavy Stone Sling" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="e1ea-f737-5d09-43a9" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="0f22-08d3-b5a3-4dba" name="Heavy Stone Sling" hidden="false">
+              <description>Increase SA range by 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="a6fc-912d-65f5-45eb" name="Shattering Stones" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="00ee-424e-c919-4a2e" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="3c42-9bab-a676-440e" name="Shattering Stones" hidden="false">
+              <description>Increase Boulder Throw movement penalty to 2".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="49"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="c092-59f1-1287-43f5" name="Talorion (requires 3 Akrathian Spearmen in same Warband; 2 Monster slots)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="set" field="585f-5d8d-ffa8-461e" value="1">
+          <conditions>
+            <condition type="atLeast" field="selections" scope="force" childId="67a8-f13c-9cc4-48d8" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="585f-5d8d-ffa8-461e" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="034d-6d89-0507-4fb2" name="Talorion" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">4"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">6(4)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">7</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">30</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">4+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Monster / Chariot slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="c312-29e8-0d46-43c8" name="Special Rules — Talorion" hidden="false">
+          <description>Living Bronze. D +1 ⚄ against Combat Attacks made by Monsters. Bronze Sentinel. Other friendly Infantry from the same Warband within 3" gain D +1 ⚄ against Shooting Attacks. Identical Bronze Sentinel effects do not stack. Once per Warband per Game Round, one such unit may add +1 to a Retreat Roll (maximum modified result 6).</description>
+        </rule>
+        <rule id="408e-0681-c89d-412c" name="Recruitment prerequisite" hidden="false">
+          <description>Requires at least three Akrathian Spearmen units in this Warband. Occupies both shared Monster/Chariot slots. No separate army-wide limit. Units in other Warbands do not count.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="2291-483d-bace-4387" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="9bfc-fe1a-0464-4c3f" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="4a9c-417f-53ba-4060" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="1e75-dd7a-ba58-4af0" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="deb4-b895-6473-42a6" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+        <categoryLink id="c6b0-eb87-bad7-4161" name="Extra Monster / Chariot slot (two-slot units)" targetId="a3cd-6491-09de-4149" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="220c-98fe-0037-4200" name="Bronze-plated Joints" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="c408-70ec-1fcc-45b3" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="b725-51f4-c55a-471d" name="Bronze-plated Joints" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="5"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="b8dc-46c0-f551-4f29" name="Heated Bronze Fists" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="5441-98f2-9c25-408d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="b665-34e6-a6e5-4541" name="Heated Bronze Fists" hidden="false">
+              <description>CA (⚄ +1) against Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="5"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="ff64-a6d2-026e-4707" name="Anchor of Bronze" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="2aa1-35b7-0991-4260" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="3322-1e46-f376-47c2" name="Anchor of Bronze" hidden="false">
+              <description>Once per game, add +1 to this unit’s Retreat Roll (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="78"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="cccf-ec3f-af3c-4974" name="Signal Heralds (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="4a37-bc54-551c-426a" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="75b1-98ef-e016-4e35" name="Signal Heralds" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="7a50-6b9e-2391-4005" name="Special Rules — Signal Heralds" hidden="false">
+          <description>Battle Signals. Once per Game Round, another unengaged friendly Infantry or Chariots unit from this Warband beginning a Standard Move within 3" of these unengaged Heralds gains +2" M for that move. Does not affect charges, retreats, arrival or bonus moves.</description>
+        </rule>
+        <rule id="2099-4ba8-5d44-4d83" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="149a-d385-4a51-4966" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="94ea-78b9-1cab-4db8" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="4400-6e71-6e64-42ab" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="2b4a-ad4c-39b1-4cb4" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="d7a4-51da-b3ee-4482" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="e8ba-c283-e2ea-4786" name="Signal Heralds (maximum 1 per Warband)" targetId="4528-d1ed-a8e4-4d87" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="23cb-a2d8-3932-4df7" name="Signal Trumpet" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="4225-eaba-3f55-4796" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="a652-8a31-79a1-4f79" name="Signal Trumpet" hidden="false">
+              <description>Increase Battle Signals range to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="e421-d290-8cb7-42df" name="Rally Pennant" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="02e7-20d4-3d4f-4e82" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="ca88-ca4a-503b-443b" name="Rally Pennant" hidden="false">
+              <description>Once per Game Round, one other friendly unit from this Warband within 3" may add +1 to a Retreat Roll (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="47d9-e5a7-a33b-47e1" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="e919-be48-7e39-430d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="e446-9146-19be-4d63" name="Veterans" hidden="false">
+              <description>Add +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="1782-1c6b-c5e2-4e4f" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="e8cb-b853-c78a-44e7" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="fdd5-c32d-69e2-47a8" name="Bronze Hero (max 1 per Warband)" targetId="50e1-f466-9955-42b7" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="e2f2-e530-1e23-4a14" name="Warlord King (max 1 per Warband)" targetId="1ca6-532e-d9af-4873" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="07c6-5e67-acec-474b" name="Oracle of Elytharos" targetId="002a-844f-da0e-450c" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="5776-0703-e6f2-4f6b" name="Priest of Varkethe" targetId="d128-6580-1075-4656" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="ed0a-15d3-7db9-46ae" name="Temple Attendants (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="aec4-b774-740f-4ed6" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="309e-d39c-39e7-497d" name="Temple Attendants" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">5"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">1(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="231f-af46-461e-468c" name="Special Rules — Temple Attendants" hidden="false">
+          <description>Sacred Offerings. Once per Game Round, at the end of its controlling Player Turn, if this unit is unengaged and did not shoot, fight or support that Player Turn, restore up to D3 lost W to another unengaged friendly Infantry or Beasts unit in its Warband within 3" (not Bronze Automata).</description>
+        </rule>
+        <rule id="56fa-438d-bfe7-477b" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="d705-0063-a9a3-4590" name="Phalanx Tradition" targetId="6fa3-1e1c-29b9-4ae4" hidden="false" type="rule"/>
+        <infoLink id="9504-2e1f-51cb-4abc" name="Age of Heroes" targetId="b59c-f117-faf2-44af" hidden="false" type="rule"/>
+        <infoLink id="394e-ddf9-8d02-40f0" name="Myth and Legend" targetId="72fd-d960-3c94-4406" hidden="false" type="rule"/>
+        <infoLink id="6ae4-3133-a8e2-4d78" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="8933-8cf1-3e22-4a58" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="bd29-2628-2750-4a15" name="Temple Attendants (maximum 1 per Warband)" targetId="5543-d9b9-fbfd-4bb3" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="8859-0f40-dbe1-485a" name="Healing Oils" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="a3ec-5949-0f3f-4ddd" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="cff1-37c5-0fed-4c8f" name="Healing Oils" hidden="false">
+              <description>Increase Sacred Offerings range to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="e6e2-b01d-b67c-45ae" name="Ritual Brazier" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="9655-9f6a-367a-4e32" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="76df-41bf-6a14-4e5c" name="Ritual Brazier" hidden="false">
+              <description>During Strategy, if on-board and unengaged, commit to remain stationary and not shoot, fight or support this Player Turn, instead of Sacred Offerings. The next friendly Mage in its Warband casting within 3" this Player Turn gains one casting die; consume the effect even on failure. Attendants must remain alive, on-board and unengaged. Unused preparation expires at the end of this Player Turn.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="a8de-52f6-6b8c-461d" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="3ed1-a184-1fce-4feb" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c3c2-6aaa-1779-4552" name="Veterans" hidden="false">
+              <description>Add +1 to Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="4be9-e98c-5b2e-4fe1" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="5df6-7ed7-004d-4f2c" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="6343-d089-cbee-47e9" name="Bronze Hero (max 1 per Warband)" targetId="50e1-f466-9955-42b7" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="8252-d1f5-e857-4db5" name="Warlord King (max 1 per Warband)" targetId="1ca6-532e-d9af-4873" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="3bda-77bf-d430-48d6" name="Oracle of Elytharos" targetId="002a-844f-da0e-450c" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="7569-2a90-3015-432a" name="Priest of Varkethe" targetId="d128-6580-1075-4656" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="13"/>
+      </costs>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedRules>
+    <rule id="6fa3-1e1c-29b9-4ae4" name="Phalanx Tradition" hidden="false">
+      <description>Friendly Infantry gain D +1 ⚄ against Combat Attacks if at least one other unengaged friendly Infantry unit from the same Warband is within 3". This bonus applies once per Defence roll.</description>
+    </rule>
+    <rule id="b59c-f117-faf2-44af" name="Age of Heroes" hidden="false">
+      <description>Once per Warband per Game Round, one friendly unit containing a Character may re-roll one failed Fate roll against a Combat Attack. Accept the new result.</description>
+    </rule>
+    <rule id="72fd-d960-3c94-4406" name="Myth and Legend" hidden="false">
+      <description>Once per Warband per Game Round, when a friendly Monsters unit makes a Combat Attack with at least one eligible Infantry supporter from its own Warband, it may re-roll one CA die. Accept the new result.</description>
+    </rule>
+    <rule id="1ad5-e2e1-0eb6-4a53" name="Lore of the Bronze Sea" hidden="false">
+      <description>During Strategy, choose one known spell and declare all targets before rolling 5D6 plus modifiers. Follow Core Rulebook Chapter 10.2: a natural match of at least the required size succeeds. One attempt per Mage per Game Round, even if failed. Resolve at most one eligible friendly casting re-roll source, then enemy casting interference, before checking the final natural match. Casting Lots and Torch of the Crossroads require an unsuccessful initial roll. No die may be re-rolled twice unless expressly permitted. Measure from the host; all unit targets and sources must be on the battlefield. Eligible friendly targets may include the host. No casting-dice cap applies. Spell wounds allow Fate.</description>
+    </rule>
+    <rule id="7008-df39-e42c-429a" name="Spear of Elytharos | Double" hidden="false">
+      <description>Target. One unengaged enemy unit within 12" of the host and in LOS. Effect. Mark the target. The next eligible Shooting or Combat Attack by a friendly unit from the caster’s Warband against that target may re-roll one SA or CA die, respectively. Remove the mark after that attack or at the end of the next Game Round. Marks from Signal Arrows and Sky Scouts follow the same duration and consumption rules; their own targeting requirements apply.</description>
+    </rule>
+    <rule id="99d6-89c4-873b-4b92" name="Aegis of Bronze | Triple" hidden="false">
+      <description>Target. The host or one other friendly unit within 9" and in LOS. May target an engaged friendly unit. Effect. Target gains D +1 ⚄ against Combat and Shooting Attacks and +1 to Retreat Rolls (maximum modified result 6) until the start of the caster’s next controlling Player Turn or the end of the next Game Round, whichever comes first.</description>
+    </rule>
+    <rule id="fc7f-48b9-dcf7-4dff" name="Call of the Heroes | Quad" hidden="false">
+      <description>Target. Up to two friendly Infantry or Monsters units from the caster’s Warband within 12" and LOS, including the host. Engaged units are eligible. Effect. Each unengaged target may immediately make a bonus move of up to 3" during Strategy. Apply normal terrain and spacing restrictions; the allowance cannot be increased. A unit committed to remaining stationary, a unit that arrived this Game Round or a unit that has already made a friendly bonus move this Game Round cannot use this movement. No charge, retreat or engagement. Each target gains D +1 ⚄ against its next incoming Combat or Shooting Attack and +1 to Retreat Rolls (maximum modified result 6) until the start of the caster’s next controlling Player Turn or the end of the next Game Round, whichever comes first. The D bonus is expended after that attack. The bonus move does not replace its normal Movement Phase action.</description>
+    </rule>
+    <rule id="f6cb-ced6-4bc6-494a" name="Tempest of the Gods | Quint" hidden="false">
+      <description>Target. One unengaged enemy unit within 18" and in LOS; nominate up to two additional unengaged enemy units within 3" of that primary target, also within 18" of the host and in LOS. Effect. Each nominated unit suffers 4 direct spell wounds (Fate permitted; no D roll or Desperate Defence). Survivors cannot provide supporting attack dice and lose 1 CA die when attacking (minimum 1 if otherwise able to attack) until the start of the caster’s next controlling Player Turn or the end of the next Game Round, whichever comes first.</description>
+    </rule>
+  </sharedRules>
+</catalogue>

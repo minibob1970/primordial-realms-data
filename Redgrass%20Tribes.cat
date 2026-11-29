@@ -1,0 +1,1937 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="6e84-2e9e-6634-4d3c" name="Redgrass Tribes" revision="12" battleScribeVersion="2.03" gameSystemId="5be8-33ad-e3bf-a32e" gameSystemRevision="12" library="false" authorName="Primordial Realms" authorUrl="https://www.primordial-realms.com/" authorContact="">
+  <comment>Redgrass Tribes Core Faction V1.0 — New Recruit V0.1 revision 12. Copyright © 2026 Primordial Realms. All rights reserved.</comment>
+  <forceEntries>
+    <forceEntry id="72af-6169-20d7-47cd" name="Army" hidden="false">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="86c8-1ff1-ffa1-432d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="b0f9-2ab8-c558-4ce4" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="86c8-1ff1-ffa1-432d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="b0f9-2ab8-c558-4ce4" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="52f4-a9dd-a0ff-47cf" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="b0f9-2ab8-c558-4ce4" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="52f4-a9dd-a0ff-47cf" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="b17b-46e5-1149-5fb9" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="b0f9-2ab8-c558-4ce4" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="b17b-46e5-1149-5fb9" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="56c3-695f-317e-472d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="b0f9-2ab8-c558-4ce4" value="0">
+          <conditions>
+            <condition type="atLeast" value="1" field="forces" scope="roster" childId="56c3-695f-317e-472d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="b0f9-2ab8-c558-4ce4" type="max" field="forces" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <forceEntries>
+        <forceEntry id="2f26-3f2a-6b65-480c" name="Warband" hidden="false">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="86c8-1ff1-ffa1-432d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="bcde-2be2-f4ee-520d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="52f4-a9dd-a0ff-47cf" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="b17b-46e5-1149-5fb9" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="forces" scope="roster" childId="56c3-695f-317e-472d" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <categoryLinks>
+            <categoryLink id="d3a2-adfa-921d-4504" name="Core" targetId="5622-57f0-3ce3-ad02" primary="false" hidden="false">
+              <constraints>
+                <constraint id="a965-86a8-773e-4f11" type="min" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+                <constraint id="db29-dd95-d586-4dc1" type="max" field="selections" scope="force" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <modifiers>
+                <modifier field="db29-dd95-d586-4dc1" type="decrement" value="1">
+                  <repeats>
+                    <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="855a-aa7e-1553-570e" repeats="1" roundUp="false"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+            </categoryLink>
+            <categoryLink id="8305-9d6f-9061-4ebd" name="Characters" targetId="c6fd-db07-ec5e-e50f" primary="false" hidden="false">
+              <constraints>
+                <constraint id="d0b6-b472-6c59-4603" type="max" field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="58f0-97aa-dc73-4fcd" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" primary="false" hidden="false">
+              <constraints>
+                <constraint id="e82c-4000-81e1-4dc2" type="max" field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <modifiers>
+                <modifier field="e82c-4000-81e1-4dc2" type="decrement" value="1">
+                  <repeats>
+                    <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="a3cd-6491-09de-4149" repeats="1" roundUp="false"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+            </categoryLink>
+            <categoryLink id="d398-71a9-1edf-4661" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" primary="false" hidden="true"/>
+            <categoryLink id="533f-6fa2-e1e4-4989" name="Extra Monster / Chariot slot (two-slot units)" targetId="a3cd-6491-09de-4149" hidden="true" primary="false"/>
+            <categoryLink id="dc2c-64b0-55cc-4fe1" name="Grassfire Trackers (maximum 1 per Warband)" targetId="3f71-d16d-6f56-4ce2" hidden="true" primary="false">
+              <constraints>
+                <constraint id="701b-1d63-85a6-4ee4" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="aebe-f37e-4b1b-438e" name="Great Vulture Flock (maximum 1 per Warband)" targetId="8823-7ac3-d8fb-42c2" hidden="true" primary="false">
+              <constraints>
+                <constraint id="4123-f6be-b314-4d54" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="5c5f-ea4a-85c1-4a5e" name="Embermane Lion (maximum 1 per Warband)" targetId="540a-f096-d30b-4294" hidden="true" primary="false">
+              <constraints>
+                <constraint id="f49f-f4f2-b7db-40f7" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="7c08-5d62-53aa-4ea3" name="Water Bearers (maximum 1 per Warband)" targetId="a2d4-0429-8200-489e" hidden="true" primary="false">
+              <constraints>
+                <constraint id="f54c-e1c9-7656-4e1f" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="0105-97bf-4250-4fe4" name="Drumkeepers (maximum 1 per Warband)" targetId="7b3c-530d-e320-41c6" hidden="true" primary="false">
+              <constraints>
+                <constraint id="e60c-1a77-6d0d-464a" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+            </categoryLink>
+            <categoryLink id="bb7a-04b5-bb3c-4d5d" name="Redgrass Spear Warriors prerequisite counter" targetId="6ce0-d6f2-4ea3-4237" hidden="true" primary="false"/>
+            <categoryLink id="ef76-7483-c886-4e3a" name="Ivory Herd Guides prerequisite counter" targetId="be7f-ae2d-57f2-43d1" hidden="true" primary="false"/>
+            <categoryLink id="bdf9-0695-2b82-48cc" name="Longhorn Herd prerequisite counter" targetId="b291-cd0f-ce02-4f84" hidden="true" primary="false"/>
+            <categoryLink id="2549-134b-89fe-4c97" name="Savannah Lion Pride prerequisite counter" targetId="efed-4663-5ff3-41fd" hidden="true" primary="false"/>
+          </categoryLinks>
+        </forceEntry>
+      </forceEntries>
+    </forceEntry>
+  </forceEntries>
+  <entryLinks>
+    <entryLink id="9d3f-dbd1-bc14-4d02" name="Redgrass Spear Warriors" targetId="9a01-0e34-b432-4ddc" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="c924-4a6c-d443-4ea8" name="Hide Shield Bearers" targetId="d2ff-8f73-a27f-4d9a" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="6d4b-07ae-8862-43dd" name="Grassland Bowmen" targetId="ad81-5b3c-4d4a-426f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="17ed-af4a-501d-44af" name="Running Javelins" targetId="e8ff-5cc0-b959-46f3" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="9dd8-293e-fec4-43f6" name="Red Earth Slingers" targetId="32e3-7c9a-c72f-49ac" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="e3fd-6059-cf17-45f0" name="Grassfire Trackers (max 1 per Warband)" targetId="97e4-82c0-3e2e-490b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="a0e2-797d-ed9c-44a1" name="Lion Mantle Warriors (one per 2 Redgrass Spear Warriors in same Warband)" targetId="1376-6e64-2fc5-4907" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="5f19-dd79-6ead-4628" name="Ivory Herd Guides" targetId="513c-92f8-d17a-4bd4" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="714e-5470-7763-4142" name="Savannah Lion Pride" targetId="350d-2384-af1a-495e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="0fc2-2363-7bac-4a9f" name="Spotted Hyena Pack" targetId="9074-7d16-921f-4f27" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="5ab2-f636-0139-4ad7" name="Longhorn Herd" targetId="2456-db80-638d-4e0f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="7591-0821-25d3-44ec" name="Great Vulture Flock (max 1 per Warband)" targetId="2f83-2e60-ccd9-4b21" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="aa95-311f-81fc-4da9" name="War Elephant (one per Ivory Herd Guides in same Warband)" targetId="1079-a1f1-e96b-48a3" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="ad18-b8c2-d50b-43de" name="Great Horned Rhinoceros" targetId="ed9d-1842-ecce-4025" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="8b6e-f842-5fa3-4cf8" name="Thunderhorn Bull (one per Longhorn Herd in same Warband)" targetId="ffd3-31e0-f84b-420b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="12cc-84a4-2e35-496c" name="Embermane Lion (requires 1 Savannah Lion Pride in same Warband; max 1)" targetId="f42c-4e48-3b60-4b1e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="98c6-c209-2a9d-4bd5" name="Water Bearers (max 1 per Warband)" targetId="4111-1816-7f73-4bab" hidden="false" collective="false" type="selectionEntry" import="true"/>
+    <entryLink id="aa6d-a123-5c26-4b74" name="Drumkeepers (max 1 per Warband)" targetId="efc7-e5f7-07e1-4aab" hidden="false" collective="false" type="selectionEntry" import="true"/>
+  </entryLinks>
+  <sharedSelectionEntries>
+    <selectionEntry id="4cab-0849-c400-423f" name="Plains Chieftain" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="2e1b-f5dc-bf64-40b6" name="Plains Chieftain" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+1</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+1</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry or non-flying Beasts</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="a317-55a7-c272-48b9" name="Special Rules — Plains Chieftain" hidden="false">
+          <description>Host — Oath of the Clans. The host may re-roll one failed Fate roll per Combat Attack when defending wholly in Open Terrain. Warband — Rallying Cry. Once per Warband per Game Round, another friendly Infantry or Beasts unit from the host’s Warband that is within 6" of the host when making its Retreat Roll may re-roll the result. Accept the new result.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="3915-42a3-728f-41c9" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="821e-9540-88c6-4dbd" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="d288-1b71-815d-432f" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="7950-6dcd-9d08-426b" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="988b-ae3f-75c2-4832" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="9091-895e-bc4f-49f8" name="Lion-hide Mantle" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="c12d-a1a4-173a-4914" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="fb60-a30c-fef9-4b43" name="Lion-hide Mantle" hidden="false">
+              <description>The host gains D +1 ⚄ against Combat Attacks by Beasts.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="875c-12f7-fbca-40cd" name="Ivory Baton" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="ab6f-6675-15c4-47fa" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="c0e1-438f-2014-4e6b" name="Ivory Baton" hidden="false">
+              <description>Once per game, another friendly Infantry unit from the host’s Warband within 6" when making its Retreat Roll may add +1 to the result (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="1f77-360d-89c3-4a2f" name="Clan Standard" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="4d81-bd30-e54c-44f0" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="ffa0-8f65-ee0c-4ad0" name="Clan Standard" hidden="false">
+              <description>Once per Warband per Game Round, the host or another friendly Infantry unit from its Warband within 3" of the host when making its Retreat Roll may add +1 to the result (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="6e1c-29db-8a1d-470b" name="Ancestral Witch Doctor" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="b2a9-e143-9baa-436d" name="Ancestral Witch Doctor" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+0</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+0</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="62ad-4160-9f89-4b7c" name="Special Rules — Ancestral Witch Doctor" hidden="false">
+          <description>Host — Mage. Knows all four spells of the Lore of the Ancestors. Host — Voices on the Wind. When casting, add one casting die if the host is wholly in Open Terrain and one additional casting die if at least two other on-board friendly units from its Warband are within 6". These bonuses may combine. Warband — Ancestral Guidance. Once per Warband per Game Round, after this Mage successfully casts, choose one other friendly Infantry or Beasts unit from its Warband within 6" of the host. It may re-roll one failed Fate roll before the end of the next Game Round.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="f20e-33f2-d41c-4447" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="7d85-5053-fd33-41da" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="a179-6cde-da2e-499b" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="0f4a-c92e-fc96-4c4d" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+        <infoLink id="94c9-201a-3106-45fd" name="Lore of the Ancestors" targetId="57e0-f10f-4780-47e3" hidden="false" type="rule"/>
+        <infoLink id="14cf-8d84-0f01-43b3" name="Stride of the First Hunter | Double" targetId="f01f-83aa-2d46-484d" hidden="false" type="rule"/>
+        <infoLink id="8e0b-42c6-cdf8-4151" name="Shield of the Departed | Triple" targetId="3b30-e2dd-9245-443d" hidden="false" type="rule"/>
+        <infoLink id="9b0a-816b-85cf-4703" name="The Hunters Close In | Quad" targetId="90da-90d8-551e-46c1" hidden="false" type="rule"/>
+        <infoLink id="6a80-7746-6581-4704" name="Wrath of the Ancestors | Quint" targetId="4ca4-ee98-27dc-4d55" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="beee-707f-84be-4a9a" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="4f60-ed69-8f44-4513" name="Carved Ancestor Staff" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="1194-ad00-0391-40e2" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="1645-77d9-7313-4a6e" name="Carved Ancestor Staff" hidden="false">
+              <description>Add one casting die to each casting attempt.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="31b8-e2cd-81d4-4a4e" name="Bone Divining Tokens" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="a282-73ce-91a2-4889" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="babd-3a57-043a-482a" name="Bone Divining Tokens" hidden="false">
+              <description>Once per game, after an unsuccessful initial casting roll, re-roll up to two distinct casting dice simultaneously; accept the new results.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="0066-c717-2e0a-4e8e" name="Spirit Mask" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="9a21-63ff-e0fe-4bb1" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="545e-5e9a-89ae-438a" name="Spirit Mask" hidden="false">
+              <description>Once per game, before rolling, add one casting die if the host is within 3" of a scenario objective.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="29"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="9779-6a06-0f14-4d61" name="Hunt Captain" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="3259-1100-082a-4303" name="Hunt Captain" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+1</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+1</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+0</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Infantry or Beasts with an existing SA range and without Fly</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="129c-a76e-60ee-40bd" name="Special Rules — Hunt Captain" hidden="false">
+          <description>Host — Keen Eye. Increase the host’s existing SA range by 4". Warband — Mark the Quarry. Once per Warband per Game Round, before the host makes a legal Shooting Attack, nominate its target and one other friendly Infantry or Beasts unit with usable SA from its Warband within 6" of the host. The recipient may re-roll one SA die in a subsequent legal Shooting Attack against that target during the same Player Turn.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="f9d2-a3cc-782a-4a2a" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="2e44-b941-c52f-48c2" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="467e-fa63-3ac5-4171" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="f484-a6c7-8830-4cdd" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="e6d3-5d84-872f-4ab9" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="196c-2eed-affe-4ec4" name="Bronze Hunting Spear" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="56c4-98c3-c5c7-467a" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="7b36-5017-3d70-449e" name="Bronze Hunting Spear" hidden="false">
+              <description>Host gains CA (⚄ +1) against Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="50bb-0dec-a369-42de" name="Feathered Arrows" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="180f-38f7-bd99-4aca" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="b005-30cf-bc87-4faf" name="Feathered Arrows" hidden="false">
+              <description>Host gains SA (⚄ +1) against Beasts.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="dac0-6e74-7732-4067" name="Signal Feathers" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="c524-a59b-1391-45d2" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="a190-e01c-50ff-47c1" name="Signal Feathers" hidden="false">
+              <description>Increase Mark the Quarry recipient range to 9".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="23"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d74d-f22c-9e09-408e" name="Herdmaster" hidden="false" collective="false" type="upgrade" import="true">
+      <profiles>
+        <profile id="3764-8abe-6b32-420f" name="Herdmaster" typeId="2f16-54a0-e7c2-22e1" typeName="Character" hidden="false">
+          <characteristics>
+            <characteristic name="CA" typeId="11cc-68bd-fc8c-8b67">+1</characteristic>
+            <characteristic name="SA" typeId="e143-d3be-faf2-28f1">+0</characteristic>
+            <characteristic name="D" typeId="8731-697f-09dc-9490">+1</characteristic>
+            <characteristic name="W" typeId="6655-b515-12f1-8744">+4</characteristic>
+            <characteristic name="May join" typeId="f1f8-9dbe-68fa-3003">Beasts without Fly or Monsters</characteristic>
+            <characteristic name="Slots" typeId="2ebb-4d43-f0d4-5cac">1 Character slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="072c-f1e8-4f59-45f4" name="Special Rules — Herdmaster" hidden="false">
+          <description>Host — Steady the Herd. Once per Game Round, the host may re-roll its charge distance die before moving. Accept the new result. Warband — Herding Signals. Once per Warband per Game Round, another unengaged friendly Beasts or Monsters unit from its Warband beginning a Standard Move within 6" of the host gains +2" M for that move only.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="98f2-1492-b04a-430c" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="de99-d171-3d83-4498" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="7459-2f8d-5f8d-4964" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="e3e2-2acf-ebc7-41d9" name="Character attachments" targetId="0ecb-8143-da99-0c6b" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="23df-0f7e-55a7-4159" name="Characters" targetId="c6fd-db07-ec5e-e50f" hidden="false" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="c95e-f4fa-9b41-4253" name="Ivory Whistle" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="e47a-ca07-1573-4005" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="bd1c-80e3-cf83-45b5" name="Ivory Whistle" hidden="false">
+              <description>Increase the range of Herding Signals to 9".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="b74a-2cee-c687-4cbb" name="Braided Hide Harness" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="e2b4-b601-42f3-4ae0" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="3ae0-5dc3-a938-4e20" name="Braided Hide Harness" hidden="false">
+              <description>Host gains D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="af9d-3747-b9d4-4467" name="Calming Rattle" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="d9fd-c5f2-7e96-4607" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="e93b-04b4-5dfd-4422" name="Calming Rattle" hidden="false">
+              <description>Once per game, another friendly Beasts or Monsters unit from the Warband within 6" may re-roll its Retreat Roll.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="26"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="9a01-0e34-b432-4ddc" name="Redgrass Spear Warriors" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="f4ff-87ae-c31d-43f4" name="Redgrass Spear Warriors" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">1 / 6"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="3c4f-7c06-8017-4167" name="Special Rules — Redgrass Spear Warriors" hidden="false">
+          <description>Hunting Spears. CA +1 ⚄ when attacking Monsters with at least one eligible Infantry supporter from the same Warband. Once per game, if this unit is within 3" of a scenario objective when making its Retreat Roll, it may re-roll that result.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="3c37-f0d6-5dfc-421d" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="85fb-a572-b0be-446b" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="756d-2339-3361-4249" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="71a9-2c67-38ff-4ce6" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="9ca4-878b-b240-467a" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="91e4-b1bd-9429-499e" name="Redgrass Spear Warriors prerequisite counter" targetId="6ce0-d6f2-4ea3-4237" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="b39f-cda4-9f18-422c" name="Bronze Spearheads" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="d39e-64e0-f2c1-4940" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="5c7b-2977-4b90-4668" name="Bronze Spearheads" hidden="false">
+              <description>CA (⚄ +1) against Beasts.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="bbc1-9634-2eb9-450b" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="5db0-13cc-71a6-4009" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="02af-03ef-ef18-4d73" name="Veterans" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="7257-af46-ebd9-4ecf" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="ae89-413f-8fe5-4760" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="046e-068f-8d69-4635" name="Plains Chieftain" targetId="4cab-0849-c400-423f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="050c-af77-1026-4346" name="Ancestral Witch Doctor" targetId="6e1c-29db-8a1d-470b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="5c1a-c72a-b67a-4bae" name="Hunt Captain" targetId="9779-6a06-0f14-4d61" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="10"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d2ff-8f73-a27f-4d9a" name="Hide Shield Bearers" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="1e96-30d3-a658-4273" name="Hide Shield Bearers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="2bad-afc5-9bb4-480f" name="Special Rules — Hide Shield Bearers" hidden="false">
+          <description>Overlapping Hides. Other friendly Infantry from the same Warband within 3" gain D +1 ⚄ against Shooting Attacks while these Shield Bearers are unengaged. Multiple Shield Bearers do not stack; they cannot protect themselves.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="f4b2-7e39-070b-499f" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="9ba6-ca98-e02d-4114" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="5c82-cb90-f30f-46d1" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="13b2-7279-5836-4dba" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="2bf6-dc9c-c618-4278" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="4068-3723-531a-42ed" name="Layered Hide Shields" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="772e-1c8a-47cd-47a6" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="ccc3-98e0-db07-4dd0" name="Layered Hide Shields" hidden="false">
+              <description>D +1 ⚄ against Combat Attacks by Infantry.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="0926-bd99-c6c7-460c" name="Shield Standard" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="8ef5-08fe-0cb8-46c5" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="6a52-1791-cf15-47a4" name="Shield Standard" hidden="false">
+              <description>Once per game, another friendly Infantry unit from the Warband within 3" when making its Retreat Roll may add +1 to the result (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="8ba0-ce5d-7b04-456b" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="c913-735f-2ef0-4ce0" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="43f2-910d-c5e8-43ba" name="Plains Chieftain" targetId="4cab-0849-c400-423f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="0a7b-cda4-468d-4b50" name="Ancestral Witch Doctor" targetId="6e1c-29db-8a1d-470b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="ad81-5b3c-4d4a-426f" name="Grassland Bowmen" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="9ac2-6e36-6777-4d56" name="Grassland Bowmen" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">3(2) / 18"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="01f6-2a0c-a1e0-46b8" name="Special Rules — Grassland Bowmen" hidden="false">
+          <description>Hunting Volley. If this unit began its Player Turn on the battlefield and remained stationary up to the shot, including during any bonus movement, it may re-roll one SA die against Beasts. If that attack causes lost W, nominate another friendly unit from its Warband; it may re-roll one SA die in a subsequent legal Shooting Attack against that target this Player Turn. The nomination is limited to once per Warband per Game Round.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="f7c2-77a9-7111-4302" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="370e-2770-77f0-45a0" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="1707-315f-12b8-4b1c" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="6e42-2946-dec6-460c" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="76cf-a44c-df28-45ee" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="7cf7-e05a-03a9-4a22" name="Bronze-tipped Arrows" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="0e1a-4901-56db-4d76" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="72bd-0e73-391a-4a76" name="Bronze-tipped Arrows" hidden="false">
+              <description>SA +1 ⚄ when shooting.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="086d-16eb-dcc2-4a11" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="b2fa-7f09-423d-45d7" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="88ee-5995-fed2-4517" name="Veterans" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="4830-860e-0365-4c81" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="c04d-f57e-3538-48e2" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="9bba-1f8b-dbbd-420e" name="Plains Chieftain" targetId="4cab-0849-c400-423f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="3b01-284e-d35f-461d" name="Ancestral Witch Doctor" targetId="6e1c-29db-8a1d-470b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="ff42-85c8-a0dd-4cdb" name="Hunt Captain" targetId="9779-6a06-0f14-4d61" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e8ff-5cc0-b959-46f3" name="Running Javelins" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="936f-a6bb-1896-481f" name="Running Javelins" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1) / 8"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="cb52-d2ed-723c-4a2c" name="Special Rules — Running Javelins" hidden="false">
+          <description>Cast on the Run. After making a Standard Move of at least 4", gain SA +1 ⚄ on this unit’s Shooting Attack that Player Turn. After shooting, if unengaged and it did not charge or retreat, it may immediately make a bonus move of up to 1". Apply normal terrain and spacing restrictions; no charge, retreat or engagement. This bonus move is not permitted if the unit has already made a friendly bonus move this Game Round, arrived this Game Round or is committed to remaining stationary. This does not permit another attack or supporting action.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="7c72-ea67-42e5-4b79" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="bfd9-a8ca-a214-466f" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="6c36-4bfa-fa34-4b71" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="9a89-33af-3bd0-4716" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="31e7-3fb6-dd14-45d5" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="8cb5-6faf-5ea6-4983" name="Barbed Javelins" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="fb94-3221-68a0-4776" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="369d-4748-0c67-477f" name="Barbed Javelins" hidden="false">
+              <description>SA (⚄ +1) against Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6d03-fc1c-50dc-4100" name="Hunting Nets" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="80e6-dd30-ce6c-4844" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="98a8-f128-1478-409e" name="Hunting Nets" hidden="false">
+              <description>Once per game, after causing lost W with a Shooting Attack, reduce the target’s next Standard Move allowance by 2". Expires after that move or at the end of the next Game Round, whichever comes first.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="042a-5263-cc3c-4518" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="687f-b336-3ebb-42d2" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="47fe-4a94-63ea-4fbd" name="Plains Chieftain" targetId="4cab-0849-c400-423f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="4e6a-06d3-8e28-49d8" name="Ancestral Witch Doctor" targetId="6e1c-29db-8a1d-470b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="e3ae-f250-20b9-45ad" name="Hunt Captain" targetId="9779-6a06-0f14-4d61" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="13"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="32e3-7c9a-c72f-49ac" name="Red Earth Slingers" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="f194-51ef-c1af-4cfd" name="Red Earth Slingers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">2(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1) / 16"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="4172-12a6-15f9-4b73" name="Special Rules — Red Earth Slingers" hidden="false">
+          <description>Stones from the Plain. If a Shooting Attack causes at least 1 lost W, the target loses one SA die on its next Shooting Attack (minimum one if able to shoot). Expires after that attack or at the end of the next Game Round, whichever comes first.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="97ca-ab8a-7c4b-4654" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="a9aa-b91a-5932-4f72" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="ab33-a9a2-2642-4d54" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="1203-dd19-bad1-47a6" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="c15c-7285-ad8f-42fd" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="c149-71fe-498b-480e" name="Baked Clay Shot" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="fe75-3b1c-cbb4-4539" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="15d7-9e63-4be2-44eb" name="Baked Clay Shot" hidden="false">
+              <description>Increase SA range by 4".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="2fd1-d22d-cfa7-4caf" name="Dust Shot" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="5bfb-4a25-734d-40d8" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="cc48-adc6-7222-4e65" name="Dust Shot" hidden="false">
+              <description>Once per game, apply the Stones from the Plain suppression even if a legal Shooting Attack causes no lost W.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="12af-6700-2983-465f" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="1e4a-f2eb-58ee-434b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="887c-e125-170e-4bf9" name="Plains Chieftain" targetId="4cab-0849-c400-423f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="6090-87ff-f281-4368" name="Ancestral Witch Doctor" targetId="6e1c-29db-8a1d-470b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="51d8-7a1d-27c4-45cc" name="Hunt Captain" targetId="9779-6a06-0f14-4d61" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="10"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="97e4-82c0-3e2e-490b" name="Grassfire Trackers (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="d199-6507-025f-4f40" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="0303-f3ac-40dc-404a" name="Grassfire Trackers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1) / 8"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="4d72-f331-b6b7-4d1e" name="Special Rules — Grassfire Trackers" hidden="false">
+          <description>Ambushers. Follow Core Rulebook Chapter 9. Ordinary Ambush arrival is permitted from Game Round 2 onwards without a roll. Hidden in the Grass. After arriving from Ambush, gain D +1 ⚄ against Shooting Attacks until the start of this unit’s next controlling Player Turn. From the following Game Round, once per Game Round, another friendly Infantry or Beasts unit beginning a Standard Move within 3" of these unengaged Trackers may ignore up to 1" of terrain movement penalties for that move. Impassable Terrain remains prohibited.</description>
+        </rule>
+        <rule id="5d1f-d12f-36f8-4a67" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="1d4d-6b1d-edd7-4279" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="82e4-587f-8718-4a83" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="3f74-3e91-e92e-4984" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="bd72-6029-9f7f-46d5" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="52ba-0453-e59d-4793" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="c423-c969-2a40-45c9" name="Grassfire Trackers (maximum 1 per Warband)" targetId="3f71-d16d-6f56-4ce2" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="22ae-f5c6-aa62-429a" name="Obsidian Hunting Blades" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="4e76-828d-8421-45aa" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="6c10-df4a-72f8-4224" name="Obsidian Hunting Blades" hidden="false">
+              <description>CA (⚄ +1) against Infantry.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="5857-35b8-4a85-4c71" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="8112-bef3-9705-46e2" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="6ad9-a355-55e0-4016" name="Plains Chieftain" targetId="4cab-0849-c400-423f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="fa36-f84c-76b0-4271" name="Ancestral Witch Doctor" targetId="6e1c-29db-8a1d-470b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="6de9-547f-2b15-4ef5" name="Hunt Captain" targetId="9779-6a06-0f14-4d61" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="15"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="1376-6e64-2fc5-4907" name="Lion Mantle Warriors (one per 2 Redgrass Spear Warriors in same Warband)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="increment" field="ff59-8927-fc30-4f5a" value="1">
+          <repeats>
+            <repeat repeats="1" roundUp="false" field="selections" scope="force" childId="6ce0-d6f2-4ea3-4237" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="ff59-8927-fc30-4f5a" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="199f-d263-09af-40d7" name="Lion Mantle Warriors" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(3)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">12</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="20bf-2953-571f-4ea3" name="Special Rules — Lion Mantle Warriors" hidden="false">
+          <description>Trial of the Lion. When attacking an enemy within 3" of a scenario objective, re-roll one CA die. This does not alter objective eligibility. Fearless Hunters. Once per game, this unit may re-roll its Retreat Table result.</description>
+        </rule>
+        <rule id="296a-e1b9-c0d6-4065" name="Recruitment prerequisite" hidden="false">
+          <description>One per two Redgrass Spear Warriors units in the same Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="2459-b08c-736a-4e4c" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="adba-c525-cbb1-496c" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="9170-d5a5-e9c5-45b0" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="376a-df8b-30f6-4793" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="f5ef-22b1-e472-44d0" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="fb47-d55c-13f6-41cc" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="8907-c67d-455c-41ba" name="Bronze Claw Blades" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="7da8-8d9a-a046-4069" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="d6db-d4fe-6e80-4b5e" name="Bronze Claw Blades" hidden="false">
+              <description>CA +1 ⚄ against Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="a894-0b7e-bf63-4232" name="Lion-hide Armour" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="e25a-b7ed-a17f-4b67" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="25fc-a249-56b5-4647" name="Lion-hide Armour" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="d745-5d2e-6ec8-4fdc" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="841d-9622-87c8-4f3f" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="096c-776c-24c2-4709" name="Veterans" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="5aa1-9e64-b4b9-4f86" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="a187-17cd-79b1-4257" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="e11d-939e-333b-45b5" name="Plains Chieftain" targetId="4cab-0849-c400-423f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="ec19-b3ba-fa58-4225" name="Ancestral Witch Doctor" targetId="6e1c-29db-8a1d-470b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="22"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="513c-92f8-d17a-4bd4" name="Ivory Herd Guides" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="dda3-4473-268f-47a0" name="Ivory Herd Guides" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">2(1) / 6"</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="d7d9-c838-908a-4220" name="Special Rules — Ivory Herd Guides" hidden="false">
+          <description>Guide the Giants. When eligible to support a friendly Monster from its own Warband, contribute two extra CA dice in total instead of one. This uses one of the attacker’s two support positions and this unit’s one support action for the Player Turn. Calming Calls. Once per Warband per Game Round, a friendly War Elephant, Great Horned Rhinoceros or Thunderhorn Bull from its Warband within 3" of these Guides when making its Retreat Roll may re-roll the result. If the Migration Warhost is used, this also applies to Skyneck Colossus.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="c9ed-a9f6-ed1b-4dcf" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="a6f5-03eb-13fc-4a00" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="d64c-7c0e-9f9f-44b0" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="0e2d-08d9-3bf4-4490" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="2ff4-cf0f-d9b1-4439" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="f533-374a-bfe3-44bb" name="Ivory Herd Guides prerequisite counter" targetId="be7f-ae2d-57f2-43d1" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="fb5f-f079-ad2e-4133" name="Ivory-tipped Goads" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="787a-9995-26b6-4d78" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="68c4-e4f2-beed-4900" name="Ivory-tipped Goads" hidden="false">
+              <description>CA (⚄ +1) against Chariots.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="bc82-8c70-9052-46a5" name="Long-range Calls" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="b7ca-2ff7-92db-4f6f" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="5f0f-7848-5637-4fd7" name="Long-range Calls" hidden="false">
+              <description>Increase Calming Calls range to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="5530-07f7-8f18-49e9" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="2193-5a13-07e7-4132" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="a05a-0000-bdc1-4ead" name="Plains Chieftain" targetId="4cab-0849-c400-423f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="cc73-6173-eb0c-4fe8" name="Ancestral Witch Doctor" targetId="6e1c-29db-8a1d-470b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="b404-5991-7c82-4f68" name="Hunt Captain" targetId="9779-6a06-0f14-4d61" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="15"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="350d-2384-af1a-495e" name="Savannah Lion Pride" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="e23a-0bbe-3805-49c0" name="Savannah Lion Pride" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">9"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="c7cb-b9ed-92a7-4a2d" name="Special Rules — Savannah Lion Pride" hidden="false">
+          <description>Pride Hunt. When attacking Infantry with an eligible friendly Beasts supporter from its Warband, gain CA +1 ⚄. If the attack causes lost W, the target cannot re-roll its next Retreat Roll before the end of the next Game Round.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="b9a9-4fff-dbf2-4f5e" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="3d2d-8ff8-1487-4c58" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="6b5d-ef6b-548d-498a" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="610b-101c-cf1a-4db6" name="Beasts" targetId="78d7-d35c-ec24-2041" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="8db4-604f-2c6e-4c53" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="ebff-354a-f35c-46e9" name="Savannah Lion Pride prerequisite counter" targetId="efed-4663-5ff3-41fd" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="e0e5-46c6-6ed5-4493" name="Bronze Fang Caps" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="0872-81df-edf3-4295" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="1949-325c-4c0a-4dac" name="Bronze Fang Caps" hidden="false">
+              <description>CA (⚄ +1) against Beasts.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="48e4-bb77-f311-4312" name="Pride Leader" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="5e7f-e42a-69cc-4d58" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="06ac-ef62-0c8e-4fc9" name="Pride Leader" hidden="false">
+              <description>Once per game, re-roll this unit’s Retreat Roll.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="c71c-7bcd-c89b-4c74" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="fd97-574d-e649-44a1" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="2711-6a74-20d6-4898" name="Plains Chieftain" targetId="4cab-0849-c400-423f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="a8d0-7121-b9e6-45a4" name="Herdmaster" targetId="d74d-f22c-9e09-408e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="17"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="9074-7d16-921f-4f27" name="Spotted Hyena Pack" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="ddda-5664-8892-4199" name="Spotted Hyena Pack" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">9"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="e1e2-a64c-fe37-48f7" name="Special Rules — Spotted Hyena Pack" hidden="false">
+          <description>Scavengers’ Courage. When attacking enemies at or below half maximum W, gain CA +1 ⚄. Once per Warband per Game Round, a target that loses W to this unit’s Combat Attack cannot recover W until the end of the target’s next controlling Player Turn.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="ce87-2d4b-000a-4e38" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="d48a-eb2e-cb6b-4983" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="2944-0079-17ca-4ad8" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="d98e-3992-1c63-4818" name="Beasts" targetId="78d7-d35c-ec24-2041" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="57ae-cd69-82d4-4e00" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="7037-0463-fa0c-4bc3" name="Studded Hide Collars" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="c6e3-71a8-dd54-48c0" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="6a96-94df-11ca-4cc2" name="Studded Hide Collars" hidden="false">
+              <description>D +1 ⚄ against Combat Attacks by Beasts.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="28f4-7a27-fd94-4a57" name="Scent Trackers" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="5baf-b84f-98ae-4b44" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="bcac-0abe-1bf3-497a" name="Scent Trackers" hidden="false">
+              <description>While this unit is unengaged, other friendly Infantry from its Warband within 3" gain D +1 ⚄ against attacks by enemies that arrived from Ambush in the same Player Turn. A supporting unit is not a separate attacker.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="8c21-4644-c7d5-4d2a" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="4e05-5fb9-8383-463f" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="9f26-01c7-2cb8-4148" name="Plains Chieftain" targetId="4cab-0849-c400-423f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="1269-24af-245b-4cd1" name="Herdmaster" targetId="d74d-f22c-9e09-408e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="14"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="2456-db80-638d-4e0f" name="Longhorn Herd" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="532c-9b33-5139-4c1d" name="Longhorn Herd" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">3(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">3</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">12</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="784e-e985-a86f-496e" name="Special Rules — Longhorn Herd" hidden="false">
+          <description>Stampeding Hooves. CA +1 ⚄ when attacking Infantry this unit successfully charged in the same Player Turn. While unengaged, once per Game Round, this unit may grant another friendly Infantry unit beginning a Standard Move within 3" +1" M for that move, provided the entire path, including the start, remains wholly in Open Terrain.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="4e30-c88b-87f1-4733" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="2330-1f74-7857-496b" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="57c9-5f64-fd65-49d8" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="0be0-878c-68c7-47d5" name="Beasts" targetId="78d7-d35c-ec24-2041" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="03cb-70de-08b9-4475" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="4683-6291-9bb6-490e" name="Longhorn Herd prerequisite counter" targetId="b291-cd0f-ce02-4f84" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="31bc-a5be-1829-43ba" name="Bronze Horn Guards" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="89a6-2a13-dd40-48ef" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="74cf-c3cf-5239-4c9d" name="Bronze Horn Guards" hidden="false">
+              <description>D +1 ⚄ against Combat Attacks by Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="753c-f620-80b6-4456" name="Herd Bell" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="694a-681c-6746-4f6d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="acb8-8c2c-9598-4092" name="Herd Bell" hidden="false">
+              <description>Increase Stampeding Hooves movement assistance range to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="3f72-e406-7d67-435d" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="41d9-22ad-1985-4062" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="5111-7904-6685-4c47" name="Plains Chieftain" targetId="4cab-0849-c400-423f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="f356-01c6-8455-4a54" name="Herdmaster" targetId="d74d-f22c-9e09-408e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="15"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="2f83-2e60-ccd9-4b21" name="Great Vulture Flock (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="4efd-0dbf-6b61-44f4" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="f295-662c-bb7a-458d" name="Great Vulture Flock" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">9"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">4(2)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Beasts</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">2 Core slots</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="a4d8-33bc-fbb8-45f9" name="Special Rules — Great Vulture Flock" hidden="false">
+          <description>Fly. Follow Core Rulebook Chapter 9 for off-board flight, a 4+ landing roll from Game Round 2, normal or direct combat landing, and taking off. This unit cannot make a Retreat Move. Carrion Descent. CA +1 ⚄ when attacking an enemy at or below half maximum W that this unit landed directly into combat with during the same Player Turn. Watch the Weak. Once per Game Round, at the end of this unit’s controlling Movement Phase, if this unit is on the battlefield, is unengaged and did not arrive this Game Round, nominate one visible enemy within 9" at or below half maximum W. The next legal friendly Combat or Shooting Attack from its Warband against that enemy this Player Turn may re-roll one CA or SA die.</description>
+        </rule>
+        <rule id="06f3-4b0e-dfe1-4f2d" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="0e91-d5b7-fd6e-4b01" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="6bc6-6e36-be51-4386" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="bbff-465d-0fbc-482c" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="012a-9fdd-af8a-4bef" name="Beasts" targetId="78d7-d35c-ec24-2041" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="b461-4d9c-a4a2-462a" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="c1a0-1ec7-9c14-4dc5" name="Extra Core slot (two-slot units)" targetId="855a-aa7e-1553-570e" hidden="true" primary="false"/>
+        <categoryLink id="09f9-9749-854d-4dae" name="Great Vulture Flock (maximum 1 per Warband)" targetId="8823-7ac3-d8fb-42c2" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="a772-90ef-d8d2-45e8" name="Ancestor-feather Charm" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="2c5f-a72c-ff62-4110" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="fe28-b094-cc89-4abd" name="Ancestor-feather Charm" hidden="false">
+              <description>Once per game, re-roll a failed landing die (natural 1–3); accept the new result. This does not override legal placement requirements.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="d3c3-cce6-3c14-4b0a" name="Keen Eyes" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="6ed9-2ff2-ae9e-4f92" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="7a0e-8f91-5836-4edf" name="Keen Eyes" hidden="false">
+              <description>Increase Watch the Weak range to 12".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="18"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="1079-a1f1-e96b-48a3" name="War Elephant (one per Ivory Herd Guides in same Warband)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="increment" field="2166-e719-f783-4ec5" value="1">
+          <repeats>
+            <repeat repeats="1" roundUp="false" field="selections" scope="force" childId="be7f-ae2d-57f2-43d1" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="2166-e719-f783-4ec5" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="c055-680e-2f30-4c4c" name="War Elephant" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">7"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">7(5)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">5</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">28</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster/Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="72b0-8383-aa58-4fad" name="Special Rules — War Elephant" hidden="false">
+          <description>Sweeping Tusks. CA +1 ⚄ when attacking a Monster this unit successfully charged during the same Player Turn. Sheltering Giant. Other friendly Infantry from its Warband within 3" gain D +1 ⚄ against Shooting Attacks while the Elephant is unengaged. Multiple Sheltering Giants do not stack.</description>
+        </rule>
+        <rule id="3c41-fb67-fa41-48ee" name="Recruitment prerequisite" hidden="false">
+          <description>One per Ivory Herd Guides unit in the same Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="ecc9-5ce4-df6b-4b58" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="bc50-3b5b-5bee-4b0c" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="24eb-c0c3-36f4-4949" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="871c-43e4-6122-4baa" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="42e5-3bae-68fa-4151" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="9807-b1cb-5bc5-4aaf" name="War Platform" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="6594-c4f6-410e-4a56" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="4860-6209-ee86-4aff" name="War Platform" hidden="false">
+              <description>Gains SA 2(1) / 12".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="6"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="73ed-4e37-13cc-4a34" name="Layered Hide Armour" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="12d0-60ff-9099-492b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="6db6-e201-a48a-4efb" name="Layered Hide Armour" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="610c-129b-7fd9-411f" name="Water Harness" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="2310-8394-3a83-43fa" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="90fc-7ecf-f6b9-4cf6" name="Water Harness" hidden="false">
+              <description>Once per game, at the end of its controlling Player Turn, if this unit is unengaged and did not shoot, fight or support that Player Turn, choose another unengaged friendly Infantry unit from its Warband within 3" to recover up to 2 lost W.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="a30c-7aac-d06a-4b44" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="21d2-47da-8f70-4737" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="f0d2-b0a7-5fe8-4b71" name="Herdmaster" targetId="d74d-f22c-9e09-408e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="59"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="ed9d-1842-ecce-4025" name="Great Horned Rhinoceros" hidden="false" collective="false" type="unit" import="true">
+      <profiles>
+        <profile id="b273-913a-ef25-4a23" name="Great Horned Rhinoceros" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">6(3)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">5</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">24</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster/Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="ada3-5144-5635-4f76" name="Special Rules — Great Horned Rhinoceros" hidden="false">
+          <description>Horn-first Charge. CA +2 ⚄ when attacking a Chariot or Monster this unit successfully charged during the same Player Turn. Thick Hide. D +1 ⚄ against Combat Attacks by Beasts. Once per Game Round, after causing lost W in a Combat Attack against a target this unit successfully charged that Player Turn, the target cannot provide supporting dice until the end of its next controlling Player Turn.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="4b9b-0c30-ebac-464e" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="767a-5148-cf57-4e89" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="617e-9987-2a5b-4e78" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="f4f9-ecde-6aba-4a6c" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="eba7-926b-7031-45f7" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="6463-de46-3e78-4cfd" name="Bronze Horn Cap" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="f5d8-17f3-25ac-467a" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="9acf-c78e-46c8-440f" name="Bronze Horn Cap" hidden="false">
+              <description>CA (⚄ +1) against Chariots.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="d849-9805-b561-4928" name="Heavy Hide Harness" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="2cfb-3361-258f-4fcf" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="d36d-cd05-e341-4158" name="Heavy Hide Harness" hidden="false">
+              <description>D +1 ⚄ against Shooting Attacks.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="357a-a298-584e-4b08" name="Veteran Handler" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="879f-7b4f-fca9-4f72" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="4616-3bd6-79ef-448f" name="Veteran Handler" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="8645-049d-2de6-4d6a" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="f22c-b424-e809-49f6" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="6adb-03cb-192b-4e0c" name="Herdmaster" targetId="d74d-f22c-9e09-408e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="48"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="ffd3-31e0-f84b-420b" name="Thunderhorn Bull (one per Longhorn Herd in same Warband)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="increment" field="bcca-d62f-64b9-40c1" value="1">
+          <repeats>
+            <repeat repeats="1" roundUp="false" field="selections" scope="force" childId="b291-cd0f-ce02-4f84" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="bcca-d62f-64b9-40c1" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="6958-a760-cd1f-4c6a" name="Thunderhorn Bull" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">8"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">5(3)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">22</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">5+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster/Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="3735-5489-ac17-49ff" name="Special Rules — Thunderhorn Bull" hidden="false">
+          <description>Thundering Advance. When attacking Infantry or Beasts this unit successfully charged in the same Player Turn, the target suffers D −1 ⚄ for that Combat Attack (minimum two D dice after modifiers). Guardian of the Herd. Once per Warband per Game Round, another friendly Longhorn Herd from the same Warband within 3" may either re-roll one failed Fate roll against a Combat Attack or add +1 to a Retreat Roll (maximum modified result 6). Check range when the benefit is used.</description>
+        </rule>
+        <rule id="cc2c-e0f4-0462-4d8b" name="Recruitment prerequisite" hidden="false">
+          <description>One per Longhorn Herd unit in the same Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="a0b0-f1e7-e855-48c1" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="bcba-db8e-1857-4185" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="ec9b-cb60-9445-4d6d" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="529d-70c2-2c45-45d8" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="3307-55d9-101d-4b21" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="a166-a2a2-10c4-4163" name="Bronze Horn Plates" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="7083-47bc-119e-473b" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="2b5b-942b-5acb-4500" name="Bronze Horn Plates" hidden="false">
+              <description>CA (⚄ +1) against Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="04d8-9943-a9f4-472f" name="Herd Standard" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="ae30-603c-0a6b-4e68" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="5ff6-54f3-f211-4339" name="Herd Standard" hidden="false">
+              <description>Increase Guardian of the Herd range to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="da32-e650-92ff-4295" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="9ab3-6388-a846-4517" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="3719-0ad0-a9a6-4052" name="Herdmaster" targetId="d74d-f22c-9e09-408e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="43"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="f42c-4e48-3b60-4b1e" name="Embermane Lion (requires 1 Savannah Lion Pride in same Warband; max 1)" hidden="false" collective="false" type="unit" import="true">
+      <modifiers>
+        <modifier type="set" field="57a6-d0b7-7d17-4760" value="1">
+          <conditions>
+            <condition type="atLeast" field="selections" scope="force" childId="efed-4663-5ff3-41fd" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="57a6-d0b7-7d17-4760" type="max" field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="ed0b-b6ff-0cc0-42b0" name="Embermane Lion" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">9"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">7(4)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">4</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">24</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">4+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Monsters</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Monster/Chariot slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="7578-3d57-3a56-43ee" name="Special Rules — Embermane Lion" hidden="false">
+          <description>Spirit of the First Hunt. CA +1 ⚄ against Monsters when supported by an eligible friendly Savannah Lion Pride from its Warband. Once per Warband per Game Round, a friendly Savannah Lion Pride from its Warband within 6" may add +1 to its Retreat Roll (maximum modified result 6). Terror of the Plains. Once per Game Round, when an enemy engaged with this unit begins a legal Retreat Move, declare this ability. After the move, if the enemy’s Retreat Roll is a natural 6 and the die has not already been re-rolled, it must re-roll that die before modifiers. Accept the new result.</description>
+        </rule>
+        <rule id="c246-917e-6069-4233" name="Recruitment prerequisite" hidden="false">
+          <description>Requires at least one Savannah Lion Pride in the same Warband; maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="22d8-2252-9279-405a" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="58ff-6213-0c4b-4ee4" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="8d89-a20a-1d90-45fb" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="0f63-1171-2974-4fd1" name="Monsters" targetId="6ddd-7893-8234-459e" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="6a2c-30c2-611c-4d3c" name="Monsters / Chariots" targetId="7c2b-8b28-4f2c-0540" hidden="false" primary="true"/>
+        <categoryLink id="57cb-4e5d-48a4-4b58" name="Embermane Lion (maximum 1 per Warband)" targetId="540a-f096-d30b-4294" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="b8f0-d93c-d83a-4a1d" name="Ancestor-fang Talisman" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="2162-42f4-991e-404f" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="b2ec-f567-407e-4a21" name="Ancestor-fang Talisman" hidden="false">
+              <description>Once per game, re-roll up to two failed Fate rolls from one attack.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="5"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="2333-58ba-6699-4b5d" name="Sun-bronze Claws" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="4f19-6d88-6a66-4ab3" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="b96f-b085-f487-4a0a" name="Sun-bronze Claws" hidden="false">
+              <description>CA +1 ⚄ against Monsters.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="3c71-c221-8a88-43ab" name="Ancestral Roar" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="403e-14b1-56eb-409d" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="1d32-1b8f-fa96-421c" name="Ancestral Roar" hidden="false">
+              <description>Once per game, at the end of its controlling Player Turn, choose another friendly Savannah Lion Pride or Spotted Hyena Pack from its Warband within 6". That unit may add +1 to its next Retreat Roll (maximum modified result 6), before the end of the next Game Round.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="d3f8-5566-dfc9-4afd" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="9458-5d34-8f58-46b3" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="b829-ff4c-6c90-4723" name="Herdmaster" targetId="d74d-f22c-9e09-408e" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="62"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="4111-1816-7f73-4bab" name="Water Bearers (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="f961-4561-5c0a-48a6" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="80f4-8830-25f5-4372" name="Water Bearers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">1(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="5767-b9da-ad75-4d5a" name="Special Rules — Water Bearers" hidden="false">
+          <description>Water of the Plains. Once per Game Round, at the end of its controlling Player Turn, if this unit is unengaged and did not shoot, fight or support that Player Turn, choose another unengaged friendly Infantry or Beasts unit from its Warband within 3" to recover up to 2 lost W.</description>
+        </rule>
+        <rule id="39d3-50ba-5f0a-4692" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="0327-ac20-bf89-4dc2" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="1b89-e506-ae5e-4eaa" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="b58b-ca3b-0f5f-4ddd" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="9bb7-6073-78f7-4a94" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="905b-d221-3667-4cd9" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="0a7f-17c4-1a85-4c64" name="Water Bearers (maximum 1 per Warband)" targetId="a2d4-0429-8200-489e" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="0d43-9138-1f23-4c45" name="Hide Water Bags" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="317f-bd2d-bf32-49ee" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="21fb-86f9-9ed4-40f0" name="Hide Water Bags" hidden="false">
+              <description>Increase Water of the Plains range to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="9404-a659-2abe-40c0" name="Herd Troughs" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="aea6-703f-37bb-4cb1" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="4731-16ef-4c11-437c" name="Herd Troughs" hidden="false">
+              <description>Water of the Plains may instead target a friendly War Elephant, Great Horned Rhinoceros or Thunderhorn Bull satisfying the same range, Warband and engagement conditions. If permitted by the chosen Warhost, it may also target Skyneck Colossus.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="387e-06ed-9276-4bff" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="c931-1e1b-3db8-4add" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="2ea7-c11b-d463-4721" name="Veterans" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="4e69-753a-2aa1-4786" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="fd6c-bb55-df87-40ae" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="0f6c-92d8-3af9-402b" name="Plains Chieftain" targetId="4cab-0849-c400-423f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="4024-26fc-f2d2-4b09" name="Ancestral Witch Doctor" targetId="6e1c-29db-8a1d-470b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="13"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="efc7-e5f7-07e1-4aab" name="Drumkeepers (max 1 per Warband)" hidden="false" collective="false" type="unit" import="true">
+      <constraints>
+        <constraint id="279d-c823-a412-476b" type="max" field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <profiles>
+        <profile id="3b63-8b2d-aace-4978" name="Drumkeepers" typeId="b836-cec3-875b-f7fb" typeName="Unit" hidden="false">
+          <characteristics>
+            <characteristic name="M" typeId="444a-38cd-b5b9-1a0d">6"</characteristic>
+            <characteristic name="CA" typeId="0337-181e-2a00-9768">1(1)</characteristic>
+            <characteristic name="SA" typeId="be00-e495-91e1-2cb0">0</characteristic>
+            <characteristic name="D" typeId="19ad-1007-9b5e-2e8d">2</characteristic>
+            <characteristic name="W" typeId="e8dc-df03-ef44-7589">10</characteristic>
+            <characteristic name="F" typeId="5010-467e-9ce2-d486">6+</characteristic>
+            <characteristic name="Unit Type" typeId="61d8-9398-7b75-da78">Infantry</characteristic>
+            <characteristic name="Slots" typeId="2d7b-f744-0619-46a9">1 Core slot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="5c1b-42e4-227a-4dd0" name="Special Rules — Drumkeepers" hidden="false">
+          <description>Rhythm of the Hunt. Once per Game Round during Strategy, if on-board and unengaged, commit this unit to remaining stationary and not shooting, fighting or supporting this Player Turn. Choose one rhythm. March Rhythm: the next eligible friendly Infantry or Beasts unit from its Warband beginning a Standard Move within 3" gains +2" M for that move only. Ritual Rhythm: the next friendly Ancestral Witch Doctor from its Warband casting within 3" gains one casting die. Each effect is consumed when used (even if casting fails), expires at the end of this Player Turn, and requires the Drumkeepers to be alive, on-board and unengaged at use.</description>
+        </rule>
+        <rule id="331d-db2c-6b49-4334" name="Recruitment limit" hidden="false">
+          <description>Maximum one per Warband.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="a2ea-5b29-9808-4739" name="Masters of the Open Plains" targetId="312c-43fe-c493-486d" hidden="false" type="rule"/>
+        <infoLink id="c226-dd23-f974-4d99" name="Circle the Quarry" targetId="abed-a7c4-f488-4daf" hidden="false" type="rule"/>
+        <infoLink id="abf8-2709-f6a4-440f" name="Call of the Herd" targetId="4172-9590-d71b-4039" hidden="false" type="rule"/>
+        <infoLink id="a3fb-b147-4c77-467a" name="Infantry" targetId="4d5e-6706-d362-94a7" hidden="false" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="7b5a-5912-2955-4474" name="Core" targetId="5622-57f0-3ce3-ad02" hidden="false" primary="true"/>
+        <categoryLink id="42a2-7412-1161-4b3b" name="Drumkeepers (maximum 1 per Warband)" targetId="7b3c-530d-e320-41c6" hidden="true" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="1544-d45b-019c-46a1" name="Long-hide Drums" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="30be-1197-4e45-4c58" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="32c6-9a7b-a9af-4d25" name="Long-hide Drums" hidden="false">
+              <description>Increase both rhythm ranges to 6".</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="106f-7510-e5e0-4a81" name="Ancestral Chorus" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="2549-7f82-3f9d-4803" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="fd77-fc88-593f-4111" name="Ancestral Chorus" hidden="false">
+              <description>Once per game, during Strategy, prepare this instead of either rhythm, following the same stationary, engagement and no-attack conditions. The next friendly Ancestral Witch Doctor from its Warband casting within rhythm range this Player Turn may re-roll one casting die after an unsuccessful initial roll, as its one friendly casting re-roll source. The effect is consumed by that attempt, even on failure.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="90c4-bb75-e518-4b54" name="Veterans" hidden="false" collective="false" type="upgrade" import="true">
+          <constraints>
+            <constraint id="1ffc-a6aa-2e90-42ed" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <rules>
+            <rule id="6514-bfac-6669-4fc4" name="Veterans" hidden="false">
+              <description>Add +1 to this unit’s Retreat Rolls (maximum modified result 6).</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="3"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="4e33-59cb-339c-4355" name="Attached Character (optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="93c5-b0c8-87aa-4313" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="2867-5490-005c-47d2" name="Plains Chieftain" targetId="4cab-0849-c400-423f" hidden="false" collective="false" type="selectionEntry" import="true"/>
+            <entryLink id="f9b0-fee3-48c5-429b" name="Ancestral Witch Doctor" targetId="6e1c-29db-8a1d-470b" hidden="false" collective="false" type="selectionEntry" import="true"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="9a25-be64-e7a1-a4b2" value="12"/>
+      </costs>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedRules>
+    <rule id="312c-43fe-c493-486d" name="Masters of the Open Plains" hidden="false">
+      <description>Friendly Infantry and Beasts gain +1" M for Standard Moves that begin and remain wholly in Open Terrain. If any part of the base overlaps a terrain feature along the path, this bonus does not apply. This does not affect charges, retreats, reserve arrivals or bonus moves.</description>
+    </rule>
+    <rule id="abed-a7c4-f488-4daf" name="Circle the Quarry" hidden="false">
+      <description>Once per Warband per Game Round, when a friendly Infantry or Beasts unit attacks in Combat with one eligible Infantry supporter and one eligible Beasts supporter from its own Warband, add CA +1 ⚄ to the attacker’s pool in addition to their normal supporting contributions.</description>
+    </rule>
+    <rule id="4172-9590-d71b-4039" name="Call of the Herd" hidden="false">
+      <description>Once per Warband per Game Round, a friendly Beasts or Monsters unit beginning a Charge Move within 3" of an unengaged friendly Infantry unit from its own Warband may re-roll its charge distance die before moving. Accept the new result; normal charge restrictions apply.</description>
+    </rule>
+    <rule id="57e0-f10f-4780-47e3" name="Lore of the Ancestors" hidden="false">
+      <description>Known only by the Ancestral Witch Doctor. The old hunters lend their speed, cunning and resolve to those who remember their names. During Strategy, choose one known spell and declare all targets before rolling 5D6 plus modifiers. Follow Core Rulebook Chapter 10.2: a natural match of at least the required size succeeds. One attempt per Mage per Game Round, even if the attempt fails. Resolve at most one eligible friendly casting re-roll source, then enemy casting interference, before checking the final natural match. Bone Divining Tokens and Ancestral Chorus require an unsuccessful initial roll. No die may be re-rolled twice. Measure from the host; all unit targets and sources must be on the battlefield. Eligible friendly targets may include the host. No casting-dice cap applies.</description>
+    </rule>
+    <rule id="f01f-83aa-2d46-484d" name="Stride of the First Hunter | Double" hidden="false">
+      <description>Target. One friendly unengaged Infantry or Beasts unit within 12" and LOS. Effect. On its next Standard Move, ignore up to 2" of terrain movement penalties; if its entire path begins and remains wholly in Open Terrain, instead gain +2" M. Expires after that move or at the end of the next Game Round. Does not affect charges, retreats, reserve arrivals or bonus moves; Impassable Terrain remains prohibited.</description>
+    </rule>
+    <rule id="3b30-e2dd-9245-443d" name="Shield of the Departed | Triple" hidden="false">
+      <description>Target. One friendly Infantry, Beasts or Monsters unit within 12" and LOS, including an engaged unit. Effect. Until the end of the next Game Round, gain +1 to Retreat Rolls (maximum modified result 6) and may re-roll up to two failed Fate rolls in total against Combat or Shooting Attacks.</description>
+    </rule>
+    <rule id="90da-90d8-551e-46c1" name="The Hunters Close In | Quad" hidden="false">
+      <description>Target. One visible enemy within 15"; nominate up to three unengaged friendly Infantry, Beasts or Monsters from the caster’s Warband within 12" and LOS. Effect. Each nominated hunter may immediately make a bonus move of up to 3", ending closer to the enemy. Apply normal terrain and spacing restrictions; the allowance cannot be increased. No charge, retreat or engagement. Units committed to remaining stationary, units arriving this Game Round and units that already made a friendly bonus move this Game Round cannot use this movement. The bonus move does not replace normal Movement Phase actions. Until the end of the next Game Round, the enemy cannot provide supporting dice while within 3" of at least two nominated living hunters on the battlefield.</description>
+    </rule>
+    <rule id="4ca4-ee98-27dc-4d55" name="Wrath of the Ancestors | Quint" hidden="false">
+      <description>Target. One visible enemy within 18" plus up to two other visible enemies within 3" of the first and within 18". Engaged enemies are eligible. Effect. Each target suffers D3 direct spell wounds (roll separately; Fate permitted, no Defence or Desperate Defence). Until the end of the next Game Round, survivors suffer −1 to Retreat Rolls (minimum modified result 1), cannot re-roll charge distance dice and cannot provide supporting attack dice.</description>
+    </rule>
+  </sharedRules>
+</catalogue>
